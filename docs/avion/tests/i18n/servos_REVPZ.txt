@@ -1,0 +1,10 @@
+# revisión de las piezas con servos (LEEME: aircraft_ctx.readme_steps, aircraft_3mf._text)
+Servos acostados ({}): antes de meterlos, céntralos con la emisora y ponles el brazo (está en «SERVOS Y MANDOS», al final)|Servos lying flat ({}): before fitting them, center them with the transmitter and put their arm on (see “SERVOS AND CONTROLS”, at the end)
+Pasa el cable por su canal de Ø6 hasta la raíz con un hilo o un alambre: el conector no cabe, así que saca antes sus tres contactos con un alfiler y vuelve a ponerlos en el mismo orden|Pull the wire through its Ø6 channel to the root with a thread or a piece of wire: the plug does not fit, so first take out its three contacts with a pin and put them back in the same order
+Sin canal, con el cable por fuera y cinta: {}|No channel, run the wire outside with tape: {}
+Mete cada servo por debajo, en su hueco, y sujétalo con cinta de doble cara o cola caliente|Push each servo into its pocket from below and hold it with double-sided tape or hot glue
+Servos de pie ({}): mételos en su hueco del intradós, con 2 tornillos o cola caliente|Upright servos ({}): put them in their pocket in the bottom surface, with 2 screws or hot glue
+Pon tú un soporte en árbol, sólo bajo el saliente de detrás, donde acaba el mando: {}|Add a tree support yourself, only under the overhang at the back, where the control surface ends: {}
+Un soporte en árbol, sólo bajo el saliente de detrás, donde acaba el mando: {}|A tree support, only under the overhang at the back, where the control surface ends: {}
+Las demás no necesitan soportes|The others need no supports
+Si la varilla asoma y no deja asentar esa pieza, recórtala a ras|If the rod sticks out and keeps that part from seating, trim it flush

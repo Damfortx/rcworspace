@@ -1,0 +1,27 @@
+{
+ "_nota": "Servos GENÉRICOS: medidas típicas de cada tamaño, no de una marca. Mide el tuyo antes de cortar. L×W×H = caja (mm); ears = largo con orejas; ear_z = cara de abajo de las orejas desde el fondo; shaft_off = eje de salida desde el centro de la caja; shaft_h = altura del brazo sobre la caja; torque en kg·cm; speed = segundos para girar 60°. pocket = tamaño del hueco que hace la geometría del ala.",
+ "order": ["3.7g", "5g", "9g", "9g_metal", "12g", "17g", "std", "8mm"],
+ "types": {
+  "3.7g": {"name": "Servo de 3,7 g", "short": "3,7 g", "L": 20.0, "W": 8.6, "H": 17.0, "ears": 28.0, "ear_t": 1.5, "ear_z": 11.5, "shaft_off": 5.0, "shaft_h": 4.5, "g": 3.7, "torque": 0.5, "speed": 0.10, "volt": 4.8, "teeth": 15, "gear": "plástico", "screw_d": 1.6, "holes": [6, 8, 10, 12], "arm_t": 1.4, "arm_w": 4.0, "cable": 150, "for": [0, 350], "desc": "Muy pequeño: aviones de interior y colas finas."},
+  "5g": {"name": "Servo de 5 g", "short": "5 g", "L": 18.5, "W": 8.5, "H": 16.0, "ears": 27.0, "ear_t": 1.5, "ear_z": 10.5, "shaft_off": 4.6, "shaft_h": 4.5, "g": 5.0, "torque": 0.8, "speed": 0.10, "volt": 4.8, "teeth": 21, "gear": "plástico", "screw_d": 1.6, "holes": [6, 8, 10, 12], "arm_t": 1.5, "arm_w": 4.2, "cable": 150, "for": [150, 700], "desc": "Pequeño y ligero: planeadores y colas."},
+  "9g": {"name": "Servo de 9 g", "short": "9 g", "L": 23.0, "W": 12.5, "H": 22.5, "ears": 32.0, "ear_t": 2.2, "ear_z": 15.8, "shaft_off": 5.9, "shaft_h": 5.0, "g": 9.0, "torque": 1.6, "speed": 0.12, "volt": 4.8, "teeth": 21, "gear": "plástico", "screw_d": 2.0, "holes": [8, 10, 12, 14, 16], "arm_t": 1.6, "arm_w": 4.6, "cable": 200, "for": [400, 1500], "desc": "El más usado: casi todos los aviones de hasta 1,5 kg."},
+  "9g_metal": {"name": "Servo de 9 g con engranajes de metal", "short": "9 g metal", "L": 23.0, "W": 12.5, "H": 22.5, "ears": 32.0, "ear_t": 2.2, "ear_z": 15.8, "shaft_off": 5.9, "shaft_h": 5.0, "g": 13.5, "torque": 2.0, "speed": 0.11, "volt": 4.8, "teeth": 20, "gear": "metal", "screw_d": 2.0, "holes": [8, 10, 12, 14, 16], "arm_t": 1.6, "arm_w": 4.6, "cable": 200, "for": [700, 2200], "desc": "Mismo tamaño que el de 9 g, aguanta más golpes."},
+  "12g": {"name": "Servo de 12 g digital", "short": "12 g", "L": 23.2, "W": 12.6, "H": 25.5, "ears": 33.0, "ear_t": 2.2, "ear_z": 17.5, "shaft_off": 5.9, "shaft_h": 5.0, "g": 12.5, "torque": 2.8, "speed": 0.10, "volt": 6.0, "teeth": 25, "gear": "metal", "screw_d": 2.0, "holes": [8, 10, 12, 14, 16], "arm_t": 1.8, "arm_w": 5.0, "cable": 200, "for": [1200, 3000], "desc": "Más fuerza en casi el mismo hueco: aviones rápidos."},
+  "17g": {"name": "Servo de 17 g", "short": "17 g", "L": 29.0, "W": 13.0, "H": 30.0, "ears": 40.0, "ear_t": 2.5, "ear_z": 20.5, "shaft_off": 7.5, "shaft_h": 5.5, "g": 17.0, "torque": 3.5, "speed": 0.12, "volt": 6.0, "teeth": 25, "gear": "metal", "screw_d": 2.2, "holes": [10, 12, 14, 16, 18, 20], "arm_t": 2.0, "arm_w": 5.5, "cable": 250, "for": [1800, 4500], "desc": "Mini: aviones de 2 a 4 kg."},
+  "std": {"name": "Servo estándar de 40 g", "short": "estándar 40 g", "L": 40.0, "W": 20.0, "H": 38.0, "ears": 54.0, "ear_t": 2.8, "ear_z": 27.5, "shaft_off": 10.0, "shaft_h": 7.0, "g": 40.0, "torque": 6.0, "speed": 0.16, "volt": 6.0, "teeth": 25, "gear": "plástico o metal", "screw_d": 2.8, "holes": [10, 13, 16, 19, 22, 24], "arm_t": 2.4, "arm_w": 6.5, "cable": 300, "for": [3000, 12000], "desc": "Grande: aviones de más de 3 kg."},
+  "8mm": {"name": "Servo plano de ala, de 8 mm", "short": "plano de 8 mm", "L": 23.5, "W": 8.0, "H": 16.8, "ears": 23.5, "ear_t": 1.5, "ear_z": 11.0, "shaft_off": 6.0, "shaft_h": 4.5, "g": 8.0, "torque": 2.0, "speed": 0.10, "volt": 6.0, "teeth": 25, "gear": "metal", "screw_d": 2.0, "holes": [8, 10, 12], "arm_t": 1.6, "arm_w": 4.6, "cable": 150, "for": [600, 2500], "desc": "Para alas finas: va acostado y pegado, sin orejas."}
+ },
+ "rods": {
+  "wire": {"name": "Alambre de acero con doblez en Z", "short": "alambre", "d": [1.0, 1.2, 1.5, 2.0], "free": {"1.0": 120, "1.2": 160, "1.5": 230, "2.0": 330}, "desc": "Para tramos cortos: alerones y flaps."},
+  "carbon": {"name": "Varilla de carbono con puntas de alambre", "short": "carbono", "d": [2.0, 3.0, 4.0], "free": {"2.0": 330, "3.0": 550, "4.0": 800}, "desc": "Ligera y recta para tramos largos hasta la cola."},
+  "pull": {"name": "Dos cables tirantes (uno por lado)", "short": "cables", "d": [0.6], "free": {"0.6": 5000}, "desc": "Uno tira hacia cada lado: sólo para el timón de dirección."}
+ },
+ "stick": {
+  "ail": {"name": "Alerón", "ch": 1, "color": "#e4572e", "pos": "palanca derecha a los lados"},
+  "ele": {"name": "Elevador", "ch": 2, "color": "#2e86ab", "pos": "palanca derecha arriba y abajo"},
+  "thr": {"name": "Gas", "ch": 3, "color": "#3c3c3c", "pos": "palanca izquierda arriba y abajo"},
+  "rud": {"name": "Timón", "ch": 4, "color": "#4caf50", "pos": "palanca izquierda a los lados"},
+  "flap": {"name": "Flaps", "ch": 6, "color": "#a05cc4", "pos": "interruptor"},
+  "spoiler": {"name": "Spoilers", "ch": 8, "color": "#c98a00", "pos": "interruptor"}
+ }
+}

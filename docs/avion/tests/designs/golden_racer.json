@@ -1,0 +1,819 @@
+{
+ "type": "golden_racer",
+ "name": "Avión de carreras de los años 30",
+ "spans": {
+  "min": 750,
+  "def": 1000,
+  "max": 1400
+ },
+ "designs": {
+  "min": {
+   "version": 1,
+   "type": "classic",
+   "name": "Carreras años 30 0,75 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 750,
+    "root_chord": 170,
+    "tip_chord": 119,
+    "sweep": 0,
+    "dihedral": 3,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 165,
+    "z": -27,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.76,
+     "start": 0.45,
+     "end": 0.9,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 282,
+    "root_chord": 87,
+    "tip_chord": 19,
+    "sweep": 0,
+    "dihedral": 0,
+    "x": 558,
+    "z": 7,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 100,
+    "root_chord": 92,
+    "tip_chord": 46,
+    "sweep": 59,
+    "x": 554,
+    "z": 17,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 650,
+    "width": 68,
+    "height": 84,
+    "nose": 165,
+    "tail_w": 18,
+    "tail_h": 25,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 73,
+     "len": 113,
+     "side": "top"
+    },
+    "kind": "racer",
+    "canopy": {
+     "on": true,
+     "kind": "razorback",
+     "hatch": false,
+     "x0": 338,
+     "len": 162,
+     "w": 41,
+     "h": 18
+    },
+    "cowl": {
+     "kind": "round"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     188
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     217,
+     433
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 690,
+    "battery_g": 132,
+    "battery_len": 87,
+    "motor_g": 56,
+    "servo_g": 11.5,
+    "rx_esc_g": 33
+   },
+   "assist": {
+    "type": "golden_racer",
+    "v": 2,
+    "span": 750,
+    "pos": "low",
+    "form": "elliptic",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "nose",
+    "prop_d": 178,
+    "motor_d": 28,
+    "motor_len": 30
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "taildragger",
+    "spats": true,
+    "wheel_d": 42,
+    "wire_d": 2.5,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "scallops",
+    "c1": "#c9262c",
+    "c2": "#f6f2e6",
+    "c3": "#14161c"
+   }
+  },
+  "def": {
+   "version": 1,
+   "type": "classic",
+   "name": "Carreras años 30 1 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1000,
+    "root_chord": 227,
+    "tip_chord": 159,
+    "sweep": 0,
+    "dihedral": 3,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 221,
+    "z": -36,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.76,
+     "start": 0.45,
+     "end": 0.9,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 374,
+    "root_chord": 115,
+    "tip_chord": 25,
+    "sweep": 0,
+    "dihedral": 0,
+    "x": 750,
+    "z": 9,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 3
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 133,
+    "root_chord": 122,
+    "tip_chord": 61,
+    "sweep": 79,
+    "x": 744,
+    "z": 23,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 870,
+    "width": 90,
+    "height": 112,
+    "nose": 221,
+    "tail_w": 23,
+    "tail_h": 34,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 55,
+     "len": 162,
+     "side": "top"
+    },
+    "kind": "racer",
+    "canopy": {
+     "on": true,
+     "kind": "razorback",
+     "hatch": false,
+     "x0": 452,
+     "len": 217,
+     "w": 54,
+     "h": 25
+    },
+    "cowl": {
+     "kind": "round"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     167,
+     333
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     218,
+     435,
+     653
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 1110,
+    "battery_g": 191,
+    "battery_len": 119,
+    "motor_g": 86,
+    "servo_g": 11.5,
+    "rx_esc_g": 40
+   },
+   "assist": {
+    "type": "golden_racer",
+    "v": 2,
+    "span": 1000,
+    "pos": "low",
+    "form": "elliptic",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "nose",
+    "prop_d": 241,
+    "motor_d": 35,
+    "motor_len": 38
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "taildragger",
+    "spats": true,
+    "wheel_d": 56,
+    "wire_d": 3,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "scallops",
+    "c1": "#c9262c",
+    "c2": "#f6f2e6",
+    "c3": "#14161c"
+   }
+  },
+  "max": {
+   "version": 1,
+   "type": "classic",
+   "name": "Carreras años 30 1,4 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1400,
+    "root_chord": 318,
+    "tip_chord": 223,
+    "sweep": 0,
+    "dihedral": 3,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 309,
+    "z": -51,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     },
+     {
+      "pos": 0.55,
+      "d": 5
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.76,
+     "start": 0.45,
+     "end": 0.9,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 524,
+    "root_chord": 161,
+    "tip_chord": 35,
+    "sweep": 0,
+    "dihedral": 0,
+    "x": 1049,
+    "z": 13,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 4
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 187,
+    "root_chord": 172,
+    "tip_chord": 86,
+    "sweep": 110,
+    "x": 1039,
+    "z": 33,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1215,
+    "width": 126,
+    "height": 157,
+    "nose": 309,
+    "tail_w": 33,
+    "tail_h": 47,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "19x25",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 41,
+     "len": 211,
+     "side": "top"
+    },
+    "kind": "racer",
+    "canopy": {
+     "on": true,
+     "kind": "razorback",
+     "hatch": false,
+     "x0": 632,
+     "len": 247,
+     "w": 76,
+     "h": 34
+    },
+    "cowl": {
+     "kind": "round"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     233,
+     467
+    ],
+    "htail": [
+     131
+    ],
+    "vtail": [],
+    "fuselage": [
+     203,
+     405,
+     608,
+     810,
+     1013
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 2290,
+    "battery_g": 454,
+    "battery_len": 185,
+    "motor_g": 159,
+    "servo_g": 15.5,
+    "rx_esc_g": 54
+   },
+   "assist": {
+    "type": "golden_racer",
+    "v": 2,
+    "span": 1400,
+    "pos": "low",
+    "form": "elliptic",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "nose",
+    "prop_d": 330,
+    "motor_d": 42,
+    "motor_len": 38
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "taildragger",
+    "spats": true,
+    "wheel_d": 78,
+    "wire_d": 4,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "scallops",
+    "c1": "#c9262c",
+    "c2": "#f6f2e6",
+    "c3": "#14161c"
+   }
+  }
+ }
+}

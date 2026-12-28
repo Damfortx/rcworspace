@@ -1,0 +1,1273 @@
+{
+ "version": 1,
+ "hash": "muestra",
+ "provisional": true,
+ "name": "Costillas y espejo (muestra)",
+ "type": "trainer",
+ "round": "easy",
+ "grid": 1,
+ "board": "white",
+ "thickness": 5,
+ "slot": 5,
+ "sheet": {
+  "w": 500,
+  "h": 700,
+  "name": "50×70 cm"
+ },
+ "count": 1,
+ "sheets_over": 0,
+ "buy": [
+  "1 plancha de foamboard de 50×70 cm y 5 mm",
+  "Cola caliente (barras de 7 mm)",
+  "Cinta de embalar"
+ ],
+ "tools": [
+  {
+   "id": "regla",
+   "text": "Regla metálica de 50 cm o más",
+   "why": "para medir y guiar el cúter"
+  },
+  {
+   "id": "escuadra",
+   "text": "Escuadra",
+   "why": "para las líneas rectas desde el borde"
+  },
+  {
+   "id": "lapiz",
+   "text": "Lápiz",
+   "why": "para marcar"
+  },
+  {
+   "id": "cuter",
+   "text": "Cúter con hoja nueva",
+   "why": "la hoja gastada rompe la espuma"
+  }
+ ],
+ "notes": [],
+ "warnings": [],
+ "stats": {
+  "pieces": 2,
+  "copies": 4,
+  "masters": 2,
+  "templates": 2,
+  "points": 23,
+  "measures": 30,
+  "points_all": 38,
+  "measures_all": 50,
+  "saved": 10,
+  "saved_pct": 25,
+  "steps": 20,
+  "points_print": 600
+ },
+ "pieces": [
+  {
+   "id": "side_1",
+   "num": 9,
+   "name": "Lateral del fuselaje 1 (derecho)",
+   "name_mirror": "Lateral del fuselaje 1 (derecho)",
+   "qty": 2,
+   "group": "fuselage",
+   "how": "trace",
+   "template_of": null,
+   "mirror": true,
+   "dims": [
+    375,
+    80
+   ],
+   "points": 18,
+   "sheets": [
+    1
+   ],
+   "items": [
+    "side_1.1",
+    "side_1.2"
+   ],
+   "mates": [],
+   "where": "",
+   "note": ""
+  },
+  {
+   "id": "rib_1",
+   "num": 3,
+   "name": "Costilla de raíz",
+   "name_mirror": "Costilla de raíz",
+   "qty": 2,
+   "group": "fuselage",
+   "how": "trace",
+   "template_of": null,
+   "mirror": false,
+   "dims": [
+    124,
+    14
+   ],
+   "points": 5,
+   "sheets": [
+    1
+   ],
+   "items": [
+    "rib_1.1",
+    "rib_1.2"
+   ],
+   "mates": [],
+   "where": "",
+   "note": ""
+  }
+ ],
+ "sheets": [
+  {
+   "n": 1,
+   "w": 500,
+   "h": 700,
+   "over": false,
+   "items": [
+    {
+     "id": "side_1.1",
+     "piece": "side_1",
+     "num": 9,
+     "name": "Lateral del fuselaje 1 (derecho)",
+     "copy": 1,
+     "how": "trace",
+     "from": null,
+     "flip": false,
+     "turn": 0,
+     "bbox": [
+      0,
+      0,
+      375,
+      80
+     ],
+     "label": {
+      "x": 222.375,
+      "y": 37.4375,
+      "r": 12
+     },
+     "points": [
+      {
+       "id": "A",
+       "x": 0,
+       "y": 30
+      },
+      {
+       "id": "B",
+       "x": 120,
+       "y": 0
+      },
+      {
+       "id": "C",
+       "x": 375,
+       "y": 2
+      },
+      {
+       "id": "D",
+       "x": 375,
+       "y": 62
+      },
+      {
+       "id": "E",
+       "x": 330,
+       "y": 62
+      },
+      {
+       "id": "F",
+       "x": 200,
+       "y": 52
+      },
+      {
+       "id": "G",
+       "x": 150,
+       "y": 80
+      },
+      {
+       "id": "H",
+       "x": 0,
+       "y": 76
+      },
+      {
+       "id": "I",
+       "x": 233,
+       "y": 24
+      },
+      {
+       "id": "J",
+       "x": 238,
+       "y": 24
+      },
+      {
+       "id": "K",
+       "x": 238,
+       "y": 36
+      },
+      {
+       "id": "L",
+       "x": 233,
+       "y": 36
+      },
+      {
+       "id": "M",
+       "x": 300,
+       "y": 1
+      },
+      {
+       "id": "N",
+       "x": 300,
+       "y": 59
+      },
+      {
+       "id": "O",
+       "x": 233,
+       "y": 1
+      },
+      {
+       "id": "P",
+       "x": 233,
+       "y": 54
+      }
+     ],
+     "lines": [
+      {
+       "id": "l1",
+       "type": "cut",
+       "from": "A",
+       "to": "B",
+       "len": 123.7,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l2",
+       "type": "cut",
+       "from": "B",
+       "to": "C",
+       "len": 255.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l3",
+       "type": "cut",
+       "from": "C",
+       "to": "D",
+       "len": 60.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l4",
+       "type": "cut",
+       "from": "D",
+       "to": "E",
+       "len": 45.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l5",
+       "type": "cut",
+       "from": "E",
+       "to": "F",
+       "len": 130.4,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l6",
+       "type": "cut",
+       "from": "F",
+       "to": "G",
+       "len": 57.3,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l7",
+       "type": "cut",
+       "from": "G",
+       "to": "H",
+       "len": 150.1,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l8",
+       "type": "cut",
+       "from": "H",
+       "to": "A",
+       "len": 46.0,
+       "side": "front",
+       "loop": "out",
+       "edge": true
+      },
+      {
+       "id": "l9",
+       "type": "cut",
+       "from": "I",
+       "to": "J",
+       "len": 5.0,
+       "side": "front",
+       "loop": "h1"
+      },
+      {
+       "id": "l10",
+       "type": "cut",
+       "from": "J",
+       "to": "K",
+       "len": 12.0,
+       "side": "front",
+       "loop": "h1"
+      },
+      {
+       "id": "l11",
+       "type": "cut",
+       "from": "K",
+       "to": "L",
+       "len": 5.0,
+       "side": "front",
+       "loop": "h1"
+      },
+      {
+       "id": "l12",
+       "type": "cut",
+       "from": "L",
+       "to": "I",
+       "len": 12.0,
+       "side": "front",
+       "loop": "h1"
+      },
+      {
+       "id": "l13",
+       "type": "score",
+       "from": "M",
+       "to": "N",
+       "len": 58.0,
+       "side": "front",
+       "name": "dobla un poco hacia dentro"
+      },
+      {
+       "id": "l14",
+       "type": "pencil",
+       "from": "O",
+       "to": "P",
+       "len": 53.0,
+       "side": "front",
+       "name": "Cuaderna"
+      }
+     ],
+     "curves": [],
+     "loops": [
+      {
+       "id": "out",
+       "role": "outline",
+       "seq": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8"
+       ]
+      },
+      {
+       "id": "h1",
+       "role": "hole",
+       "seq": [
+        "l9",
+        "l10",
+        "l11",
+        "l12"
+       ]
+      }
+     ],
+     "strips": [],
+     "checks": [
+      {
+       "a": "A",
+       "b": "C",
+       "len": 376.0
+      }
+     ]
+    },
+    {
+     "id": "rib_1.1",
+     "piece": "rib_1",
+     "num": 3,
+     "name": "Costilla de raíz",
+     "copy": 1,
+     "how": "trace",
+     "from": null,
+     "flip": false,
+     "turn": 0,
+     "bbox": [
+      0,
+      90,
+      124,
+      104
+     ],
+     "label": {
+      "x": 82.66666666666667,
+      "y": 91.0,
+      "r": 12
+     },
+     "points": [
+      {
+       "id": "A",
+       "x": 0,
+       "y": 90
+      },
+      {
+       "id": "B",
+       "x": 124,
+       "y": 90
+      },
+      {
+       "id": "C",
+       "x": 124,
+       "y": 93
+      }
+     ],
+     "lines": [
+      {
+       "id": "l1",
+       "type": "cut",
+       "from": "A",
+       "to": "B",
+       "len": 124.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l2",
+       "type": "cut",
+       "from": "B",
+       "to": "C",
+       "len": 3.0,
+       "side": "front",
+       "loop": "out"
+      }
+     ],
+     "curves": [
+      {
+       "id": "c1",
+       "kind": "ordinates",
+       "type": "cut",
+       "loop": "out",
+       "side": "front",
+       "from": "C",
+       "to": "A",
+       "base": {
+        "x": 0,
+        "y": 90,
+        "along": "x",
+        "dir": 1,
+        "up": 1
+       },
+       "rows": [
+        {
+         "d": 100,
+         "h": 8,
+         "x": 100,
+         "y": 98
+        },
+        {
+         "d": 70,
+         "h": 13,
+         "x": 70,
+         "y": 103
+        },
+        {
+         "d": 40,
+         "h": 14,
+         "x": 40,
+         "y": 104
+        },
+        {
+         "d": 20,
+         "h": 12,
+         "x": 20,
+         "y": 102
+        },
+        {
+         "d": 10,
+         "h": 9,
+         "x": 10,
+         "y": 99
+        },
+        {
+         "d": 5,
+         "h": 6,
+         "x": 5,
+         "y": 96
+        }
+       ]
+      }
+     ],
+     "loops": [
+      {
+       "id": "out",
+       "role": "outline",
+       "seq": [
+        "l1",
+        "l2",
+        "c1"
+       ]
+      }
+     ],
+     "strips": [],
+     "checks": [
+      {
+       "a": "A",
+       "b": "C",
+       "len": 124.0
+      }
+     ]
+    },
+    {
+     "id": "rib_1.2",
+     "piece": "rib_1",
+     "num": 3,
+     "name": "Costilla de raíz",
+     "copy": 2,
+     "how": "template",
+     "from": "rib_1.1",
+     "flip": false,
+     "turn": 0,
+     "bbox": [
+      130,
+      90,
+      254,
+      104
+     ],
+     "label": {
+      "x": 212.66666666666666,
+      "y": 91.0,
+      "r": 12
+     },
+     "points": [
+      {
+       "id": "A",
+       "x": 130,
+       "y": 90
+      },
+      {
+       "id": "B",
+       "x": 254,
+       "y": 90
+      },
+      {
+       "id": "C",
+       "x": 254,
+       "y": 93
+      }
+     ],
+     "lines": [
+      {
+       "id": "l1",
+       "type": "cut",
+       "from": "A",
+       "to": "B",
+       "len": 124.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l2",
+       "type": "cut",
+       "from": "B",
+       "to": "C",
+       "len": 3.0,
+       "side": "front",
+       "loop": "out"
+      }
+     ],
+     "curves": [
+      {
+       "id": "c1",
+       "kind": "ordinates",
+       "type": "cut",
+       "loop": "out",
+       "side": "front",
+       "from": "C",
+       "to": "A",
+       "base": {
+        "x": 130,
+        "y": 90,
+        "along": "x",
+        "dir": 1,
+        "up": 1
+       },
+       "rows": [
+        {
+         "d": 100,
+         "h": 8,
+         "x": 230,
+         "y": 98
+        },
+        {
+         "d": 70,
+         "h": 13,
+         "x": 200,
+         "y": 103
+        },
+        {
+         "d": 40,
+         "h": 14,
+         "x": 170,
+         "y": 104
+        },
+        {
+         "d": 20,
+         "h": 12,
+         "x": 150,
+         "y": 102
+        },
+        {
+         "d": 10,
+         "h": 9,
+         "x": 140,
+         "y": 99
+        },
+        {
+         "d": 5,
+         "h": 6,
+         "x": 135,
+         "y": 96
+        }
+       ]
+      }
+     ],
+     "loops": [
+      {
+       "id": "out",
+       "role": "outline",
+       "seq": [
+        "l1",
+        "l2",
+        "c1"
+       ]
+      }
+     ],
+     "strips": [],
+     "checks": [
+      {
+       "a": "A",
+       "b": "C",
+       "len": 124.0
+      }
+     ],
+     "anchors": [
+      "A",
+      "B"
+     ]
+    },
+    {
+     "id": "side_1.2",
+     "piece": "side_1",
+     "num": 9,
+     "name": "Lateral del fuselaje 1 (izquierdo)",
+     "copy": 2,
+     "how": "template",
+     "from": "side_1.1",
+     "flip": true,
+     "turn": 0,
+     "bbox": [
+      0,
+      115,
+      375,
+      195
+     ],
+     "label": {
+      "x": 222.375,
+      "y": 157.5625,
+      "r": 12
+     },
+     "points": [
+      {
+       "id": "A",
+       "x": 0,
+       "y": 165
+      },
+      {
+       "id": "B",
+       "x": 120,
+       "y": 195
+      },
+      {
+       "id": "C",
+       "x": 375,
+       "y": 193
+      },
+      {
+       "id": "D",
+       "x": 375,
+       "y": 133
+      },
+      {
+       "id": "E",
+       "x": 330,
+       "y": 133
+      },
+      {
+       "id": "F",
+       "x": 200,
+       "y": 143
+      },
+      {
+       "id": "G",
+       "x": 150,
+       "y": 115
+      },
+      {
+       "id": "H",
+       "x": 0,
+       "y": 119
+      },
+      {
+       "id": "I",
+       "x": 233,
+       "y": 171
+      },
+      {
+       "id": "J",
+       "x": 238,
+       "y": 171
+      },
+      {
+       "id": "K",
+       "x": 238,
+       "y": 159
+      },
+      {
+       "id": "L",
+       "x": 233,
+       "y": 159
+      },
+      {
+       "id": "M",
+       "x": 300,
+       "y": 194
+      },
+      {
+       "id": "N",
+       "x": 300,
+       "y": 136
+      },
+      {
+       "id": "O",
+       "x": 233,
+       "y": 194
+      },
+      {
+       "id": "P",
+       "x": 233,
+       "y": 141
+      }
+     ],
+     "lines": [
+      {
+       "id": "l1",
+       "type": "cut",
+       "from": "A",
+       "to": "B",
+       "len": 123.7,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l2",
+       "type": "cut",
+       "from": "B",
+       "to": "C",
+       "len": 255.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l3",
+       "type": "cut",
+       "from": "C",
+       "to": "D",
+       "len": 60.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l4",
+       "type": "cut",
+       "from": "D",
+       "to": "E",
+       "len": 45.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l5",
+       "type": "cut",
+       "from": "E",
+       "to": "F",
+       "len": 130.4,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l6",
+       "type": "cut",
+       "from": "F",
+       "to": "G",
+       "len": 57.3,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l7",
+       "type": "cut",
+       "from": "G",
+       "to": "H",
+       "len": 150.1,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l8",
+       "type": "cut",
+       "from": "H",
+       "to": "A",
+       "len": 46.0,
+       "side": "front",
+       "loop": "out",
+       "edge": true
+      },
+      {
+       "id": "l9",
+       "type": "cut",
+       "from": "I",
+       "to": "J",
+       "len": 5.0,
+       "side": "front",
+       "loop": "h1"
+      },
+      {
+       "id": "l10",
+       "type": "cut",
+       "from": "J",
+       "to": "K",
+       "len": 12.0,
+       "side": "front",
+       "loop": "h1"
+      },
+      {
+       "id": "l11",
+       "type": "cut",
+       "from": "K",
+       "to": "L",
+       "len": 5.0,
+       "side": "front",
+       "loop": "h1"
+      },
+      {
+       "id": "l12",
+       "type": "cut",
+       "from": "L",
+       "to": "I",
+       "len": 12.0,
+       "side": "front",
+       "loop": "h1"
+      },
+      {
+       "id": "l13",
+       "type": "score",
+       "from": "M",
+       "to": "N",
+       "len": 58.0,
+       "side": "front",
+       "name": "dobla un poco hacia dentro"
+      },
+      {
+       "id": "l14",
+       "type": "pencil",
+       "from": "O",
+       "to": "P",
+       "len": 53.0,
+       "side": "front",
+       "name": "Cuaderna"
+      }
+     ],
+     "curves": [],
+     "loops": [
+      {
+       "id": "out",
+       "role": "outline",
+       "seq": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6",
+        "l7",
+        "l8"
+       ]
+      },
+      {
+       "id": "h1",
+       "role": "hole",
+       "seq": [
+        "l9",
+        "l10",
+        "l11",
+        "l12"
+       ]
+      }
+     ],
+     "strips": [],
+     "checks": [
+      {
+       "a": "A",
+       "b": "C",
+       "len": 376.0
+      }
+     ],
+     "anchors": [
+      "A",
+      "C"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "side_1.1",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (derecho)",
+     "text": "Marca los puntos A a P.",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "I",
+      "J",
+      "K",
+      "L",
+      "M",
+      "N",
+      "O",
+      "P"
+     ],
+     "lines": [],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 2,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "side_1.1",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (derecho)",
+     "text": "Une los puntos con la regla.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7",
+      "l8",
+      "l9",
+      "l10",
+      "l11",
+      "l12",
+      "l13",
+      "l14"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 3,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "side_1.1",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (derecho)",
+     "text": "Comprueba: de A a C deben salir 37,6 cm.",
+     "points": [],
+     "lines": [],
+     "curves": [],
+     "check": {
+      "a": "A",
+      "b": "C",
+      "len": 376.0
+     }
+    },
+    {
+     "n": 4,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "rib_1.1",
+     "piece": "rib_1",
+     "title": "Costilla de raíz",
+     "text": "Marca los puntos A a C.",
+     "points": [
+      "A",
+      "B",
+      "C"
+     ],
+     "lines": [],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 5,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "rib_1.1",
+     "piece": "rib_1",
+     "title": "Costilla de raíz",
+     "text": "Une los puntos con la regla.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2"
+     ],
+     "curves": [
+      "c1"
+     ],
+     "check": null
+    },
+    {
+     "n": 6,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "rib_1.1",
+     "piece": "rib_1",
+     "title": "Costilla de raíz",
+     "text": "Comprueba: de A a C deben salir 12,4 cm.",
+     "points": [],
+     "lines": [],
+     "curves": [],
+     "check": {
+      "a": "A",
+      "b": "C",
+      "len": 124.0
+     }
+    },
+    {
+     "n": 7,
+     "phase": "medio",
+     "pass": 1,
+     "item": "side_1.1",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (derecho)",
+     "text": "Corta hasta el papel de abajo, sin atravesarlo.",
+     "points": [],
+     "lines": [
+      "l13"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 8,
+     "phase": "cortar",
+     "pass": 1,
+     "item": "side_1.1",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (derecho)",
+     "text": "Corta primero los agujeros.",
+     "points": [],
+     "lines": [
+      "l9",
+      "l10",
+      "l11",
+      "l12"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 9,
+     "phase": "cortar",
+     "pass": 1,
+     "item": "side_1.1",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (derecho)",
+     "text": "Corta el contorno del todo.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 10,
+     "phase": "cortar",
+     "pass": 1,
+     "item": "rib_1.1",
+     "piece": "rib_1",
+     "title": "Costilla de raíz",
+     "text": "Corta el contorno del todo.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2"
+     ],
+     "curves": [
+      "c1"
+     ],
+     "check": null
+    },
+    {
+     "n": 11,
+     "phase": "marcar",
+     "pass": 2,
+     "item": "rib_1.2",
+     "piece": "rib_1",
+     "title": "Costilla de raíz",
+     "text": "Marca A y B, apoya la plantilla y repasa el borde.",
+     "points": [
+      "A",
+      "B"
+     ],
+     "lines": [
+      "l1",
+      "l2"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 12,
+     "phase": "marcar",
+     "pass": 2,
+     "item": "side_1.2",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (izquierdo)",
+     "text": "Marca A y C, apoya la plantilla dada la vuelta y repasa el borde.",
+     "points": [
+      "A",
+      "C"
+     ],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7",
+      "l8",
+      "l9",
+      "l10",
+      "l11",
+      "l12",
+      "l13",
+      "l14"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 13,
+     "phase": "medio",
+     "pass": 2,
+     "item": "side_1.2",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (izquierdo)",
+     "text": "Corta hasta el papel de abajo, sin atravesarlo.",
+     "points": [],
+     "lines": [
+      "l13"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 14,
+     "phase": "cortar",
+     "pass": 2,
+     "item": "rib_1.2",
+     "piece": "rib_1",
+     "title": "Costilla de raíz",
+     "text": "Corta el contorno del todo.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2"
+     ],
+     "curves": [
+      "c1"
+     ],
+     "check": null
+    },
+    {
+     "n": 15,
+     "phase": "cortar",
+     "pass": 2,
+     "item": "side_1.2",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (izquierdo)",
+     "text": "Corta primero los agujeros.",
+     "points": [],
+     "lines": [
+      "l9",
+      "l10",
+      "l11",
+      "l12"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 16,
+     "phase": "cortar",
+     "pass": 2,
+     "item": "side_1.2",
+     "piece": "side_1",
+     "title": "Lateral del fuselaje 1 (izquierdo)",
+     "text": "Corta el contorno del todo.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6",
+      "l7"
+     ],
+     "curves": [],
+     "check": null
+    }
+   ]
+  }
+ ],
+ "errors": {
+  "max_mm": 0.8,
+  "per_piece": {
+   "side_1": 0.8,
+   "rib_1": 0.8
+  },
+  "fits": {
+   "tabs": 4,
+   "tab_min": 0,
+   "tab_max": 0.4
+  }
+ }
+}

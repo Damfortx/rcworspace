@@ -1,0 +1,47 @@
+# mandos con la forma del ala (balsa): docs/avion/specs/mandos_forma_spec.md §5
+Alerones: pega las chapas, el listón y las costillitas; ponlos con cinta de tela|Ailerons: glue the sheets, the front strip and the riblets; attach them with cloth tape
+la chapa de arriba del alerón|the aileron top sheet
+la chapa de abajo del alerón|the aileron bottom sheet
+el listón del alerón|the aileron front strip
+la costillita del alerón|the aileron riblet
+las costillitas del alerón|the aileron riblets
+Alerones: ciérralos y ponlos|Ailerons: close them and attach them
+Pega las costillitas en sus líneas|Glue the riblets on their lines
+La de contrachapado es la del cuerno|The plywood one is for the control horn
+Pega el listón de delante, apoyado en los frentes inclinados|Glue the front strip, resting against the sloped fronts
+Pega el listón de delante en su línea, inclinado: arriba sale más que abajo|Glue the front strip on its line, tilted: the top sticks out farther than the bottom
+Cuando seque, lija a ras su canto de arriba|When dry, sand its top edge flush
+Lija fino, por dentro, el borde de atrás de la chapa de abajo|Sand the rear edge of the bottom sheet thin, on the inside
+Pega la chapa de arriba, con peso encima|Glue the top sheet, with weight on it
+Cuando seque, lija a ras el frente y los extremos|When dry, sand the front and the ends flush
+Ponlos con cinta de tela por arriba: la ranura queda por debajo|Attach them with cloth tape on top: the gap stays underneath
+Cada uno tiene que bajar 25° sin tocar|Each one must go down 25° without touching
+Alerón, chapa de abajo|Aileron, bottom sheet
+Alerón, chapa de arriba|Aileron, top sheet
+Alerón, listón de delante|Aileron, front strip
+Alerón, costillita del cuerno|Aileron, horn riblet
+Alerón, costillita {#}|Aileron, riblet {}
+Las líneas marcadas van hacia arriba: dicen dónde pega cada cosa|The marked lines face up: they show where everything is glued
+Lija fino, por dentro, el borde de atrás|Sand the rear edge thin, on the inside
+Dentro del alerón, de pie sobre su línea|Inside the aileron, standing on its line
+El cuerno se pega a ésta, por debajo, atravesando la chapa|The control horn is glued to this one, from below, through the sheet
+La parte alta va delante, contra el listón|The tall end goes in front, against the strip
+Delante del alerón, inclinado entre las dos chapas|At the front of the aileron, tilted between the two sheets
+Se apoya en el frente de las costillitas|It rests against the front of the riblets
+Va inclinado: arriba sale más que abajo|It is tilted: the top sticks out farther than the bottom
+Pégala la última, con peso encima|Glue it last, with weight on it
+Después, cinta de tela por arriba, a lo largo de la bisagra|Then cloth tape on top, along the hinge
+El cuerno va por debajo, a {} cm del extremo de dentro, pegado a la costillita de contrachapado|The control horn goes underneath, {} cm from the inner end, glued to the plywood riblet
+El cuerno va por debajo, a {} cm del extremo de dentro, pegado con epoxi a la chapa y al listón|The control horn goes underneath, {} cm from the inner end, glued with epoxy to the sheet and the strip
+Detrás del ala, por abajo|Behind the wing, underneath
+Detrás del ala, por arriba|Behind the wing, on top
+Alerón derecho: por dentro|Right aileron: the inside
+Alerón izquierdo: igual, en espejo|Left aileron: same, mirrored
+Pon la chapa de abajo sobre la mesa, con las líneas hacia arriba|Lay the bottom sheet on the table, lines facing up
+Repite el paso anterior, en espejo, con la chapa que lleva la letra L|Repeat the previous step, mirrored, with the sheet marked with the letter L
+Las costillitas y el listón valen para los dos lados: basta con darles la vuelta|The riblets and the strip fit both sides: just turn them over
+Cuando seque, lija a ras su canto de arriba y fino el borde de atrás|When dry, sand its top edge flush and the rear edge thin
+Ponlos con cinta de tela por arriba: tienen que bajar 25° sin tocar|Attach them with cloth tape on top: they must go down 25° without touching
+El cuerno va por debajo, con epoxi|The control horn goes underneath, with epoxy
+el larguero de atrás con la chapa de arriba del alerón|the rear spar with the aileron top sheet
+la chapa de arriba del alerón con el larguero de atrás|the aileron top sheet with the rear spar

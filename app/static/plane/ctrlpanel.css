@@ -1,0 +1,48 @@
+/* Taller de aviones RC — anexo 3 (lado página): lista de mandos, selector del tipo de refuerzo y tipos de larguero (ctrlpanel.js, refuerzos.js) */
+.ctrls{background:var(--p2);border-radius:9px;padding:7px 8px 4px}
+.ctrlplan{width:100%;height:auto;display:block;background:#16191e;border-radius:6px;margin:3px 0 6px}
+.ctrlplan .cpl{fill:#ece7dc14;stroke:#cfd6e0;stroke-width:1;vector-effect:non-scaling-stroke}
+.ctrlplan .cc{stroke-width:1.2;vector-effect:non-scaling-stroke;cursor:pointer}.ctrlplan .cc:hover{stroke-width:2.4}
+.ctrlplan .ccut{stroke:#fff;stroke-width:1;stroke-dasharray:4 3;opacity:.7;vector-effect:non-scaling-stroke}
+.ctrlplan .csv{fill:#1b1e23;stroke:#ffffffaa;stroke-width:1;stroke-dasharray:2 1.5;vector-effect:non-scaling-stroke}
+.ctrlplan text{font:9px system-ui;fill:var(--m);paint-order:stroke;stroke:#16191e;stroke-width:3px;pointer-events:none}
+.ctrlplan text.cn{fill:#fff;font-weight:700;text-anchor:middle}.ctrlplan text.e{text-anchor:end}
+.clist{display:flex;flex-direction:column;gap:5px;margin-bottom:6px}
+.ccard{border:1px solid var(--line);border-left:4px solid var(--cc,#f29a3b);border-radius:7px;background:#ffffff05}
+.ccard>summary{display:flex;align-items:center;gap:7px;padding:5px 4px 5px 8px;cursor:pointer;list-style:none;font-size:12.5px;min-width:0}
+.ccard>summary::-webkit-details-marker{display:none}
+
+.ccard .ccsw{width:11px;height:11px;border-radius:3px;flex:none}
+.ccard .ccr{color:var(--m);font-size:11.5px;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ccard .cst{font-size:10.5px;border-radius:5px;padding:1px 5px;white-space:nowrap}.cst.warn{background:#e8b93c26;color:#f3d27a}.cst.bad{background:#e5534b26;color:#ff9b94}
+.ccard .x{margin-left:auto;flex:none}
+.ccb{padding:4px 8px 2px}
+.seg.ctypes{display:grid;grid-template-columns:repeat(auto-fit,minmax(64px,1fr));gap:3px}
+.ctypes button,.ctypes button:first-child,.ctypes button:last-child{display:inline-flex;align-items:center;justify-content:center;gap:4px;font-size:11.5px;padding:4px 3px;min-width:0;margin:0;border-radius:6px;white-space:nowrap}
+.ctypes button i,.cadd button i{display:inline-block;width:8px;height:8px;border-radius:2px;flex:none}
+.ctypes button.on{background:var(--p3);border-color:var(--cc,#f29a3b);color:#fff;font-weight:600;position:relative;z-index:1}
+.cserv{border-top:1px dashed var(--line);padding-top:6px;margin-top:2px}
+.help.ok{color:#8fe0a6}
+.caddl{font-size:11.5px;color:var(--m);margin:2px 0 0}
+.cadd{margin-top:2px}.cadd button{display:inline-flex;align-items:center;justify-content:center;gap:5px;flex:1 1 30%;font-size:12px;padding:4px 6px;white-space:nowrap}
+/* selector del tipo de refuerzo con mini dibujos */
+.structsel{flex-wrap:nowrap}
+.structsel button{display:flex;flex-direction:column;align-items:center;gap:2px;padding:5px 2px 4px;font-size:11px;line-height:1.15;min-width:0}
+.structsel button span{white-space:normal;text-align:center}
+.structsel button.on{background:#2f4d73;border-color:var(--a);color:#fff;font-weight:600;position:relative;z-index:1}
+.structsel.compact button{font-size:10.5px;padding:4px 1px 3px}
+.structfld .fl button{flex:none}
+.sicon{display:block;overflow:visible}
+.sicon .sfill{fill:#cfd6e0;stroke:#cfd6e0;stroke-width:1}
+.sicon .sskin{fill:#ece7dc22;stroke:#cfd6e0;stroke-width:1}
+.sicon .srib{stroke:#5fd08a;stroke-width:1.2}.sicon .srib.b{stroke-width:2}
+.sicon .sedge{stroke:#ece7dc;stroke-width:2.6;stroke-linecap:round}
+.sicon .sspar{stroke:#4f9cf0;stroke-width:1.6}
+/* editor de refuerzos: tipos de larguero y bisagras de cada mando */
+.spsvg .bore{fill:#16191e;stroke:#4f9cf088;stroke-width:.8;vector-effect:non-scaling-stroke}
+.spsvg .rod.pr{fill:#5fd08a55;stroke:#5fd08a}
+.spsvg .ibeam{stroke:#5fd08a;stroke-width:2;fill:none;vector-effect:non-scaling-stroke}
+.spsvg .spoil{fill:none;stroke-width:3.5;stroke-linecap:round;opacity:.9;vector-effect:non-scaling-stroke}
+.sprow select.spk{max-width:74px}
+/* fila del larguero más compacta (con el tipo de larguero ya no cabía el ✕ en la misma línea) */
+.sprow{gap:4px}.sprow input{width:42px}.sprow select{padding:2px 2px;font-size:11.5px}.sprow .x{padding:2px 6px}

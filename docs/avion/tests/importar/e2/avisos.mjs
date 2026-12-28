@@ -1,0 +1,5 @@
+// Avisos del taller en los diseños convertidos: node e2/avisos.mjs <disenos.jsonl> [i/n]. Cuenta por nivel y compara con los del avión de partida (si es de los 36).
+import { readFileSync } from 'node:fs'; import { G, getAf, design, IDS } from '../lib.mjs';
+const [i, n] = (process.argv[3] || '0/1').split('/').map(Number), L = readFileSync(process.argv[2], 'utf8').trim().split('\n').map((l) => JSON.parse(l));
+const run = (d) => { const P = G.buildPreview(d, getAf); return G.checks(d, getAf, P.pieces).map((c) => ({ l: c.lvl, t: `${c.id} ${c.msg}`.replace(/<[^>]+>/g, '') })); };
+for (let j = i; j < L.length; j += n) { const { id, design: d } = L[j]; let own = []; const m = id.match(/^(?:real\/)?([a-z0-9_]+)(?:\/(\w+))?/); if (m && IDS.includes(m[1])) own = run(design(m[1], m[2] || 'def')).map((c) => c.t.replace(/[\d.,]+/g, '#')); let c; try { c = run(d); } catch (e) { c = [{ l: 'EXC', t: e.message }]; } console.log(JSON.stringify({ id, c: c.filter((x) => !own.includes(x.t.replace(/[\d.,]+/g, '#'))) })); }

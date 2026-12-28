@@ -1,0 +1,137 @@
+/* Taller de aviones RC — anexo 4: paneles libres (panels.js), asistente, marcas AUTO/MANUAL y panel «🧮 Cálculos» (assistant.js) */
+
+/* ---- rejilla: cada panel en su columna aunque el otro flote */
+#left{grid-column:1;grid-row:2}#view{grid-column:2;grid-row:2}#right{grid-column:3;grid-row:2}
+#toasts{right:calc(var(--rw,290px) + 14px)}
+/* vista 3D estrecha (panel ancho): la barra de vistas no se corta, se desliza */
+#vbar{max-width:calc(100% - 20px);overflow-x:auto;scrollbar-width:none}#vbar::-webkit-scrollbar{display:none}#vbar>*{flex:none}
+
+/* ---- paneles */
+.pnl{position:relative;min-width:0}
+.phead{display:flex;align-items:center;gap:4px;min-height:30px;padding:3px 6px 3px 12px;border-bottom:1px solid var(--line);user-select:none}
+#left>.phead{padding:3px 6px 3px 12px;font-size:12px;color:var(--m);font-weight:600;letter-spacing:.02em}
+#right>.rhead.phead{padding:5px 6px 5px 12px}
+.phead .pt{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pgrow{flex:1}
+.pbtn{background:transparent;border-color:transparent;color:var(--m);padding:1px 7px;font-size:12px;line-height:1.3;white-space:nowrap}
+.pbtn:hover{color:var(--t);background:var(--p2);border-color:var(--line)}
+.pbtn.on{background:var(--a);border-color:var(--a);color:#fff;font-size:12px}
+.pgrip{position:absolute;top:0;bottom:0;width:8px;cursor:col-resize;z-index:8;touch-action:none}
+#left>.pgrip{right:-4px}#right>.pgrip{left:-4px}
+.pgrip::after{content:'';position:absolute;top:0;bottom:0;left:3px;width:2px;background:transparent;transition:background .12s}
+.pgrip:hover::after,body.pdrag-ew .pgrip::after{background:var(--a)}
+.prs{position:absolute;display:none;z-index:9;touch-action:none}
+.pnl.pfloat .prs{display:block}
+.prs-n,.prs-s{left:10px;right:10px;height:7px;cursor:ns-resize}.prs-n{top:-3px}.prs-s{bottom:-3px}
+.prs-e,.prs-w{top:10px;bottom:10px;width:7px;cursor:ew-resize}.prs-e{right:-3px}.prs-w{left:-3px}
+.prs-ne,.prs-nw,.prs-se,.prs-sw{width:14px;height:14px}
+.prs-ne{top:-4px;right:-4px;cursor:nesw-resize}.prs-sw{bottom:-4px;left:-4px;cursor:nesw-resize}
+.prs-nw{top:-4px;left:-4px;cursor:nwse-resize}.prs-se{bottom:-4px;right:-4px;cursor:nwse-resize}
+.pnl.pfloat .prs-se::after{content:'';position:absolute;right:5px;bottom:5px;width:8px;height:8px;border-right:2px solid var(--m);border-bottom:2px solid var(--m);opacity:.7}
+.ptab{display:none}
+/* plegado (acoplado): queda una pestaña fina */
+.pnl.pfold:not(.pfloat)>*{display:none!important}
+.pnl.pfold:not(.pfloat)>.ptab{display:flex!important;align-items:flex-start;justify-content:center;width:100%;height:100%;padding:10px 0;border:0;border-radius:0;background:var(--p);color:var(--m)}
+.pnl.pfold:not(.pfloat)>.ptab:hover{background:var(--p2);color:var(--t)}
+.ptab span{writing-mode:vertical-rl;font-size:12px;font-weight:600;letter-spacing:.04em;white-space:nowrap}
+#left.pfold>.ptab span{transform:rotate(180deg)}
+/* flotante */
+.pnl.pfloat{position:fixed;z-index:15;border:1px solid var(--line);border-radius:10px;box-shadow:0 16px 44px #000c;overflow:visible;display:flex;flex-direction:column}
+.pnl.pfloat>.phead{cursor:move;background:var(--p2);border-radius:10px 10px 0 0}
+.pnl.pfloat>.pgrip{display:none}
+.pnl.pfloat.pfold{height:auto!important}.pnl.pfloat.pfold>.prs{display:none}
+.pnl.pfloat.pfold>:not(.phead):not(.prs){display:none!important}
+.pnl.pfloat.pfold>.phead{border-radius:10px;border-bottom:0}
+body.pdragging{user-select:none}body.pdrag-ew,body.pdrag-ew *{cursor:col-resize!important}body.pdrag-move,body.pdrag-move *{cursor:move!important}
+/* panel ancho: parámetros en 2 (o 3) columnas */
+#left.pwide .sec>.body{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:18px;align-items:start}
+#left.pwide3 .sec>.body{grid-template-columns:repeat(3,minmax(0,1fr))}
+#left.pwide .sec>.body>*:not(.fld[data-p]):not(.chkf){grid-column:1/-1}
+#left.pwide #steps .t{font-size:12.5px}
+#left.pwide .sec>.body>:not(.fld[data-p]):not(.chkf) svg{max-width:560px}   /* los editores dibujados no crecen sin fin */
+#right.pwide #stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:14px;align-items:start}
+#right.pwide #stats>.cgcard,#right.pwide #stats>.warn,#right.pwide #stats>details,#right.pwide #stats>.bal{grid-column:1/-1}
+#right.pwide .cx-cbody{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:12px;align-items:start}
+#right.pwide .cx-cbody>.cx-chead,#right.pwide .cx-cbody>.cx-cbtns,#right.pwide .cx-cbody>p{grid-column:1/-1}
+
+/* ---- botón de la barra y pista de la primera visita (la barra no parte los botones en dos líneas: el nombre encoge) */
+
+
+
+
+/* ---- marcas AUTO / MANUAL en los controles */
+
+
+
+
+.as-auto-btn{padding:0 8px;font-size:11px;line-height:17px;border-radius:9px;background:#4f9cf022;border-color:#4f9cf088;color:#cfe3ff;white-space:nowrap}
+.as-auto-btn:hover{background:var(--a);color:#fff}
+.as-sum{display:inline-flex;align-items:center;gap:5px;margin-left:auto;margin-right:8px;font-weight:400}
+
+/* ---- panel «🧮 Cálculos» */
+.calcs{margin:10px 0 4px;border:1px solid #7d86f255;border-radius:9px;background:#272b38}
+.calcs>summary{cursor:pointer;list-style:none;display:flex;align-items:baseline;gap:8px;padding:8px 10px;font-weight:700;font-size:13px;border-radius:9px}
+.calcs>summary::-webkit-details-marker{display:none}
+.calcs>summary small{color:var(--m);font-weight:400;font-size:11px;flex:1}
+
+.calcs[open]>summary{border-bottom:1px solid #7d86f233;border-radius:9px 9px 0 0}
+.cx-cbody{padding:6px 9px 8px}
+.cx-chead{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;margin:2px 0 6px}.cx-chead button{margin-left:auto}
+.cx-crow{padding:6px 0 7px;border-bottom:1px solid #ffffff0d;min-width:0}
+.cx-crow .cx-ch{display:flex;align-items:center;gap:6px}.cx-crow .cx-cl{color:var(--m);font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;flex:1;min-width:0}
+
+.cx-crow .cx-cb{padding:0 6px;font-size:11px;line-height:16px;background:transparent;color:var(--m)}
+.cx-crow .cx-ct{font-weight:700;font-size:13px;margin-top:2px}
+.cx-crow .cx-cv{font-size:11.5px;color:var(--t);margin-top:1px}.cx-crow .cx-cv b{font-weight:600}
+.cx-crow .cx-crec{color:#f3d27a}
+.cx-crow p{margin:3px 0 0;color:var(--m);font-size:11.5px;line-height:1.42}
+.cx-crow.cx-cman .cx-ct{color:#f3d27a}
+.cx-crow.cx-cinfo .cx-ct{font-weight:600}
+.cx-cmuted{color:var(--m);font-size:12px;line-height:1.45;margin:4px 0 8px}
+.cx-cbtns{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}.cx-cbtns button{font-size:12px}
+
+/* ---- ventana del asistente */
+
+
+
+
+
+.asin{display:flex;flex-wrap:wrap;align-items:flex-end;gap:8px 22px;padding:8px 16px 8px}
+
+.asin label{display:block;font-size:12px;color:var(--m);margin-bottom:3px}.asin label small{font-size:11px}
+
+
+
+
+
+
+
+
+@media (max-width:1000px){}
+@media (max-width:760px){}
+
+
+
+
+.who{display:inline-block;margin-top:1px;font-size:10.5px;padding:0 7px;border-radius:8px;line-height:16px}
+.who.g{background:#57c77a22;color:#8fe0a6}.who.b{background:#4f9cf022;color:#a9cdf7}.who.y{background:#e8b93c22;color:#f3d27a}.who.r{background:#e5534b22;color:#ff9b94}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,645 @@
+{
+ "type": "fw_zagi",
+ "name": "Ala volante",
+ "spans": {
+  "min": 600,
+  "def": 900,
+  "max": 1050
+ },
+ "designs": {
+  "min": {
+   "version": 1,
+   "type": "flying_wing",
+   "name": "Ala volante 0,6 m",
+   "wing": {
+    "airfoil": "mh45-il",
+    "tip_airfoil": null,
+    "span": 600,
+    "root_chord": 147,
+    "tip_chord": 87,
+    "sweep": 120,
+    "dihedral": 0,
+    "twist": -2,
+    "twist_auto": true,
+    "x": 60,
+    "z": 0,
+    "structure": {
+     "mode": "shell",
+     "wall": 1,
+     "rib_spacing": 50,
+     "rib_t": 1,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.27,
+      "d": 4,
+      "end": 0.9
+     }
+    ],
+    "ailerons": {
+     "on": false,
+     "hinge": 0.75,
+     "start": 0.45,
+     "end": 0.95,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 4,
+     "len": 135
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.22,
+     "end": 0.96,
+     "gap": 0.8
+    }
+   },
+   "htail": {
+    "on": false,
+    "airfoil": "naca:0009",
+    "span": 360,
+    "root_chord": 110,
+    "tip_chord": 80,
+    "sweep": 15,
+    "dihedral": 0,
+    "x": 640,
+    "z": 10,
+    "structure": {
+     "mode": "solid",
+     "wall": 1,
+     "rib_spacing": 50,
+     "rib_t": 1,
+     "rib_stations": null
+    },
+    "spars": [],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    }
+   },
+   "vtail": {
+    "on": false,
+    "airfoil": "naca:0009",
+    "height": 150,
+    "root_chord": 120,
+    "tip_chord": 70,
+    "sweep": 40,
+    "x": 630,
+    "z": 20,
+    "structure": {
+     "mode": "solid",
+     "wall": 1,
+     "rib_spacing": 50,
+     "rib_t": 1,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": false,
+    "length": 760,
+    "width": 70,
+    "height": 80,
+    "nose": 140,
+    "tail_w": 18,
+    "tail_h": 24,
+    "round": 0.6,
+    "wall": 1.2,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 40,
+     "len": 120
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 60,
+    "root_chord": 73,
+    "tip_chord": 37,
+    "sweep": 27,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": -36,
+    "length": 171,
+    "width": 42,
+    "height": 27,
+    "z": null,
+    "round": 0.7,
+    "wall": 1,
+    "foam": {
+     "dx": 44,
+     "k": 0.85
+    }
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 102,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true
+   },
+   "cuts": {
+    "wing": [
+     150
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 320,
+    "battery_g": 62,
+    "battery_len": 59,
+    "motor_g": 34,
+    "servo_g": 8,
+    "rx_esc_g": 26
+   },
+   "assist": {
+    "type": "fw_zagi",
+    "v": 3,
+    "span": 600,
+    "pos": null,
+    "auto": {
+     "wing": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   }
+  },
+  "def": {
+   "version": 1,
+   "type": "flying_wing",
+   "name": "Ala volante 0,9 m",
+   "wing": {
+    "airfoil": "mh45-il",
+    "tip_airfoil": null,
+    "span": 900,
+    "root_chord": 220,
+    "tip_chord": 130,
+    "sweep": 180,
+    "dihedral": 0,
+    "twist": -2,
+    "twist_auto": true,
+    "x": 60,
+    "z": 0,
+    "structure": {
+     "mode": "shell",
+     "wall": 1,
+     "rib_spacing": 50,
+     "rib_t": 1,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.27,
+      "d": 6,
+      "end": 0.9
+     }
+    ],
+    "ailerons": {
+     "on": false,
+     "hinge": 0.75,
+     "start": 0.45,
+     "end": 0.95,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.18,
+     "end": 0.96,
+     "gap": 0.8
+    }
+   },
+   "htail": {
+    "on": false,
+    "airfoil": "naca:0009",
+    "span": 360,
+    "root_chord": 110,
+    "tip_chord": 80,
+    "sweep": 15,
+    "dihedral": 0,
+    "x": 640,
+    "z": 10,
+    "structure": {
+     "mode": "solid",
+     "wall": 1,
+     "rib_spacing": 50,
+     "rib_t": 1,
+     "rib_stations": null
+    },
+    "spars": [],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    }
+   },
+   "vtail": {
+    "on": false,
+    "airfoil": "naca:0009",
+    "height": 150,
+    "root_chord": 120,
+    "tip_chord": 70,
+    "sweep": 40,
+    "x": 630,
+    "z": 20,
+    "structure": {
+     "mode": "solid",
+     "wall": 1,
+     "rib_spacing": 50,
+     "rib_t": 1,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": false,
+    "length": 760,
+    "width": 70,
+    "height": 80,
+    "nose": 140,
+    "tail_w": 18,
+    "tail_h": 24,
+    "round": 0.6,
+    "wall": 1.2,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 40,
+     "len": 120
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": -84,
+    "length": 257,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1,
+    "foam": {
+     "dx": 65,
+     "k": 0.85
+    }
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true
+   },
+   "cuts": {
+    "wing": [
+     225
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 620,
+    "battery_g": 115,
+    "battery_len": 79,
+    "motor_g": 52,
+    "servo_g": 12,
+    "rx_esc_g": 26
+   },
+   "assist": {
+    "type": "fw_zagi",
+    "v": 3,
+    "span": 900,
+    "pos": null,
+    "auto": {
+     "wing": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   }
+  },
+  "max": {
+   "version": 1,
+   "type": "flying_wing",
+   "name": "Ala volante 1,05 m",
+   "wing": {
+    "airfoil": "mh45-il",
+    "tip_airfoil": null,
+    "span": 1050,
+    "root_chord": 257,
+    "tip_chord": 152,
+    "sweep": 210,
+    "dihedral": 0,
+    "twist": -2,
+    "twist_auto": true,
+    "x": 60,
+    "z": 0,
+    "structure": {
+     "mode": "shell",
+     "wall": 1,
+     "rib_spacing": 50,
+     "rib_t": 1,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.27,
+      "d": 6,
+      "end": 0.9
+     }
+    ],
+    "ailerons": {
+     "on": false,
+     "hinge": 0.75,
+     "start": 0.45,
+     "end": 0.95,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 8,
+     "len": 235
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.18,
+     "end": 0.96,
+     "gap": 0.8
+    }
+   },
+   "htail": {
+    "on": false,
+    "airfoil": "naca:0009",
+    "span": 360,
+    "root_chord": 110,
+    "tip_chord": 80,
+    "sweep": 15,
+    "dihedral": 0,
+    "x": 640,
+    "z": 10,
+    "structure": {
+     "mode": "solid",
+     "wall": 1,
+     "rib_spacing": 50,
+     "rib_t": 1,
+     "rib_stations": null
+    },
+    "spars": [],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    }
+   },
+   "vtail": {
+    "on": false,
+    "airfoil": "naca:0009",
+    "height": 150,
+    "root_chord": 120,
+    "tip_chord": 70,
+    "sweep": 40,
+    "x": 630,
+    "z": 20,
+    "structure": {
+     "mode": "solid",
+     "wall": 1,
+     "rib_spacing": 50,
+     "rib_t": 1,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": false,
+    "length": 760,
+    "width": 70,
+    "height": 80,
+    "nose": 140,
+    "tail_w": 18,
+    "tail_h": 24,
+    "round": 0.6,
+    "wall": 1.2,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 40,
+     "len": 120
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 105,
+    "root_chord": 128,
+    "tip_chord": 64,
+    "sweep": 47,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": -90,
+    "length": 267,
+    "width": 70,
+    "height": 44,
+    "z": null,
+    "round": 0.7,
+    "wall": 1,
+    "foam": {
+     "dx": 85,
+     "k": 0.85
+    }
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 152,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true
+   },
+   "cuts": {
+    "wing": [
+     175,
+     350
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 830,
+    "battery_g": 157,
+    "battery_len": 102,
+    "motor_g": 65,
+    "servo_g": 12,
+    "rx_esc_g": 33
+   },
+   "assist": {
+    "type": "fw_zagi",
+    "v": 3,
+    "span": 1050,
+    "pos": null,
+    "auto": {
+     "wing": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   }
+  }
+ }
+}

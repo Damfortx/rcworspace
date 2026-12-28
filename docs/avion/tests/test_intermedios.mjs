@@ -1,0 +1,5 @@
+// Tamaños intermedios (cada 50 mm): ninguno puede pedir más de un 4 % de plomo. El delta de 75 cm pedía 565 g y las pruebas de tres tamaños no lo veían.   node test_intermedios.mjs [i n]
+const L = await import(process.cwd() + '/docs/avion/tests/tengo/lib.mjs'); const { SZ, diseno, bal } = L; const [i, n] = process.argv[3] ? process.argv.slice(2).map(Number) : [0, 1]; let c = 0, mal = 0;
+for (const T of SZ.TYPES.filter((_, k) => k % n === i)) { const S = new Set([T.span.min, T.span.def, T.span.max]); for (let s = Math.ceil(T.span.min / 50) * 50; s <= T.span.max; s += 50) S.add(s);
+  for (const s of [...S].sort((a, b) => a - b)) { c++; try { const d = diseno(T.id, s), b = bal(d), l = (b.ballast || 0), a = b.aft || 0, w = b.M || 1; if (l + a > 0.04 * w && ++mal) console.log('PLOMO', T.id, s, [T.span.min, T.span.def, T.span.max].includes(s) ? 'estándar' : 'intermedio', `${Math.round(l)} g delante, ${Math.round(a)} detrás de ${Math.round(w)}`); } catch (e) { mal++; console.log('ROTO', T.id, s, e.message.slice(0, 120)); } } }
+console.log(`${c} tamaños · ${mal} mal`); process.exit(mal ? 1 : 0);

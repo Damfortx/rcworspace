@@ -1,0 +1,41 @@
+# Python & virtual environments
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environment & secrets (NEVER commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Build outputs, precomputed caches & bundles
+build/
+deploy/ready/
+deploy/paquete/
+vendor/
+
+# Runtime logs & local state
+data/*.log
+data/ipad_key.txt
+data/shared/
+data/stats/
+data/community/
+
+# Node / frontend tooling (optional local esbuild)
+node_modules/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+*.bak
+*.orig

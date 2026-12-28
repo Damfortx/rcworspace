@@ -1,0 +1,24 @@
+"""«Todos los puntos», tamaño real, ajuste con la hoja y fijar, en la pantalla de trazar. Uso: tpuntos.py URL ancho alto idioma prefijo"""
+import sys,time,math; import os as _os; sys.path.insert(0, _os.path.abspath(_os.path.join(_os.path.dirname(__file__), '.')))
+from ui_cdp import Page
+U,w,h,lang,out=sys.argv[1],int(sys.argv[2]),int(sys.argv[3]),sys.argv[4],sys.argv[5]; bad=0
+def ok(c,t,x=''):
+    global bad; bad+=not c; print('  bien' if c else '  MAL ',t,'' if c else x,flush=True)
+p=Page(U+'/workshop?engine=server#new=trainer',w,h,lang=lang,ui='full',mobile=w<700); p.wait("window.plane&&plane.ready()",60); time.sleep(1)
+p.js("plane.method('foamboard');return 1"); time.sleep(1.5); p.js("plane.trace.open();return 1"); p.wait("plane.trace.data()&&!plane.trace.state().loading",40); p.js("plane.trace.start();return 1"); time.sleep(.8)
+p.shot(out+'_0.png'); p.click('.tr-top [data-t="all"]'); time.sleep(.6); st=lambda:p.js("return plane.trace.state()")
+s=st(); ok(s['all'],'el botón abre todos los puntos'); p.shot(out+'_1.png')
+n=p.js("return [document.querySelectorAll('[data-apt]').length, plane.trace.data().sheets[0].items.reduce((a,i)=>a+i.points.length+(i.curves||[]).reduce((b,c)=>b+(c.kind==='ordinates'?c.rows.length:0),0),0)]"); ok(n[0]==n[1]>0,f'la tabla trae los {n[1]} puntos de la plancha',n)
+g=p.js("const T=plane.trace.data().sheets[0].items[0].points[2];return [T.x,T.y,[...document.querySelectorAll('[data-apt]')][2].innerText]"); ok(all(('%g'%round(v/10,2)).replace('.',',' if lang=='es' else '.') in g[2].replace('.',',' if lang=='es' else '.') for v in g[:2]),'los números de la tabla son los del plano',g)
+p.click('[data-t="real"]'); time.sleep(.4); s=st(); ok(abs(s['percent']-100)<.01 and abs(s['pxmm']-96/25.4)<1e-3,'1:1 = 96 px por pulgada',s['pxmm']); p.shot(out+'_2.png'); z=s['zero']
+p.click('[data-z="1"]'); time.sleep(.3); s=st(); ok(abs(s['percent']-100.1)<.02,'+ sube una décima',s['percent']); ok(math.dist(z,s['zero'])<.6,'y la esquina del 0 no se mueve',[z,s['zero']])
+r=p.rect('[data-z="-1"]'); x,y=r[0],r[1]; p.mouse('mousePressed',x,y,'left',1,1); time.sleep(1.3); p.mouse('mouseReleased',x,y,'left',0,1); time.sleep(.1); a=st()['percent']; time.sleep(.4); s=st()['percent']; ok(a<99.4 and a==s,'mantener − baja seguido y para al soltar',[a,s])
+p.js("const i=document.querySelector('[data-zoom]');i.focus();i.value='87.3';i.dispatchEvent(new Event('change',{bubbles:true}));i.blur();return 1"); time.sleep(.2); ok(abs(st()['percent']-87.3)<.01,'se puede escribir 87,3',st()['percent'])
+p.click('[data-t="cal"]'); time.sleep(.4); p.shot(out+'_3.png'); L=p.js("const i=document.querySelector('[data-calmm]'),b=document.querySelector('.tr-calb path').getBoundingClientRect();i.value='120';return [+i.dataset.line,b.width]"); ok(abs(L[0]-L[1])<=2.1,'la línea mide lo que dice',L); p.click('[data-t="calok"]'); time.sleep(.4); s=st(); ok(abs(s['pxmm']-L[0]/120)<1e-6 and abs(s['percent']-100)<.01,'ajustar: 120 mm medidos = 120 mm del dibujo',s['pxmm'])
+p.click('[data-t="lock"]'); time.sleep(.2); a=st()['zero']; r=p.js("const b=document.querySelector('.tr-stage').getBoundingClientRect();return [b.x+b.width/2,b.y+b.height/3]"); p.drag(r[0],r[1],r[0]+60,r[1]+30); p.js("document.querySelector('.tr-stage').dispatchEvent(new WheelEvent('wheel',{deltaY:-100,bubbles:true,cancelable:true}));return 1"); time.sleep(.3); s=st(); ok(s['lock'] and s['zero']==a and abs(s['percent']-100)<.01,'fijado: ni el dedo ni la rueda lo mueven',[a,s['zero'],s['percent']]); p.click('[data-t="lock"]')
+p.drag(r[0],r[1],r[0]+60,r[1]+30); time.sleep(.3); ok(math.dist(st()['zero'],a)>20,'suelto: se arrastra')
+p.click('[data-t="fit"]') ; time.sleep(.3); p.js("document.querySelectorAll('[data-apt]')[3].click();return 1"); time.sleep(.4); ok(bool(st()['point']),'tocar una fila enseña ese punto'); p.shot(out+'_4.png')
+p.js("document.querySelector('.tr-say [data-t=all]').click();return 1"); time.sleep(.4); s=st(); ok(not s['all'] and s['step']==1,'volver al paso a paso, en el mismo paso',s['step'])
+ov=p.js("const o=[...document.querySelectorAll('.tr-zb,.tr-top')].map(e=>[e.className,e.scrollWidth-e.clientWidth]);const a=document.querySelector('.tr-zb').getBoundingClientRect(),b=document.querySelector('.tr-tools').getBoundingClientRect();return [o,a.right<=b.left+1,document.documentElement.scrollWidth-innerWidth]"); ok(all(v[1]<=1 for v in ov[0]) and ov[1] and ov[2]<=0,'nada se sale ni se pisa',ov)
+if lang=='en': print('  sin traducir:',p.js("return [...document.querySelectorAll('.tr *')].filter(e=>e.children.length===0&&/[áéíóúñ¿¡]|puntos|hoja|pantalla/i.test(e.textContent)).map(e=>e.textContent.slice(0,60)).slice(0,8)"))
+p.pump(); e=[str(x)[:200] for x in p.errors if 'cloudflare' not in str(x)]; ok(not e,'sin errores en la consola',e[:3]); p.close(); print('FIN',bad,'mal')

@@ -1,0 +1,2550 @@
+{
+ "motors": [
+  {
+   "name": "genérico 1404/1806 2300KV",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 1
+    }
+   ],
+   "kv": 2300,
+   "cells_min": 2,
+   "cells_max": 3,
+   "max_amps": 5.4,
+   "max_watts": null,
+   "weight_g": 18,
+   "shaft_mm": 2,
+   "props": [
+    {
+     "cells": 2,
+     "prop": "Gemfan 5030",
+     "amps": 4.4,
+     "watts": 35.7,
+     "thrust_g": 200,
+     "estimated": false,
+     "ok": true,
+     "note": "EMAX MT1806 2280KV; vatios derivados de 5,6 g/W"
+    },
+    {
+     "cells": 2,
+     "prop": "Gemfan 6030",
+     "amps": 4.6,
+     "watts": 34,
+     "thrust_g": 184,
+     "estimated": false,
+     "ok": true,
+     "note": "LDPOWER MT1806 2280KV a 7,4 V, 10684 rpm (extracto de buscador de la ficha). No da más empuje que la 5030"
+    },
+    {
+     "cells": 3,
+     "prop": "Gemfan 5030",
+     "amps": 7.2,
+     "watts": 89.3,
+     "thrust_g": 370,
+     "estimated": false,
+     "ok": false,
+     "note": "MT1806; por encima del límite prudente adoptado"
+    },
+    {
+     "cells": 3,
+     "prop": "Gemfan 6030",
+     "amps": 11,
+     "watts": 135,
+     "thrust_g": 485,
+     "estimated": false,
+     "ok": false,
+     "note": "MT1806; el autor de la prueba desaconseja 6 pulgadas"
+    }
+   ],
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "max_amps"
+   ],
+   "search_name": "1806 2300KV brushless motor",
+   "max_note": "Sin dato para un genérico. Límites publicados para distintos BE1806 2300KV: 5,4 A, 7,6 A (84,4 W) y 13,6 A; se adopta el menor.",
+   "warnings": "Comprar SOLO 1806. No se encontró ningún 1404 de 2300KV; los 1404 (2900-6000KV) no son equivalentes. Usar a 2S. Eje de 2 o 3 mm según marca.",
+   "source": "https://oscarliang.com/emax-mt2204-mt1806-motor-quadcopter-1804/ ; https://hobbyking.com/ldpower-mt1806-2280kv-brushless-multicopter-motor-cw.html ; https://rcdrone.top/products/dys-be1806-1400kv-2300kv-brushless-motor"
+  },
+  {
+   "name": "EMAX ECO II 1404",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 2
+    }
+   ],
+   "kv": 3700,
+   "cells_min": 2,
+   "cells_max": 4,
+   "max_amps": 12,
+   "max_watts": 170,
+   "weight_g": 8.6,
+   "shaft_mm": 1.5,
+   "props": [
+    {
+     "cells": 2,
+     "prop": "APC 6x4 Electric",
+     "amps": 11,
+     "watts": 83,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "Hélice fuera del rango del motor (2,5-4 pulgadas)"
+    },
+    {
+     "cells": 2,
+     "prop": "APC 5x4 Thin Electric",
+     "amps": 9,
+     "watts": 69,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "Fuera del rango 2,5-4 pulgadas"
+    }
+   ],
+   "exists": false,
+   "estimated": false,
+   "estimated_fields": [],
+   "real_product": "EMAX ECO Micro 1404 (3700/4800/6000KV)",
+   "max_note": "Pico, no continua (minoristas)",
+   "warnings": "No existe ECO II en tamaño 1404; los datos son del ECO Micro 1404. Motor de dron para 2,5-4 pulgadas: no usar en este paquete.",
+   "source": "https://speedyfpv.com/products/emax-eco-micro-1404-brushless-motor-2-4s-3700-4800-6000kv"
+  },
+  {
+   "name": "T-Motor F1404",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 3
+    }
+   ],
+   "kv": 3800,
+   "cells_min": 3,
+   "cells_max": 4,
+   "max_amps": 19,
+   "max_watts": 304,
+   "weight_g": 9.34,
+   "shaft_mm": 2,
+   "props": [
+    {
+     "cells": 4,
+     "prop": "GF3016",
+     "amps": 16.19,
+     "watts": 255,
+     "thrust_g": 325,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 4,
+     "prop": "HQ 3x3x3",
+     "amps": 19.4,
+     "watts": 305,
+     "thrust_g": 301,
+     "estimated": false,
+     "ok": false,
+     "note": "Sobrepasa el pico de 19 A"
+    },
+    {
+     "cells": 2,
+     "prop": "APC 5x4 Thin Electric",
+     "amps": 11,
+     "watts": 84,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "El motor no admite 2S"
+    },
+    {
+     "cells": 3,
+     "prop": "APC 5x4 Thin Electric",
+     "amps": 20,
+     "watts": 220,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "Sobrepasa el pico de 19 A"
+    }
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "max_note": "Pico de 60 s, KV3800. KV4600: 20 A/316 W, 3-4S. KV2900: 10,45 A/262 W, 4-6S",
+   "warnings": "Ninguna versión admite 2S según el fabricante. No sirve para el grupo 1.",
+   "source": "https://www.ligpower.com/product/f1404-fpv-motor.html"
+  },
+  {
+   "name": "Flash Hobby D2826 1400KV",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 1
+    }
+   ],
+   "kv": 1400,
+   "cells_min": 2,
+   "cells_max": 3,
+   "max_amps": 18.5,
+   "max_watts": 205,
+   "weight_g": 50,
+   "shaft_mm": 3.175,
+   "props": [
+    {
+     "cells": 2,
+     "prop": "9x4.7",
+     "amps": null,
+     "watts": null,
+     "thrust_g": null,
+     "estimated": false,
+     "ok": true,
+     "note": "Recomendada por el fabricante"
+    },
+    {
+     "cells": 3,
+     "prop": "7x4",
+     "amps": 11,
+     "watts": 114,
+     "thrust_g": 573,
+     "estimated": false,
+     "ok": true,
+     "note": "Recomendada por el fabricante a 3S; cifras medidas en un motor parecido (PROPDRIVE 2826 1350KV)"
+    },
+    {
+     "cells": 3,
+     "prop": "8x4.5",
+     "amps": 16,
+     "watts": 168,
+     "thrust_g": 772,
+     "estimated": false,
+     "ok": true,
+     "note": "Medido en PROPDRIVE 2826 1350KV; en el D2826 1400KV será algo más. Alternativa con poco margen"
+    },
+    {
+     "cells": 3,
+     "prop": "9x4.5",
+     "amps": 22.5,
+     "watts": 250,
+     "thrust_g": 1080,
+     "estimated": true,
+     "ok": false,
+     "note": "Medido en X2212 1400KV, aplicado aquí por mismo tamaño y KV"
+    }
+   ],
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "max_amps"
+   ],
+   "max_note": "Fabricante solo da 205 W; amperios = 205/11,1. Los 40 A de la hoja son del ESC.",
+   "warnings": "A 3S el fabricante pide 7x4, no 9 pulgadas.",
+   "source": "https://cdn.shopify.com/s/files/1/0076/7098/8859/files/D2826.pdf ; https://hobbyking.com/en_us/propdrive-v2-2826-1350kv-brushless-outrunner-motor.html"
+  },
+  {
+   "name": "SunnySky X2212 1400KV",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 2
+    }
+   ],
+   "kv": 1400,
+   "cells_min": 2,
+   "cells_max": 4,
+   "max_amps": 28,
+   "max_watts": 365,
+   "weight_g": 59,
+   "shaft_mm": 3.175,
+   "props": [
+    {
+     "cells": 3,
+     "prop": "APC 9x4.5 Electric",
+     "amps": 22.5,
+     "watts": 250,
+     "thrust_g": 1080,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 9x4.7",
+     "amps": 22.1,
+     "watts": 245,
+     "thrust_g": 1070,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 8x3.8",
+     "amps": 20.2,
+     "watts": 224,
+     "thrust_g": 950,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 8x6",
+     "amps": 22,
+     "watts": 244,
+     "thrust_g": 830,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 7x6",
+     "amps": 16,
+     "watts": 178,
+     "thrust_g": 600,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 4,
+     "prop": "APC 7x6",
+     "amps": 24.6,
+     "watts": 364,
+     "thrust_g": 930,
+     "estimated": false,
+     "ok": true,
+     "note": "Al límite de potencia"
+    },
+    {
+     "cells": 4,
+     "prop": "APC 9x4.5 Electric",
+     "amps": null,
+     "watts": null,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "Sin ensayo; superaría el límite (7x6 ya da 364 W)"
+    }
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "max_note": "28 A durante 15 s. La V3 es otra versión con otros límites.",
+   "warnings": "Con 9 pulgadas, solo 3S.",
+   "source": "https://www.buddyrc.com/products/sunnysky-x2212-brushless-motors"
+  },
+  {
+   "name": "T-Motor AT2312 1150KV",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 3
+    }
+   ],
+   "kv": 1150,
+   "cells_min": 2,
+   "cells_max": 4,
+   "max_amps": 25,
+   "max_watts": 350,
+   "weight_g": 60,
+   "shaft_mm": 4,
+   "props": [
+    {
+     "cells": 3,
+     "prop": "APC 9x6",
+     "amps": 18.03,
+     "watts": 200,
+     "thrust_g": 1029,
+     "estimated": false,
+     "ok": true,
+     "note": "8960 rpm"
+    },
+    {
+     "cells": 3,
+     "prop": "APC 10x4.7",
+     "amps": 22.63,
+     "watts": 244,
+     "thrust_g": 1244,
+     "estimated": false,
+     "ok": false,
+     "note": "7656 rpm; supera el límite de 6500 rpm si es Slow Fly"
+    },
+    {
+     "cells": 4,
+     "prop": "APC 8x6",
+     "amps": 22.44,
+     "watts": 326,
+     "thrust_g": 1222,
+     "estimated": false,
+     "ok": true,
+     "note": "11400 rpm"
+    },
+    {
+     "cells": 3,
+     "prop": "APC 9x4.5 Electric",
+     "amps": 15,
+     "watts": 165,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 9x4.7 Slow Fly",
+     "amps": 17,
+     "watts": 190,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "Unas 9000 rpm; la hélice admite 7222"
+    }
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "max_note": "Pico de 180 s",
+   "source": "https://uav-en.tmotor.com/2019/Motors_0226/211.html"
+  },
+  {
+   "name": "Flash Hobby D2836 1120KV",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 1
+    }
+   ],
+   "kv": 1120,
+   "cells_min": 2,
+   "cells_max": 3,
+   "max_amps": 30,
+   "max_watts": 336,
+   "weight_g": 70,
+   "shaft_mm": 4,
+   "props": [
+    {
+     "cells": 3,
+     "prop": "APC 9x6",
+     "amps": 19.95,
+     "watts": 233,
+     "thrust_g": 1008,
+     "estimated": false,
+     "ok": true,
+     "note": "Medido en D2836EVO 1100KV"
+    },
+    {
+     "cells": 3,
+     "prop": "10x5",
+     "amps": 23,
+     "watts": 250,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": true,
+     "note": "Coherente con PROPDRIVE 2836: 17 A (1000KV) y 26 A (1200KV) con 10x4.7 a 3S"
+    },
+    {
+     "cells": 2,
+     "prop": "11x7",
+     "amps": null,
+     "watts": null,
+     "thrust_g": null,
+     "estimated": false,
+     "ok": true,
+     "note": "Recomendada por el fabricante"
+    },
+    {
+     "cells": 4,
+     "prop": "10x5",
+     "amps": 36,
+     "watts": null,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "Pasa de su potencia y de 3S"
+    }
+   ],
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "max_amps"
+   ],
+   "max_note": "Fabricante solo da 336 W; amperios = 336/11,1.",
+   "warnings": "La hoja dice 7,4-11,1 V pero también lista 4S con 7x3. Tomar 3S como máximo. El EVO es otro motor.",
+   "source": "https://cdn.shopify.com/s/files/1/0076/7098/8859/files/D2836.pdf ; https://cdn.shopify.com/s/files/1/0076/7098/8859/files/D2836EVO.pdf"
+  },
+  {
+   "name": "SunnySky X2216 1250KV",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 2
+    }
+   ],
+   "kv": 1250,
+   "cells_min": 2,
+   "cells_max": 4,
+   "max_amps": 28,
+   "max_watts": 392,
+   "weight_g": 72,
+   "shaft_mm": 3.175,
+   "props": [
+    {
+     "cells": 3,
+     "prop": "APC 10x5 Electric",
+     "amps": 25,
+     "watts": 280,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": true,
+     "note": "Margen de ~10%"
+    },
+    {
+     "cells": 3,
+     "prop": "APC 10x4.7",
+     "amps": 29,
+     "watts": 322,
+     "thrust_g": 1350,
+     "estimated": false,
+     "ok": false,
+     "note": "Supera los 28 A"
+    },
+    {
+     "cells": 3,
+     "prop": "APC 9x6",
+     "amps": 20.8,
+     "watts": 231,
+     "thrust_g": 1040,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 9x4.5",
+     "amps": 17.5,
+     "watts": 194,
+     "thrust_g": 980,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 8x6",
+     "amps": 17,
+     "watts": 189,
+     "thrust_g": 780,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 4,
+     "prop": "APC 8x6",
+     "amps": 26.5,
+     "watts": 392,
+     "thrust_g": 1210,
+     "estimated": false,
+     "ok": true,
+     "note": "Justo en el límite de 392 W"
+    },
+    {
+     "cells": 4,
+     "prop": "APC 10x5 Electric",
+     "amps": 41,
+     "watts": 600,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "Muy por encima del límite"
+    }
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "max_note": "28 A durante 30 s. Una tienda da 40 A/30 s y 600 W para la V3: confirmar versión; ni así queda margen a 4S con 10x5.",
+   "warnings": "Con 10x5, solo 3S.",
+   "source": "http://en.rcsunnysky.com/x-fixedwingseries/1144.html"
+  },
+  {
+   "name": "T-Motor AT2814 1050KV",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 3
+    }
+   ],
+   "kv": 1050,
+   "cells_min": 3,
+   "cells_max": 4,
+   "max_amps": 50,
+   "max_watts": 700,
+   "weight_g": 107,
+   "shaft_mm": 5,
+   "props": [
+    {
+     "cells": 4,
+     "prop": "APC 10x5.5",
+     "amps": 39.83,
+     "watts": 582,
+     "thrust_g": 2274,
+     "estimated": false,
+     "ok": true,
+     "note": "11297 rpm"
+    },
+    {
+     "cells": 4,
+     "prop": "APC 10x5 Electric",
+     "amps": 38,
+     "watts": 555,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": true
+    },
+    {
+     "cells": 4,
+     "prop": "APC 11x5.5",
+     "amps": 46.09,
+     "watts": 669,
+     "thrust_g": 2553,
+     "estimated": false,
+     "ok": true,
+     "note": "Al límite"
+    },
+    {
+     "cells": 3,
+     "prop": "APC 12x6",
+     "amps": 36.08,
+     "watts": 393,
+     "thrust_g": 1988,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 13x6.5",
+     "amps": 42.37,
+     "watts": 458,
+     "thrust_g": 2196,
+     "estimated": false,
+     "ok": true
+    }
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "max_note": "Pico de 180 s",
+   "warnings": "No admite 2S. 12x6 y 13x6.5 solo a 3S.",
+   "source": "https://store.tmotor.com/goods.php?id=791"
+  },
+  {
+   "name": "Flash Hobby D3542 1000KV",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 1
+    }
+   ],
+   "kv": 1000,
+   "cells_min": 2,
+   "cells_max": 4,
+   "max_amps": 37,
+   "max_watts": 543,
+   "weight_g": 130,
+   "shaft_mm": 5,
+   "props": [
+    {
+     "cells": 3,
+     "prop": "12x6",
+     "amps": 36.7,
+     "watts": 439,
+     "thrust_g": 1867,
+     "estimated": false,
+     "ok": true,
+     "note": "Medido en D3542EVO 1000KV con APC. Un motor parecido (PROPDRIVE 3542) da 446 W"
+    },
+    {
+     "cells": 3,
+     "prop": "10x5",
+     "amps": 26.84,
+     "watts": 326,
+     "thrust_g": 1451,
+     "estimated": false,
+     "ok": true,
+     "note": "EVO"
+    },
+    {
+     "cells": 3,
+     "prop": "APC 11x7",
+     "amps": 40.27,
+     "watts": 478,
+     "thrust_g": 1615,
+     "estimated": false,
+     "ok": false,
+     "note": "EVO; dentro de potencia, sobre los 37 A prudentes"
+    },
+    {
+     "cells": 3,
+     "prop": "APC 13x6.5",
+     "amps": 50.28,
+     "watts": 586,
+     "thrust_g": 2136,
+     "estimated": false,
+     "ok": false,
+     "note": "EVO; supera 543 W"
+    },
+    {
+     "cells": 4,
+     "prop": "10x5",
+     "amps": 37,
+     "watts": 511,
+     "thrust_g": 2017,
+     "estimated": false,
+     "ok": true,
+     "note": "Medido en PROPDRIVE 3542 1000KV; 6% de margen"
+    },
+    {
+     "cells": 4,
+     "prop": "11x5",
+     "amps": null,
+     "watts": null,
+     "thrust_g": null,
+     "estimated": false,
+     "ok": false,
+     "note": "Recomendada por el fabricante, pero 11x5.5 da 51 A y 684 W en un motor parecido"
+    },
+    {
+     "cells": 4,
+     "prop": "12x6",
+     "amps": 55,
+     "watts": 840,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "Muy por encima de 543 W"
+    }
+   ],
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "max_amps"
+   ],
+   "max_note": "Fabricante solo da 543 W; amperios = 543/14,8 (límite a 4S). El EVO declara 50,28 A/60 s y 585,2 W.",
+   "warnings": "12x6 solo a 3S. A 4S, 10x5 como máximo.",
+   "source": "https://cdn.shopify.com/s/files/1/0076/7098/8859/files/D3542.pdf ; https://cdn.shopify.com/s/files/1/0076/7098/8859/files/D3542EVO.pdf ; https://hobbyking.com/en_us/propdrive-v2-3542-1000kv-brushless-outrunner-motor.html"
+  },
+  {
+   "name": "SunnySky X2820 800KV",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 2
+    }
+   ],
+   "kv": 800,
+   "cells_min": 3,
+   "cells_max": 5,
+   "max_amps": 46,
+   "max_watts": 700,
+   "weight_g": 138,
+   "shaft_mm": 5,
+   "props": [
+    {
+     "cells": 4,
+     "prop": "APC 12x6 Electric",
+     "amps": 32.7,
+     "watts": 484,
+     "thrust_g": 2240,
+     "estimated": false,
+     "ok": true,
+     "note": "Vatios calculados a 14,8 V"
+    },
+    {
+     "cells": 4,
+     "prop": "APC 12x8",
+     "amps": 38.5,
+     "watts": 570,
+     "thrust_g": 2300,
+     "estimated": false,
+     "ok": true,
+     "note": "Vatios calculados"
+    },
+    {
+     "cells": 4,
+     "prop": "APC 13x6.5",
+     "amps": 37.5,
+     "watts": 555,
+     "thrust_g": 2500,
+     "estimated": false,
+     "ok": true,
+     "note": "Vatios calculados"
+    },
+    {
+     "cells": 4,
+     "prop": "APC 13x8",
+     "amps": 45.2,
+     "watts": 669,
+     "thrust_g": 2790,
+     "estimated": false,
+     "ok": true,
+     "note": "Al límite"
+    },
+    {
+     "cells": 5,
+     "prop": "APC 12x6 Electric",
+     "amps": 49,
+     "watts": 900,
+     "thrust_g": null,
+     "estimated": true,
+     "ok": false,
+     "note": "Supera 46 A y 700 W"
+    }
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "max_note": "46 A durante 30 s",
+   "warnings": "No admite 6S.",
+   "source": "https://www.readymaderc.com/products/details/sunnysky-x2820-800kv-brushless-motor"
+  },
+  {
+   "name": "T-Motor AT2820 880KV",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 3
+    }
+   ],
+   "kv": 880,
+   "cells_min": 3,
+   "cells_max": 4,
+   "max_amps": 45,
+   "max_watts": 700,
+   "weight_g": 139,
+   "shaft_mm": 5,
+   "props": [
+    {
+     "cells": 4,
+     "prop": "APC 12x6 Electric",
+     "amps": 42,
+     "watts": 613,
+     "thrust_g": 2755,
+     "estimated": false,
+     "ok": true,
+     "note": "9413 rpm; 7% de margen"
+    },
+    {
+     "cells": 4,
+     "prop": "APC 11x7",
+     "amps": 39.03,
+     "watts": 571,
+     "thrust_g": 2362,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 13x6.5",
+     "amps": 32.73,
+     "watts": 359,
+     "thrust_g": 2039,
+     "estimated": false,
+     "ok": true
+    },
+    {
+     "cells": 3,
+     "prop": "APC 14x7",
+     "amps": 39.48,
+     "watts": 429,
+     "thrust_g": 2269,
+     "estimated": false,
+     "ok": true
+    }
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "max_note": "Pico de 180 s",
+   "warnings": "Máximo 4S. 13x6.5 y 14x7 solo a 3S.",
+   "source": "https://store.tmotor.com/goods.php?id=792"
+  }
+ ],
+ "props": [
+  {
+   "name": "Gemfan 5030/6030",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 1
+    }
+   ],
+   "diameter_in": 5,
+   "pitch_in": 3,
+   "max_rpm": null,
+   "weight_g": null,
+   "hole_mm": 5,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "variants": [
+    {
+     "prop": "5030",
+     "diameter_in": 5,
+     "pitch_in": 3,
+     "hole_mm": 5
+    },
+    {
+     "prop": "6030",
+     "diameter_in": 6,
+     "pitch_in": 3,
+     "hole_mm": 4.9
+    }
+   ],
+   "warnings": "Elegir 5030 de 2 palas. Sin rpm máximas publicadas.",
+   "source": "https://hobbyking.com/en_us/gemfan-propeller-5x3-black-cw-ccw-2pcs-1.html"
+  },
+  {
+   "name": "APC 6x4 Electric",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 2
+    }
+   ],
+   "diameter_in": 6,
+   "pitch_in": 4,
+   "max_rpm": 25000,
+   "weight_g": null,
+   "hole_mm": 6.35,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "No monta directo en eje de 1,5 mm.",
+   "source": "https://www.apcprop.com/wp-content/uploads/2022/03/APC-Propeller-RPM-Limits-rev5.pdf"
+  },
+  {
+   "name": "APC 5x4 Thin Electric",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 3
+    }
+   ],
+   "diameter_in": 5,
+   "pitch_in": 4,
+   "max_rpm": 30000,
+   "weight_g": null,
+   "hole_mm": null,
+   "exists": null,
+   "estimated": false,
+   "estimated_fields": [],
+   "substitute": "APC 5x3 Thin Electric (LP05030E)",
+   "warnings": "Bipala no encontrada; solo se confirmó una 5x4E de 3 palas. El límite de rpm sale de la fórmula de la serie.",
+   "source": "https://www.apcprop.com/wp-content/uploads/2022/03/APC-Propeller-RPM-Limits-rev5.pdf ; https://motionrc.com/products/apc-5x3-thin-electric-propeller-lp05030e"
+  },
+  {
+   "name": "Gemfan 9x4.5 Nylon",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 1
+    }
+   ],
+   "diameter_in": 9,
+   "pitch_in": 4.5,
+   "max_rpm": null,
+   "weight_g": null,
+   "hole_mm": 6,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Suele venir en par CW/CCW. Evitar versiones de 3 palas. Sin rpm máximas publicadas.",
+   "source": "https://hobbyking.com/gemfan-glass-nylon-propeller-9x4-5-grey-cw-ccw-2pcs.html"
+  },
+  {
+   "name": "APC 9x4.5 Electric",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 2
+    }
+   ],
+   "diameter_in": 9,
+   "pitch_in": 4.5,
+   "max_rpm": 16667,
+   "weight_g": 17.9,
+   "hole_mm": 6.35,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "source": "https://www.apcprop.com/wp-content/uploads/2022/03/APC-Propeller-RPM-Limits-rev5.pdf ; https://www.readymaderc.com/products/details/apc-9x4-5e-prop"
+  },
+  {
+   "name": "APC 9x4.7 Slow Fly",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 3
+    }
+   ],
+   "diameter_in": 9,
+   "pitch_in": 4.7,
+   "max_rpm": 7222,
+   "weight_g": 9.07,
+   "hole_mm": 6.35,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "65000/diámetro. No usar con los motores de esta lista a 3S.",
+   "source": "https://www.apcprop.com/wp-content/uploads/2022/03/APC-Propeller-RPM-Limits-rev5.pdf"
+  },
+  {
+   "name": "Gemfan 10x5",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 1
+    }
+   ],
+   "diameter_in": 10,
+   "pitch_in": 5,
+   "max_rpm": null,
+   "weight_g": 12.3,
+   "hole_mm": 9.4,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Pedir la de avión de 2 palas; la 1050 Cinelifter/Macroquad tiene 3 palas y consume más.",
+   "source": "https://nem.gr/Gemfan-APC-Style-10x5-inches-Precision-Propeller-RC-Model-Airplanes-Modellers"
+  },
+  {
+   "name": "APC 10x5 Electric",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 2
+    }
+   ],
+   "diameter_in": 10,
+   "pitch_in": 5,
+   "max_rpm": 15000,
+   "weight_g": null,
+   "hole_mm": 6.35,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "source": "https://www.apcprop.com/wp-content/uploads/2022/03/APC-Propeller-RPM-Limits-rev5.pdf"
+  },
+  {
+   "name": "XOAR PJA 10x5",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 3
+    }
+   ],
+   "diameter_in": 10,
+   "pitch_in": 5,
+   "max_rpm": 12000,
+   "weight_g": 17,
+   "hole_mm": 6,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "engine": "gas",
+   "substitute": "APC 10x5 Electric",
+   "warnings": "Serie de gasolina/glow. Límite leído en un listado de Amazon, no en XOAR.",
+   "source": "https://www.xoarintl.com/rc-propellers/gas-props/PJA-Sport-Prop-Type-A-Beechwood-Propeller/"
+  },
+  {
+   "name": "Master Airscrew 12x6",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 1
+    }
+   ],
+   "diameter_in": 12,
+   "pitch_in": 6,
+   "max_rpm": null,
+   "weight_g": 27.2,
+   "hole_mm": 6.35,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "search_name": "Master Airscrew Electric Only 12x6",
+   "warnings": "Pedir 'Electric Only' de 2 palas. Sin rpm máximas publicadas.",
+   "source": "https://www.masterairscrew.com/products/electric-only-12x6-propeller"
+  },
+  {
+   "name": "APC 12x6 Electric",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 2
+    }
+   ],
+   "diameter_in": 12,
+   "pitch_in": 6,
+   "max_rpm": 12500,
+   "weight_g": null,
+   "hole_mm": 6.35,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "source": "https://www.apcprop.com/wp-content/uploads/2022/03/APC-Propeller-RPM-Limits-rev5.pdf"
+  },
+  {
+   "name": "XOAR 12x6",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 3
+    }
+   ],
+   "diameter_in": 12,
+   "pitch_in": 6,
+   "max_rpm": 12000,
+   "weight_g": 22,
+   "hole_mm": 6,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "search_name": "XOAR electric beechwood 12x6",
+   "warnings": "La PJA12X6 es de gasolina; existe una XOAR eléctrica de haya 12x6 (Hoellein). Peso, agujero y rpm son de la PJA; no hay ensayo de esta hélice con el AT2820.",
+   "source": "https://hoelleinshop.com/en/products/xoar-electric-beechwood-prop-12x6.oembed"
+  }
+ ],
+ "escs": [
+  {
+   "name": "Flycolor 20A",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 1
+    }
+   ],
+   "amps": 20,
+   "burst_amps": 30,
+   "cells_min": 2,
+   "cells_max": 4,
+   "has_bec": true,
+   "bec_v": 5,
+   "bec_v_options": [
+    5
+   ],
+   "bec_a": 2,
+   "bec_peak_a": null,
+   "bec_type": null,
+   "battery_connector": null,
+   "motor_connector": null,
+   "weight_g": 23,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "search_name": "Flycolor FlyDragon Lite 20A",
+   "warnings": "Pedir 'FlyDragon Lite 20A'. Otras series Flycolor son de dron y varias no llevan BEC. La 'Lite Plus' da 5,5 V y solo 2-3S. Conector sin confirmar.",
+   "source": "https://racer.lt/lt/catalog/item/flycolor-flydragon-lite-20a-2-4s-brushless-esc-with-5v-2a-bec-for-rc-airplane-17306.html"
+  },
+  {
+   "name": "Hobbywing Skywalker 20A V2",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 2
+    }
+   ],
+   "amps": 20,
+   "burst_amps": 40,
+   "cells_min": 2,
+   "cells_max": 3,
+   "has_bec": true,
+   "bec_v": 5,
+   "bec_v_options": [
+    5
+   ],
+   "bec_a": 3,
+   "bec_peak_a": null,
+   "bec_type": "lineal",
+   "battery_connector": "none",
+   "motor_connector": "bullet 3.5",
+   "weight_g": 19,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "No admite 4S. Soldar XT30.",
+   "source": "https://cdn.shopify.com/s/files/1/0087/9050/7597/files/HW-SMA202DUL01_Skywalker_V2-Manual-20230618.pdf"
+  },
+  {
+   "name": "Castle Talon 25",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 3
+    }
+   ],
+   "amps": 25,
+   "burst_amps": null,
+   "cells_min": 2,
+   "cells_max": 6,
+   "has_bec": true,
+   "bec_v": 5.5,
+   "bec_v_options": [
+    5.5
+   ],
+   "bec_a": 3,
+   "bec_peak_a": 8,
+   "bec_type": "conmutado",
+   "battery_connector": "none",
+   "motor_connector": "none",
+   "weight_g": 17.9,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "El '8A' es pico; continuo 3 A. 5,5 V fijos: sin margen con ES9051. Soldar conectores.",
+   "source": "https://www.buddyrc.com/products/castle-creations-talon-series-escs-25amp-no-data-logging-robust-bec-copy"
+  },
+  {
+   "name": "Flycolor 30A",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 1
+    }
+   ],
+   "amps": 30,
+   "burst_amps": null,
+   "cells_min": 2,
+   "cells_max": 4,
+   "has_bec": true,
+   "bec_v": 5,
+   "bec_v_options": [
+    5
+   ],
+   "bec_a": 2,
+   "bec_peak_a": null,
+   "bec_type": null,
+   "battery_connector": "XT60",
+   "motor_connector": "bullet 3.5",
+   "weight_g": 25,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "search_name": "Flycolor FlyDragon Lite 30A",
+   "warnings": "BEC de solo 2 A. La Fairy 30A (1 A) y la de multirrotor no convienen. Confirmar en el anuncio que trae XT60.",
+   "source": "https://reach.dog/shop/flight-model/products/brushless-speed-controllers-esc-20a-30a-40a-50a-for-fixed-wing-rc-model ; https://www.amazon.com/FLYCOLOR-Flycolor-Lite-Esc/dp/B0D6G9MNJD"
+  },
+  {
+   "name": "Skywalker 30A V2",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 2
+    }
+   ],
+   "amps": 30,
+   "burst_amps": 50,
+   "cells_min": 3,
+   "cells_max": 4,
+   "has_bec": true,
+   "bec_v": 5,
+   "bec_v_options": [
+    5
+   ],
+   "bec_a": 5,
+   "bec_peak_a": null,
+   "bec_type": "conmutado",
+   "battery_connector": "none",
+   "motor_connector": "bullet 3.5",
+   "weight_g": 33,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "No sirve a 2S. La web del fabricante dice 40/60 A; el manual, 30/50 A: usar 30. Soldar XT60.",
+   "source": "https://cdn.shopify.com/s/files/1/0087/9050/7597/files/HW-SMA202DUL01_Skywalker_V2-Manual-20230618.pdf"
+  },
+  {
+   "name": "Spektrum Avian 45A Smart Lite",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 3
+    }
+   ],
+   "amps": 45,
+   "burst_amps": null,
+   "cells_min": 3,
+   "cells_max": 4,
+   "has_bec": true,
+   "bec_v": 6,
+   "bec_v_options": [
+    6,
+    7.2,
+    8.4
+   ],
+   "bec_a": 8,
+   "bec_peak_a": 25,
+   "bec_type": null,
+   "battery_connector": "IC3",
+   "motor_connector": "bullet 3.5",
+   "weight_g": null,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "bec_a",
+    "bec_peak_a"
+   ],
+   "bec_v_default": null,
+   "warnings": "Dejar en 6 V. No tiene 5 V. Ajuste de fábrica sin confirmar: medirlo antes de enchufar servos. La tensión intermedia es 7,2 o 7,4 según la página.",
+   "source": "https://www.spektrumrc.com/product/SPMXAE45D.html"
+  },
+  {
+   "name": "TOYTENSI 40A",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 1
+    }
+   ],
+   "amps": 40,
+   "burst_amps": 60,
+   "cells_min": 2,
+   "cells_max": 4,
+   "has_bec": true,
+   "bec_v": 5,
+   "bec_v_options": [
+    5,
+    6
+   ],
+   "bec_a": 4,
+   "bec_peak_a": null,
+   "bec_type": "conmutado",
+   "battery_connector": "XT60",
+   "motor_connector": "bullet 3.5",
+   "weight_g": null,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "asin": "B0CQHKQMBD",
+   "warnings": "Hay otra casi igual para barco con refrigeración por agua (B0D94RRZPQ): no comprar esa.",
+   "source": "https://manuals.plus/asin/B0CQHKQMBD"
+  },
+  {
+   "name": "Skywalker 40A V2",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 2
+    }
+   ],
+   "amps": 40,
+   "burst_amps": 60,
+   "cells_min": 3,
+   "cells_max": 4,
+   "has_bec": true,
+   "bec_v": 5,
+   "bec_v_options": [
+    5
+   ],
+   "bec_a": 5,
+   "bec_peak_a": null,
+   "bec_type": "conmutado",
+   "battery_connector": "none",
+   "motor_connector": "bullet 3.5",
+   "weight_g": 36,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "No sirve a 2S. Soldar XT60.",
+   "source": "https://cdn.shopify.com/s/files/1/0087/9050/7597/files/HW-SMA202DUL01_Skywalker_V2-Manual-20230618.pdf"
+  },
+  {
+   "name": "Spektrum Avian 60A",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 3
+    }
+   ],
+   "amps": 60,
+   "burst_amps": 80,
+   "cells_min": 3,
+   "cells_max": 6,
+   "has_bec": true,
+   "bec_v": 6,
+   "bec_v_options": [
+    6,
+    7.2
+   ],
+   "bec_a": 7,
+   "bec_peak_a": 20,
+   "bec_type": "conmutado",
+   "battery_connector": "IC3",
+   "motor_connector": "bullet 3.5",
+   "weight_g": 56,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "bec_v_default": null,
+   "warnings": "No tiene 5 V. SPMXAE1060 trae IC3; SPMXAE1060C trae IC5. Con batería XT60 hace falta adaptador.",
+   "source": "https://www.spektrumrc.com/ProdInfo/Files/62796_SmartESC_Spec_Chart.pdf"
+  },
+  {
+   "name": "Flycolor 60A",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 1
+    }
+   ],
+   "amps": 60,
+   "burst_amps": 80,
+   "cells_min": 3,
+   "cells_max": 6,
+   "has_bec": true,
+   "bec_v": 5,
+   "bec_v_options": [
+    5,
+    6,
+    7.4
+   ],
+   "bec_a": 5,
+   "bec_peak_a": null,
+   "bec_type": null,
+   "battery_connector": "XT60",
+   "motor_connector": "bullet 3.5",
+   "weight_g": 87.5,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "search_name": "Flycolor FlyDragon Lite 60A",
+   "bec_v_default": 5,
+   "warnings": "Pedir 'FlyDragon LITE 60A'. La SLIM 60A no lleva BEC. Nunca poner el interruptor en 7,4 V.",
+   "source": "https://www.hobbywater.com/products/flycolor-30a-120a-lite-esc"
+  },
+  {
+   "name": "Skywalker 60A V2",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 2
+    }
+   ],
+   "amps": 60,
+   "burst_amps": 80,
+   "cells_min": 3,
+   "cells_max": 6,
+   "has_bec": true,
+   "bec_v": 5,
+   "bec_v_options": [
+    5
+   ],
+   "bec_a": 7,
+   "bec_peak_a": null,
+   "bec_type": "conmutado",
+   "battery_connector": "none",
+   "motor_connector": "bullet 4.0",
+   "weight_g": 68,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "No confundir con el 60A UBEC antiguo. Soldar XT60.",
+   "source": "https://cdn.shopify.com/s/files/1/0087/9050/7597/files/HW-SMA202DUL01_Skywalker_V2-Manual-20230618.pdf"
+  },
+  {
+   "name": "Castle Talon 60",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 3
+    }
+   ],
+   "amps": 60,
+   "burst_amps": null,
+   "cells_min": 2,
+   "cells_max": 6,
+   "has_bec": true,
+   "bec_v": 6,
+   "bec_v_options": [
+    6,
+    8
+   ],
+   "bec_a": 8,
+   "bec_peak_a": 20,
+   "bec_type": "conmutado",
+   "battery_connector": "none",
+   "motor_connector": "none",
+   "weight_g": 57,
+   "for_airplane": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "bec_v_default": 6,
+   "warnings": "El '20A' es pico; continuo 8 A. Nunca poner 8 V con estos servos. Soldar conectores.",
+   "source": "https://motionrc.com/products/castle-creations-talon-60a-esc-with-20a-bec-010-0163-00"
+  }
+ ],
+ "batteries": [
+  {
+   "name": "Ovonic 2S 850 XT30",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 1
+    }
+   ],
+   "cells": 2,
+   "mah": 850,
+   "c_label": 120,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT30",
+   "weight_g": 47,
+   "size_mm": [
+    55.6,
+    23.6,
+    17.5
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "warnings": "Otras versiones (35C, 100C) usan otro conector.",
+   "source": "https://ampow.com/products/2-ovonic-2s-lipo-battery-850mah-2s1p-120c-7-4v-lipo-battery-with-xt30-plug-for-100mm-to-140mm-brushless-whoop-drones-tinywhoop"
+  },
+  {
+   "name": "CNHL 2S 850 XT30",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 2
+    }
+   ],
+   "cells": 2,
+   "mah": 850,
+   "c_label": 70,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT30",
+   "weight_g": 58,
+   "size_mm": [
+    60,
+    30,
+    17
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "source": "https://chinahobbyline.com/products/cnhl-ministar-series-850mah-7-4v-2s-70c-lipo-battery-with-xt30-plug"
+  },
+  {
+   "name": "Tattu 2S 850 XT30",
+   "uses": [
+    {
+     "group": 1,
+     "tier": 3
+    }
+   ],
+   "cells": 2,
+   "mah": 850,
+   "c_label": 95,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT30",
+   "weight_g": 40,
+   "size_mm": [
+    74.5,
+    16.8,
+    15.1
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "beginner_ok": false,
+   "substitute": "Ovonic 2S 850 XT30",
+   "warnings": "Solo se encontró en versión HV de 7,6 V, no la normal de 7,4 V. Nunca usar el modo LiHV del cargador en una LiPo normal. No recomendada a principiantes.",
+   "source": "https://genstattu.com/tattu-850mah-2s-7-6v-hv-95c-lipo-battery-long-pack-with-xt30-plug"
+  },
+  {
+   "name": "Ovonic 3S 1500 XT60",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 1
+    }
+   ],
+   "cells": 3,
+   "mah": 1500,
+   "c_label": 120,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT60",
+   "weight_g": 136,
+   "size_mm": [
+    72.7,
+    35.7,
+    26
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "warnings": "Peso publicado entre 121 y 146 g.",
+   "source": "https://us.ovonicshop.com/products/2-x-ovonic-11-1v-120c-1500mah-3s-lipo-battery-with-xt60-plug-lipo-voltage-checker-for-fpv-freestyle-racing-long-range-fpv-drones-cinewhoops"
+  },
+  {
+   "name": "CNHL Black 3S 1500",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 2
+    }
+   ],
+   "cells": 3,
+   "mah": 1500,
+   "c_label": 130,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT60",
+   "weight_g": 125,
+   "size_mm": [
+    78,
+    33,
+    24
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "warnings": "Datos de la V2.0; hay otra de 100C más pesada.",
+   "source": "https://chinahobbyline.com/collections/normal-votlage/products/cnhl-black-series-v2-0-1500mah-11-1v-3s-130c-lipo-battery-with-xt60-plug"
+  },
+  {
+   "name": "Spektrum Smart 3S 1500",
+   "uses": [
+    {
+     "group": 2,
+     "tier": 3
+    }
+   ],
+   "cells": 3,
+   "mah": null,
+   "c_label": null,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "IC3",
+   "weight_g": null,
+   "size_mm": null,
+   "hv": false,
+   "exists": false,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "substitute": {
+    "name": "Spektrum Smart G2 3S 1300 30C IC3 (SPMX133S30)",
+    "mah": 1300,
+    "c_label": 30,
+    "connector": "IC3",
+    "weight_g": 111,
+    "size_mm": [
+     78,
+     35,
+     25
+    ]
+   },
+   "warnings": "No se encontró en 1500 mAh; sí 1300 y 2200.",
+   "source": "https://www.spektrumrc.com/product/11.1v-1300mah-3s-30c-smart-g2-lipo-battery-ic3/SPMX133S30.html"
+  },
+  {
+   "name": "Ovonic 3S 2200 35C",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 1
+    }
+   ],
+   "cells": 3,
+   "mah": 2200,
+   "c_label": 35,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT60",
+   "weight_g": 139,
+   "size_mm": [
+    75,
+    33,
+    25
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "source": "https://www.ampow.com/products/ovonic-3s-35c-2200mah-lipo-battery"
+  },
+  {
+   "name": "CNHL 4S 2200 XT60",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 2
+    }
+   ],
+   "cells": 4,
+   "mah": 2200,
+   "c_label": 40,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT60",
+   "weight_g": 211,
+   "size_mm": [
+    106,
+    34,
+    28
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "warnings": "4S: no usar con el X2216 1250KV y hélice 10x5. Hay versión Shorty (183 g, 78x34x35).",
+   "source": "https://chinahobbyline.com/products/cnhl-black-series-2200mah-14-8v-4s-40c-lipo-battery-with-xt60-plug"
+  },
+  {
+   "name": "Gens Ace 4S 2200",
+   "uses": [
+    {
+     "group": 3,
+     "tier": 3
+    }
+   ],
+   "cells": 4,
+   "mah": 2200,
+   "c_label": 60,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT60",
+   "weight_g": 204,
+   "size_mm": [
+    91.6,
+    43.1,
+    23.6
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "warnings": "Datos de GEA224S60X6GT (60C, XT60). También hay Soaring 30C XT60 (GEA224S30X6GT, 214 g, 107x35x27). La de 45C suele traer EC3 o Deans.",
+   "source": "https://gensace.de/products/gea224s60x6gt ; https://horizonhobby.com/product/14.8v-2200mah-4s-60c-g-tech-lipo-battery-xt60/GEA224S60X6GT.html"
+  },
+  {
+   "name": "Ovonic 4S 3300",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 1
+    }
+   ],
+   "cells": 4,
+   "mah": 3300,
+   "c_label": 35,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "EC3",
+   "weight_g": 300,
+   "size_mm": [
+    138,
+    43,
+    25
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "warnings": "Lleva EC3, no XT60. Con XT60, Ovonic tiene la 4S 3400 60C. 4S: no usar con D3542 1000KV y 12x6.",
+   "source": "https://www.ovonicshop.com/products/ovonic-35c-3300mah-4s1p-14-8v-with-ec3-plug-lipo-battery-for-rc-aircraft"
+  },
+  {
+   "name": "CNHL 4S 3300",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 2
+    }
+   ],
+   "cells": 4,
+   "mah": 3300,
+   "c_label": 40,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT60",
+   "weight_g": 369,
+   "size_mm": [
+    136,
+    44,
+    31
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "source": "https://chinahobbyline.com/products/cnhl-3300mah-14-8v-4s-40c-lipo-battery-with-xt60-plug"
+  },
+  {
+   "name": "Gens Ace 4S 4000",
+   "uses": [
+    {
+     "group": 4,
+     "tier": 3
+    }
+   ],
+   "cells": 4,
+   "mah": 4000,
+   "c_label": 60,
+   "c_real": null,
+   "c_calc": 25,
+   "connector": "XT60",
+   "weight_g": 408,
+   "size_mm": [
+    162,
+    45,
+    26
+   ],
+   "hv": false,
+   "exists": true,
+   "estimated": true,
+   "estimated_fields": [
+    "c_calc"
+   ],
+   "warnings": "Muy larga. La altura publicada varía (26 o 38 mm).",
+   "source": "https://gensace.de/products/gens-ace-g-tech-4000mah-60c-14-8v"
+  }
+ ],
+ "servos": [
+  {
+   "name": "EMAX ES9051",
+   "aliases": [],
+   "uses": [
+    {
+     "group": 1,
+     "tier": 1
+    }
+   ],
+   "weight_g": 4.1,
+   "size_mm": [
+    19.7,
+    8.3,
+    23.3
+   ],
+   "torque_kgcm_4v8": 0.8,
+   "torque_kgcm_6v": null,
+   "volt_min": 4,
+   "volt_max": 5.5,
+   "stall_a": null,
+   "class": "sub-micro",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Máximo 5,5 V: prohibido con BEC de 6 V.",
+   "source": "https://alofthobbies.com/products/emax-es9051-servo-0-8kg-11-11-oz-in-09-sec-4-1-grams"
+  },
+  {
+   "name": "EMAX ES08MD II",
+   "aliases": [],
+   "uses": [
+    {
+     "group": 1,
+     "tier": 2
+    }
+   ],
+   "weight_g": 13,
+   "size_mm": [
+    23,
+    11.5,
+    24
+   ],
+   "torque_kgcm_4v8": 1.6,
+   "torque_kgcm_6v": 2.0,
+   "volt_min": 4.8,
+   "volt_max": 6,
+   "stall_a": null,
+   "class": "9g",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Cuatro pesan 52 g: demasiado para menos de 300 g.",
+   "source": "https://www.rotorama.com/assets/docs/394dce6cabeb549fc55e8793485c6253/48060-1/emax-es08md-ii-manual-en.pdf"
+  },
+  {
+   "name": "Hitec HS-5055MG",
+   "aliases": [],
+   "uses": [
+    {
+     "group": 1,
+     "tier": 3
+    }
+   ],
+   "weight_g": 9.5,
+   "size_mm": [
+    22.8,
+    11.6,
+    24
+   ],
+   "torque_kgcm_4v8": 1.3,
+   "torque_kgcm_6v": 1.6,
+   "volt_min": 4.8,
+   "volt_max": 6,
+   "stall_a": 0.7,
+   "class": "9g",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "source": "https://hitecrcd.com/hs-5055mg-economy-metal-gear-feather-servo/"
+  },
+  {
+   "name": "MG90S",
+   "aliases": [],
+   "uses": [
+    {
+     "group": 2,
+     "tier": 1
+    }
+   ],
+   "weight_g": 13.4,
+   "size_mm": [
+    22.8,
+    12.2,
+    28.5
+   ],
+   "torque_kgcm_4v8": 1.8,
+   "torque_kgcm_6v": 2.2,
+   "volt_min": 4.8,
+   "volt_max": 6,
+   "stall_a": 0.7,
+   "class": "9g",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Muchos clones. Probar antes de volar.",
+   "source": "https://protosupplies.com/product/servo-motor-micro-mg90s/"
+  },
+  {
+   "name": "EMAX ES08MA II",
+   "aliases": [
+    "ES08MA II"
+   ],
+   "uses": [
+    {
+     "group": 2,
+     "tier": 2
+    },
+    {
+     "group": 3,
+     "tier": 1
+    }
+   ],
+   "weight_g": 12,
+   "size_mm": [
+    23,
+    11.5,
+    24
+   ],
+   "torque_kgcm_4v8": 1.6,
+   "torque_kgcm_6v": 2.0,
+   "volt_min": 4.8,
+   "volt_max": 6,
+   "stall_a": null,
+   "class": "9g",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "No confundir con la versión HV ni la 'reverse'.",
+   "source": "https://littlebirdelectronics.com.au/products/emax-es08ma-ii-12g-mini-metal-gear-analog-servo-for-rc-model"
+  },
+  {
+   "name": "Hitec HS-65MG",
+   "aliases": [
+    "HS-65MG"
+   ],
+   "uses": [
+    {
+     "group": 2,
+     "tier": 3
+    },
+    {
+     "group": 3,
+     "tier": 2
+    }
+   ],
+   "weight_g": 11.9,
+   "size_mm": [
+    23.6,
+    11.6,
+    24
+   ],
+   "torque_kgcm_4v8": 1.8,
+   "torque_kgcm_6v": 2.2,
+   "volt_min": 4.8,
+   "volt_max": 6,
+   "stall_a": 1.2,
+   "class": "9g",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "source": "https://hitecrcd.com/hs-65mg-metal-gear-analog-micro-servo/"
+  },
+  {
+   "name": "HS-5087MH",
+   "aliases": [
+    "Hitec HS-5087MH"
+   ],
+   "uses": [
+    {
+     "group": 3,
+     "tier": 3
+    }
+   ],
+   "weight_g": 21.9,
+   "size_mm": [
+    29,
+    13,
+    29.4
+   ],
+   "torque_kgcm_4v8": 3.6,
+   "torque_kgcm_6v": 4.3,
+   "volt_min": 3.5,
+   "volt_max": 8.4,
+   "stall_a": 1.75,
+   "class": "mini",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Hitec indica 3,5-8,4 V y par a 4,8/6 V; otras fichas dan 6-7,4 V para las mismas cifras. A 5 V puede tener menos fuerza. Usar 6 V o más. No cabe en huecos de 9 g.",
+   "source": "https://hitecrcd.com/hs-5087mh-hv-premium-digital-metal-gear-micro-servo"
+  },
+  {
+   "name": "MG996R",
+   "aliases": [],
+   "uses": [
+    {
+     "group": 4,
+     "tier": 1
+    }
+   ],
+   "weight_g": 55,
+   "size_mm": [
+    40.7,
+    19.7,
+    42.9
+   ],
+   "torque_kgcm_4v8": 9.4,
+   "torque_kgcm_6v": 11,
+   "volt_min": 4.8,
+   "volt_max": 6,
+   "stall_a": 2.5,
+   "class": "estándar",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Unas fichas dicen 6,6 o 7,2 V; usar 6 V. No comprar la versión de giro continuo 360.",
+   "source": "https://core-electronics.com.au/mg996r-metal-gear-servo-11-kg-cm.html.plain.md"
+  },
+  {
+   "name": "HS-322HD",
+   "aliases": [
+    "Hitec HS-322HD"
+   ],
+   "uses": [
+    {
+     "group": 4,
+     "tier": 2
+    }
+   ],
+   "weight_g": 43,
+   "size_mm": [
+    40,
+    20,
+    36.5
+   ],
+   "torque_kgcm_4v8": 3.0,
+   "torque_kgcm_6v": 3.7,
+   "volt_min": 4.8,
+   "volt_max": 6,
+   "stall_a": 0.8,
+   "class": "estándar",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "source": "https://hitecrcd.com/hs-322hd-standard-heavy-duty-servo/"
+  },
+  {
+   "name": "HS-645MG",
+   "aliases": [
+    "Hitec HS-645MG"
+   ],
+   "uses": [
+    {
+     "group": 4,
+     "tier": 3
+    }
+   ],
+   "weight_g": 55.2,
+   "size_mm": [
+    40.6,
+    19.8,
+    37.8
+   ],
+   "torque_kgcm_4v8": 7.7,
+   "torque_kgcm_6v": 9.6,
+   "volt_min": 4.8,
+   "volt_max": 6,
+   "stall_a": 2.5,
+   "class": "estándar",
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Hitec publica ahora 3,5-6,8 V; se deja 6 V por prudencia. Nunca 7,4 ni 8 V.",
+   "source": "https://hitecrcd.com/products/servos/analog/sport-2/hs-645mg/product ; https://media.digikey.com/pdf/Data%20Sheets/Hi-Tech/HS-645MG.pdf"
+  }
+ ],
+ "receivers": [
+  {
+   "name": "FlySky FS-iA6B",
+   "uses": [
+    {
+     "group": 5,
+     "tier": null
+    }
+   ],
+   "channels": 6,
+   "telemetry": true,
+   "protocol": "AFHDS 2A",
+   "radios": "FlySky AFHDS 2A (FS-i6, i6S, i6X)",
+   "volt_min": 4,
+   "volt_max": 8.4,
+   "weight_g": 14.9,
+   "size_mm": [
+    47,
+    26.2,
+    15
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "No funciona con ELRS.",
+   "source": "https://originhobbies.com/wp-content/uploads/2025/11/FS-iA6B-User-manual-20240327.pdf"
+  },
+  {
+   "name": "RadioMaster ER6",
+   "uses": [
+    {
+     "group": 5,
+     "tier": null
+    }
+   ],
+   "channels": 6,
+   "telemetry": true,
+   "protocol": "ELRS 2.4 GHz",
+   "radios": "Emisora o módulo ELRS 2,4 GHz",
+   "volt_min": 4.5,
+   "volt_max": 8.4,
+   "weight_g": 14.5,
+   "size_mm": [
+    43,
+    25,
+    15
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "No funciona con FlySky ni con ELRS 868/915. FCC o LBT según región.",
+   "source": "https://radiomasterrc.com/products/er6-2-4ghz-elrs-pwm-receiver"
+  },
+  {
+   "name": "RadioMaster ER8",
+   "uses": [
+    {
+     "group": 5,
+     "tier": null
+    }
+   ],
+   "channels": 8,
+   "telemetry": true,
+   "protocol": "ELRS 2.4 GHz",
+   "radios": "Emisora o módulo ELRS 2,4 GHz",
+   "volt_min": 4.5,
+   "volt_max": 8.4,
+   "weight_g": 16.5,
+   "size_mm": [
+    43,
+    30,
+    15
+   ],
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "No funciona con FlySky ni con ELRS 868/915. FCC o LBT según región.",
+   "source": "https://motionrc.com/products/radiomaster-er8-8-channel-elrs-pwm-receiver-hp0157-rx-er8"
+  }
+ ],
+ "filaments": [
+  {
+   "name": "eSUN PLA+",
+   "uses": [
+    {
+     "group": 5,
+     "tier": null
+    }
+   ],
+   "density_g_cm3": 1.23,
+   "density_foamed_g_cm3": null,
+   "print_temp_min_c": 210,
+   "print_temp_max_c": 230,
+   "hdt_c": 53,
+   "foaming": false,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Se ablanda hacia 53 C. Datos de agregadores.",
+   "source": "https://simplyprint.io/filaments/esun-3d/pla-plus"
+  },
+  {
+   "name": "eSUN ePLA-LW",
+   "uses": [
+    {
+     "group": 5,
+     "tier": null
+    }
+   ],
+   "density_g_cm3": 1.2,
+   "density_foamed_g_cm3": 0.54,
+   "print_temp_min_c": 190,
+   "print_temp_max_c": 270,
+   "hdt_c": 53,
+   "foaming": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Espuma a 210-270 C; por encima de 250 C exige hotend metálico. Calibrar flujo.",
+   "source": "https://www.esun3d.com/uploads/eSUN_ePLA-LW-Filament_TDS_V4.02.pdf"
+  },
+  {
+   "name": "ColorFabb LW-PLA",
+   "uses": [
+    {
+     "group": 5,
+     "tier": null
+    }
+   ],
+   "density_g_cm3": 1.21,
+   "density_foamed_g_cm3": 0.4,
+   "print_temp_min_c": 195,
+   "print_temp_max_c": 260,
+   "hdt_c": null,
+   "foaming": true,
+   "exists": true,
+   "estimated": false,
+   "estimated_fields": [],
+   "warnings": "Espuma desde unos 230 C. Densidad sin espumar publicada entre 1,21 y 1,43; espumada entre 0,40 y 0,48. Calibrar flujo.",
+   "source": "https://colorfabb.com/de/how-to-print-with-lw-pla"
+  }
+ ],
+ "amazon": {
+  "checked": "2026-12-23",
+  "agreement_updated": "2025-10-15",
+  "policies_updated": "2026-04-14",
+  "disclosure_required_en": "As an Amazon Associate I earn from qualifying purchases.",
+  "disclosure_es": "Como Afiliado de Amazon, percibo dinero con las compras elegibles.",
+  "link_label_en": "(paid link)",
+  "link_label_es": "(enlace pagado)",
+  "link_rel": "sponsored nofollow noopener",
+  "search_url": "https://www.amazon.com/s?k={query}&tag={tag}",
+  "product_url": "https://www.amazon.com/dp/{asin}/ref=nosim?tag={tag}",
+  "rules": [
+   {
+    "point": 1,
+    "topic": "Aviso obligatorio",
+    "allowed": true,
+    "rule": "La frase inglesa debe verse clara y destacada en el sitio, y cada enlace necesita un aviso propio cercano.",
+    "do": "En español, mostrar la frase inglesa literal y su traducción al lado, junto a los botones y en el pie.",
+    "dont": "No usar solo la traducción. No hacer otras declaraciones públicas sobre la participación en el programa ni sugerir respaldo de Amazon.",
+    "source": "https://affiliate-program.amazon.com/help/operating/agreement (sec. 5) ; https://affiliate-program.amazon.com/help/node/topic/GHQNZAU6669EZS98",
+    "verified": true
+   },
+   {
+    "point": 2,
+    "topic": "Enlaces a búsquedas",
+    "allowed": true,
+    "rule": "Permitidos si el sitio tiene contenido original relevante para el enlace; la etiqueta va en cada URL.",
+    "do": "Explicar la pieza y qué valores comprobar; botón 'Buscar en Amazon'.",
+    "dont": "No afirmar que el enlace lleva a un producto concreto si abre una búsqueda. No poner datos del usuario en URL ni subetiquetas.",
+    "source": "https://affiliate-program.amazon.com/help/operating/policies (Participation Requirements 2)",
+    "verified": true
+   },
+   {
+    "point": 3,
+    "topic": "Incrustar Amazon",
+    "allowed": false,
+    "rule": "Prohibido mostrar Amazon o parte de él en un marco o WebView (6(n)); tampoco enlaces en pop-under, anuncios de transición o capas (6(o)).",
+    "do": "Tarjetas propias con enlace normal.",
+    "dont": "No usar iframes, widgets antiguos ni imágenes de SiteStripe.",
+    "source": "https://affiliate-program.amazon.com/help/operating/policies (6(n), 6(o))",
+    "verified": true
+   },
+   {
+    "point": 4,
+    "topic": "Precios, estrellas y fotos sin API",
+    "allowed": false,
+    "rule": "Solo si los sirve Amazon o vienen de su API.",
+    "do": "'Ver precio en Amazon' e imágenes propias.",
+    "dont": "No escribir precios, estrellas, reseñas ni copiar fotos.",
+    "source": "https://affiliate-program.amazon.com/help/operating/policies (2(b), 6(t))",
+    "verified": true
+   },
+   {
+    "point": 5,
+    "topic": "API de productos",
+    "allowed": null,
+    "rule": "PA-API 5 retirada; Creators API exige 10 ventas calificadas en 30 días.",
+    "do": "Lanzar sin API.",
+    "dont": "No depender de la API.",
+    "source": "https://affiliate-program.amazon.com/creatorsapi/docs/en-us/introduction",
+    "verified": false
+   },
+   {
+    "point": 6,
+    "topic": "Añadir todo al carrito",
+    "allowed": null,
+    "rule": "El enlace responde y pide iniciar sesión, pero su página de documentación redirige al aviso de retiro y no se halló permiso vigente ni prueba de comisión.",
+    "do": "Dejarlo fuera del lanzamiento; un enlace por pieza. Preguntar por escrito a Associates antes de usarlo.",
+    "dont": "No abrirlo sin clic ni ofrecerlo como garantizado.",
+    "source": "https://webservices.amazon.com/paapi5/documentation/add-to-cart-form.html",
+    "verified": true
+   },
+   {
+    "point": 7,
+    "topic": "Correo, PDF e impresos",
+    "allowed": null,
+    "rule": "Prohibido fuera de línea, en impresos y ebooks (sec. 4). En correo o SMS solo si el usuario lo pidió.",
+    "do": "En PDF e impresos, enlazar a la página del taller.",
+    "dont": "No meter enlaces con etiqueta ni logos en PDF, impresos o ebooks.",
+    "source": "https://affiliate-program.amazon.com/help/operating/policies (sec. 4)",
+    "verified": true
+   },
+   {
+    "point": 8,
+    "topic": "Pedir apoyo o dar incentivos",
+    "allowed": false,
+    "rule": "Prohibido pedir apoyo mediante los enlaces o dar cualquier incentivo por usarlos.",
+    "do": "Texto neutro: 'Ver en Amazon (enlace pagado)'.",
+    "dont": "No escribir 'apóyanos comprando aquí', 'ayúdanos a mantener esto gratis' ni ofrecer premios o donaciones.",
+    "source": "https://affiliate-program.amazon.com/help/node/topic/G8TW5AE9XL2VX9VM ; https://affiliate-program.amazon.com/help/operating/policies (6(g))",
+    "verified": true
+   },
+   {
+    "point": 9,
+    "topic": "rel y noreferrer",
+    "allowed": null,
+    "rule": "No se puede ocultar la URL del sitio de origen (6(v)) ni que el destino es Amazon (6(w)). Amazon no nombra noreferrer.",
+    "do": "rel='sponsored nofollow noopener'.",
+    "dont": "No usar noreferrer, redirecciones propias ni acortadores.",
+    "source": "https://affiliate-program.amazon.com/help/operating/policies (6(v), 6(w))",
+    "verified": true
+   },
+   {
+    "point": 10,
+    "topic": "Otros países (OneLink)",
+    "allowed": null,
+    "rule": "Redirige a varias tiendas; México y Brasil no figuran en la ayuda consultada.",
+    "do": "Dar siempre las especificaciones en texto.",
+    "dont": "No suponer que el mismo ASIN existe en otro país.",
+    "source": "https://affiliate-program.amazon.com/help/node/topic/G8JHEWQ9GTDUN7EH",
+    "verified": false
+   },
+   {
+    "point": 11,
+    "topic": "Cuenta, niños y privacidad",
+    "allowed": null,
+    "rule": "3 ventas calificadas en 180 días; las compras propias no cuentan. No se admiten sitios dirigidos a niños.",
+    "do": "Etiqueta en una sola variable; página de privacidad.",
+    "dont": "No presentar el taller como 'para niños'.",
+    "source": "https://affiliate-program.amazon.com/help/node/topic/G8TW5AE9XL2VX9VM ; https://affiliate-program.amazon.com/help/operating/policies",
+    "verified": true
+   }
+  ]
+ },
+ "bad_combos": [
+  {
+   "group": 1,
+   "tier": 1,
+   "severity": "warn",
+   "why": "El nombre mezcla 1404 y 1806. Un 1404 real tiene 2900KV o más y con hélice de 5 o 6 pulgadas se sobrecarga.",
+   "fix": "Vender solo un 1806 2300KV con Gemfan 5030 a 2S (4,4 A medidos)."
+  },
+  {
+   "group": 1,
+   "tier": 2,
+   "severity": "block",
+   "why": "El ECO II 1404 no existe; el ECO Micro 1404 es para hélices de 2,5-4 pulgadas y con 6x4 a 2S se estiman 11 A frente a 12 A de pico. La hélice tampoco monta en su eje de 1,5 mm. Cuatro ES08MD II pesan 52 g.",
+   "fix": "Motor 1806 2300KV con Gemfan 5030 a 2S y servos de 4-5 g."
+  },
+  {
+   "group": 1,
+   "tier": 3,
+   "severity": "block",
+   "why": "El F1404 no admite 2S y la 5x4 excede sus 4 pulgadas; a 3S pasaría de su pico de 19 A. La APC 5x4E de dos palas no está confirmada y la Tattu 850 encontrada es HV.",
+   "fix": "Motor 1806 2300KV, hélice Gemfan 5030 y batería Ovonic o CNHL 2S 850."
+  },
+  {
+   "group": 2,
+   "tier": 1,
+   "severity": "block",
+   "why": "9x4.5 a 3S pide unos 250 W y el D2826 1400KV admite 205 W.",
+   "fix": "Cambiar la hélice a 7x4, o el motor al SunnySky X2212 1400KV si hace falta más empuje."
+  },
+  {
+   "group": 2,
+   "tier": 1,
+   "severity": "warn",
+   "why": "Cuatro MG90S bloqueados piden 2,8 A y el BEC del Flycolor 30A da 2 A.",
+   "fix": "Skywalker 30A V2 (5 A) o un UBEC externo."
+  },
+  {
+   "group": 2,
+   "tier": 3,
+   "severity": "block",
+   "why": "La APC 9x4.7 Slow Fly admite 7222 rpm y aquí gira a unas 9000: puede soltar una pala.",
+   "fix": "Hélice APC 9x4.5 Electric (16667 rpm)."
+  },
+  {
+   "group": 2,
+   "tier": 3,
+   "severity": "warn",
+   "why": "La Spektrum Smart 3S 1500 no se encontró.",
+   "fix": "Spektrum Smart 3S 1300 IC3, o batería XT60 con adaptador a IC3."
+  },
+  {
+   "group": 2,
+   "tier": 3,
+   "severity": "warn",
+   "why": "El Avian 45A Smart Lite puede entregar 7,2-8,4 V y el HS-65MG admite 6 V.",
+   "fix": "Fijar el BEC en 6 V y medirlo antes de conectar los servos."
+  },
+  {
+   "group": 3,
+   "tier": 2,
+   "severity": "block",
+   "why": "X2216 1250KV con 10x5 a 4S: unos 41 A y 600 W frente a 28 A y 392 W; también supera el ESC de 40 A.",
+   "fix": "Batería 3S 2200 (unos 25 A estimados)."
+  },
+  {
+   "group": 3,
+   "tier": 3,
+   "severity": "block",
+   "why": "La XOAR PJA es de gasolina y su límite es 12000 rpm; el motor hace unas 11300 en banco y en picado puede pasarse.",
+   "fix": "Hélice APC 10x5 Electric (15000 rpm)."
+  },
+  {
+   "group": 3,
+   "tier": 3,
+   "severity": "warn",
+   "why": "El Avian 60A trae IC3 y la Gens Ace trae XT60.",
+   "fix": "Añadir adaptador XT60 a IC3/EC3 o cambiar el conector."
+  },
+  {
+   "group": 4,
+   "tier": 1,
+   "severity": "block",
+   "why": "D3542 1000KV con 12x6 a 4S: unos 55 A y 840 W frente a 543 W.",
+   "fix": "Batería 3S 3300 con 12x6 (36,7 A, 439 W), o 4S con 10x5 (37 A, 511 W en un motor parecido)."
+  },
+  {
+   "group": 4,
+   "tier": 1,
+   "severity": "warn",
+   "why": "Cuatro MG996R bloqueados piden 10 A y el BEC del Flycolor 60A da 5 A.",
+   "fix": "UBEC externo a 6 V, o menos servos de ese tipo."
+  },
+  {
+   "group": 4,
+   "tier": 1,
+   "severity": "warn",
+   "why": "La Ovonic 4S 3300 trae EC3 y el Flycolor 60A trae XT60.",
+   "fix": "Adaptador EC3-XT60 o batería con XT60."
+  },
+  {
+   "group": 4,
+   "tier": 3,
+   "severity": "warn",
+   "why": "El AT2820 con 12x6 a 4S pide 42 A de 45 A de pico, y no hay ensayo con la XOAR. A 5S o 6S se quema.",
+   "fix": "Usar APC 12x6 Electric, máximo 4S y sin gas a fondo sostenido."
+  },
+  {
+   "group": 4,
+   "tier": null,
+   "severity": "block",
+   "why": "El grupo dice 4S-6S, pero D3542 y AT2820 llegan a 4S y X2820 a 5S.",
+   "fix": "Limitar el grupo a 4S como máximo."
+  },
+  {
+   "group": null,
+   "tier": null,
+   "severity": "block",
+   "why": "Servo ES9051 (máximo 5,5 V) con Avian 45A, Avian 60A o Talon 60, que dan 6 V o más; con Talon 25 (5,5 V) queda sin margen.",
+   "fix": "ES9051 solo con BEC de 5 V."
+  },
+  {
+   "group": null,
+   "tier": null,
+   "severity": "block",
+   "why": "BEC en 7,2 V o más con MG90S, ES08MA II, ES08MD II, HS-5055MG, HS-65MG, MG996R, HS-322HD o HS-645MG.",
+   "fix": "BEC en 5 o 6 V; por encima solo el HS-5087MH."
+  },
+  {
+   "group": null,
+   "tier": null,
+   "severity": "block",
+   "why": "Cuatro HS-65MG (4,8 A bloqueados) con BEC de 2 a 4 A; cuatro HS-5087MH (7 A) con el Skywalker 40A V2 (5 A).",
+   "fix": "Elegir un BEC mayor que la suma de corrientes bloqueadas o añadir un UBEC."
+  },
+  {
+   "group": null,
+   "tier": null,
+   "severity": "block",
+   "why": "Skywalker 30A, 40A y 60A V2, Flycolor 60A y Avian con batería 2S.",
+   "fix": "Usarlos desde 3S."
+  },
+  {
+   "group": null,
+   "tier": null,
+   "severity": "block",
+   "why": "Receptor FS-iA6B con emisora ELRS, o ER6/ER8 con emisora FlySky.",
+   "fix": "Elegir receptor del mismo protocolo que la emisora."
+  }
+ ]
+}

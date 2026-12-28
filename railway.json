@@ -1,0 +1,20 @@
+{
+  "$schema": "https://railway.com/railway.schema.json",
+  "build": {
+    "builder": "DOCKERFILE",
+    "dockerfilePath": "deploy/Dockerfile"
+  },
+  "deploy": {
+    "healthcheckPath": "/healthz",
+    "healthcheckTimeout": 120,
+    "restartPolicyType": "ALWAYS",
+    "drainingSeconds": 15,
+    "sleepApplication": true,
+    "limitOverride": {
+      "containers": {
+        "cpu": 4,
+        "memoryBytes": 4000000000
+      }
+    }
+  }
+}

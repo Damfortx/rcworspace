@@ -1,0 +1,878 @@
+{
+ "type": "airliner",
+ "name": "Avión de pasajeros",
+ "spans": {
+  "min": 1200,
+  "def": 1450,
+  "max": 1700
+ },
+ "designs": {
+  "min": {
+   "version": 1,
+   "type": "classic",
+   "name": "Pasajeros 1,2 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1200,
+    "root_chord": 285,
+    "tip_chord": 97,
+    "sweep": 267,
+    "dihedral": 5,
+    "twist": -2.5,
+    "twist_auto": false,
+    "x": 383,
+    "z": -26,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     },
+     {
+      "pos": 0.55,
+      "d": 5
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.77,
+     "start": 0.62,
+     "end": 0.901,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "panels",
+    "tip": "raked",
+    "ell_ref": 0.3,
+    "panels": [
+     {
+      "y": 192,
+      "chord": 176,
+      "x": 85,
+      "dihedral": 5
+     }
+    ]
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 398,
+    "root_chord": 159,
+    "tip_chord": 76,
+    "sweep": 118,
+    "dihedral": 0,
+    "x": 932,
+    "z": 28,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 4
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 176,
+    "root_chord": 171,
+    "tip_chord": 72,
+    "sweep": 155,
+    "x": 950,
+    "z": 42,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1125,
+    "width": 96,
+    "height": 101,
+    "nose": 337,
+    "tail_w": 25,
+    "tail_h": 30,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": false,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 416,
+     "len": 171,
+     "side": "top"
+    },
+    "kind": "airliner",
+    "canopy": {
+     "on": true,
+     "kind": "airliner",
+     "hatch": false,
+     "x0": 34,
+     "len": 280,
+     "w": 96,
+     "h": 0
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     200,
+     400
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     225,
+     450,
+     675,
+     900
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 1580,
+    "battery_g": 308,
+    "battery_len": 145,
+    "motor_g": 124,
+    "servo_g": 11.5,
+    "rx_esc_g": 86
+   },
+   "assist": {
+    "type": "airliner",
+    "v": 2,
+    "span": 1200,
+    "pos": "low",
+    "form": "cranked",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "edf_pods",
+    "mount": "wing",
+    "edf_d": 50,
+    "motor_d": 28,
+    "motor_len": 26,
+    "y": [
+     0.28
+    ]
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "tricycle",
+    "spats": false,
+    "wheel_d": 58,
+    "wire_d": 3,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "stripe",
+    "c1": "#fbfbf8",
+    "c2": "#1f6fb2",
+    "c3": "#e8a33a"
+   }
+  },
+  "def": {
+   "version": 1,
+   "type": "classic",
+   "name": "Pasajeros 1,45 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1450,
+    "root_chord": 344,
+    "tip_chord": 117,
+    "sweep": 323,
+    "dihedral": 5,
+    "twist": -2.5,
+    "twist_auto": false,
+    "x": 463,
+    "z": -32,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     },
+     {
+      "pos": 0.55,
+      "d": 5
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.77,
+     "start": 0.62,
+     "end": 0.902,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "panels",
+    "tip": "raked",
+    "ell_ref": 0.3,
+    "panels": [
+     {
+      "y": 232,
+      "chord": 213,
+      "x": 103,
+      "dihedral": 5
+     }
+    ]
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 484,
+    "root_chord": 192,
+    "tip_chord": 92,
+    "sweep": 143,
+    "dihedral": 0,
+    "x": 1122,
+    "z": 34,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 5
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 213,
+    "root_chord": 207,
+    "tip_chord": 87,
+    "sweep": 188,
+    "x": 1144,
+    "z": 52,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1355,
+    "width": 116,
+    "height": 122,
+    "nose": 407,
+    "tail_w": 30,
+    "tail_h": 37,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": false,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 445,
+     "len": 171,
+     "side": "top"
+    },
+    "kind": "airliner",
+    "canopy": {
+     "on": true,
+     "kind": "airliner",
+     "hatch": false,
+     "x0": 41,
+     "len": 270,
+     "w": 116,
+     "h": 0
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     181,
+     363,
+     544
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     226,
+     452,
+     678,
+     903,
+     1129
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 2020,
+    "battery_g": 308,
+    "battery_len": 145,
+    "motor_g": 124,
+    "servo_g": 11.5,
+    "rx_esc_g": 86
+   },
+   "assist": {
+    "type": "airliner",
+    "v": 2,
+    "span": 1450,
+    "pos": "low",
+    "form": "cranked",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "edf_pods",
+    "mount": "wing",
+    "edf_d": 50,
+    "motor_d": 28,
+    "motor_len": 26,
+    "y": [
+     0.28
+    ]
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "tricycle",
+    "spats": false,
+    "wheel_d": 70,
+    "wire_d": 4,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "stripe",
+    "c1": "#fbfbf8",
+    "c2": "#1f6fb2",
+    "c3": "#e8a33a"
+   }
+  },
+  "max": {
+   "version": 1,
+   "type": "classic",
+   "name": "Pasajeros 1,7 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1700,
+    "root_chord": 403,
+    "tip_chord": 137,
+    "sweep": 378,
+    "dihedral": 5,
+    "twist": -2.5,
+    "twist_auto": false,
+    "x": 543,
+    "z": -37,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 80,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     },
+     {
+      "pos": 0.55,
+      "d": 5
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.77,
+     "start": 0.62,
+     "end": 0.902,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "panels",
+    "tip": "raked",
+    "ell_ref": 0.3,
+    "panels": [
+     {
+      "y": 272,
+      "chord": 250,
+      "x": 121,
+      "dihedral": 5
+     }
+    ]
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 566,
+    "root_chord": 225,
+    "tip_chord": 108,
+    "sweep": 167,
+    "dihedral": 0,
+    "x": 1318,
+    "z": 40,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 6
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 249,
+    "root_chord": 242,
+    "tip_chord": 102,
+    "sweep": 220,
+    "x": 1344,
+    "z": 61,
+    "structure": {
+     "mode": "shell",
+     "wall": 1,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1590,
+    "width": 136,
+    "height": 143,
+    "nose": 477,
+    "tail_w": 35,
+    "tail_h": 43,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": false,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 506,
+     "len": 226,
+     "side": "top"
+    },
+    "kind": "airliner",
+    "canopy": {
+     "on": true,
+     "kind": "airliner",
+     "hatch": false,
+     "x0": 48,
+     "len": 265,
+     "w": 136,
+     "h": 0
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     213,
+     425,
+     638
+    ],
+    "htail": [
+     142
+    ],
+    "vtail": [
+     125
+    ],
+    "fuselage": [
+     227,
+     454,
+     681,
+     909,
+     1136,
+     1363
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 2990,
+    "battery_g": 566,
+    "battery_len": 200,
+    "motor_g": 224,
+    "servo_g": 15.5,
+    "rx_esc_g": 128
+   },
+   "assist": {
+    "type": "airliner",
+    "v": 2,
+    "span": 1700,
+    "pos": "low",
+    "form": "cranked",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "edf_pods",
+    "mount": "wing",
+    "edf_d": 64,
+    "motor_d": 28,
+    "motor_len": 26,
+    "y": [
+     0.28
+    ]
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "tricycle",
+    "spats": false,
+    "wheel_d": 82,
+    "wire_d": 4,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "stripe",
+    "c1": "#fbfbf8",
+    "c2": "#1f6fb2",
+    "c3": "#e8a33a"
+   }
+  }
+ }
+}

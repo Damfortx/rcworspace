@@ -1,0 +1,12 @@
+/* Lo común a inicio, Comunidad y taller (Simple). Va en app/static/plane/home/tokens.css. Avanzado sólo hereda --cta y --ctaink. */
+@font-face{font-family:Hv;font-weight:900;src:url(/static/plane/home/fira-heavy.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Md;font-weight:500;src:url(/static/plane/home/fira-medium.woff2) format("woff2");font-display:swap}
+:root{
+ --mat:#0f1a27; --mat2:#17273a; --floor:#17314b; --edge2:#58748f;      /* fondo, tarjeta, sección, bordes (≥3:1) */
+ --say:#eef3f7; --soft:#adc0d1;                                         /* texto y texto secundario */
+ --foam:#f4f3ee; --ink:#1b2027; --inksoft:#4d5862; --kraft:#c69c66;     /* papel: lo elegido y las fichas */
+ --cta:#ffd21f; --cta2:#ffdf55; --ctaink:#0b0f16;                       /* UNA acción por pantalla */
+ --ok:#7fd08a; --warn:#ff9d5c; --bad:#ff7d6e; --give:#f59ab5;           /* bien, aviso (naranja, ya no amarillo), error, donar */
+ --f1:13px; --f2:15px; --f3:17px; --f4:20px; --f5:28px;                 /* letra */
+ --s1:4px; --s2:8px; --s3:12px; --s4:16px; --s5:24px; --s6:40px;        /* espacios */
+ --r1:12px; --r2:22px; --tap:44px; --d:Hv,"Arial Narrow",sans-serif}

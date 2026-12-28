@@ -1,0 +1,202 @@
+Prepara las piezas y el alma del larguero|Prepare the parts and the spar web
+Semiala derecha: costillas|Right wing half: ribs
+Semiala derecha: refuerzos y costilla del centro|Right wing half: doublers and center rib
+Semiala derecha: listones|Right wing half: strips
+Semiala derecha: chapas de arriba|Right wing half: top sheets
+Semiala derecha: dale la vuelta sobre las cunas|Right wing half: turn it over onto the cradles
+Semiala derecha: chapas de abajo|Right wing half: bottom sheets
+Semiala izquierda: igual, en espejo|Left wing half: the same, mirrored
+Une las dos semialas|Join the two wing halves
+Cierra el centro del ala|Close the center of the wing
+Puntas y lijado|Tips and sanding
+Cuerpo: el primer lateral|Body: the first side
+Cuerpo: cuadernas y bandejas|Body: formers and trays
+Cuerpo: el otro lateral|Body: the other side
+Cuerpo: listones y refuerzos|Body: strips and reinforcements
+Cuerpo: piso|Body: floor
+Cuerpo: techo y tapa|Body: roof and hatch
+Prueba el ala en su sitio|Try the wing in place
+Cola: el estabilizador|Tail: the stabilizer
+Cola: la deriva|Tail: the fin
+Cola: los mandos|Tail: the control surfaces
+Forra el avión|Cover the airplane
+Servos, motor y batería|Servos, motor and battery
+Equilibra|Balance it
+Cola blanca: {} hora|White glue: {} hour
+Epoxi: {} minutos|Epoxy: {} minutes
+Epoxi: un día entero|Epoxy: one full day
+Toda la noche|Overnight
+Igual que antes|Same as before
+Pieza {}|Part {}
+Piezas {}|Parts {}
+Piezas {} a {}|Parts {} to {}
+Piezas {} a {} y {}|Parts {} to {} and {}
+Piezas {} a {} y {} a {}|Parts {} to {} and {} to {}
+Las que llevan letra (a, b…) son trozos: pégalos ahora, de canto, sobre una mesa plana.|Numbers with a letter (a, b…) are pieces of one part: glue them now, edge to edge, on a flat table.
+Pon el alma de pie sobre el plano, con las ranuras hacia arriba: es la viga del ala y apoya en sus pies.|Stand the web on the plan with its slots facing up: it is the wing's beam and it rests on its feet.
+Mete cada costilla desde arriba, en su ranura, sin pegamento.|Push each rib into its slot from above, without glue.
+Todos los pies tocan la mesa.|All the feet touch the table.
+Pega con epoxi los refuerzos a las dos caras del alma: por aquí pasa toda la fuerza del ala.|Glue the doublers to both faces of the web with epoxy: all the wing's force goes through here.
+Pega la costilla del centro contra el extremo inclinado del alma.|Glue the center rib against the slanted end of the web.
+Las costillas que no llevan ranura van de pie sobre el plano, en su sitio: las sujetan los listones.|Ribs without a slot stand on the plan, in their place: the strips hold them.
+Pega la tapa de arriba: el listón que va encima del alma, en las muescas.|Glue the top cap: the strip that sits on top of the web, in the notches.
+Delante va el listón del borde de ataque.|The leading edge strip goes in front.
+Detrás, donde irá el alerón, pega el larguero de atrás.|At the back, where the aileron will go, glue the rear spar.
+Humedece la cara de fuera de las chapas para que se curven.|Dampen the outer face of the sheets so they bend.
+Pégalas y sujétalas con alfileres o cinta.|Glue them and hold them with pins or tape.
+No la levantes de la mesa hasta que seque.|Don't lift it off the table until it dries.
+Pon el ala boca abajo sobre las cunas: le guardan la forma (aquí la ves desde abajo).|Lay the wing upside down on the cradles: they keep its shape (here you see it from below).
+Corta los pies por la línea marcada.|Cut the feet off along the marked line.
+Pega la tapa de abajo del larguero.|Glue the bottom spar cap.
+Pega el marco del servo y pasa su cable.|Glue the servo frame and run its wire.
+Sin sacar el ala de las cunas, pega las chapas de abajo.|With the wing still on the cradles, glue the bottom sheets.
+Junto al centro se deja abierto, para las varillas.|Leave it open next to the center, for the rods.
+Déjala secar en ellas: aquí queda fija la forma del ala.|Let it dry on them: this is what sets the wing's shape.
+Repite los pasos anteriores con las piezas que llevan la letra L.|Repeat the previous steps with the parts marked L.
+Todo va al revés, como en un espejo.|Everything is reversed, like in a mirror.
+Las cunas son las mismas, dándoles la vuelta.|Use the same cradles, turned around.
+Prueba sin pegamento.|Try it without glue.
+Luego pega con epoxi las varillas, también a lo largo de los refuerzos, y las dos costillas del centro.|Then epoxy the rods, also along the doublers, and the two center ribs.
+Con una mitad plana en la mesa, la otra punta queda a {} mm de altura.|With one half flat on the table, the other tip sits {} mm high.
+Las dos mitades quedan en línea, planas.|The two halves stay in line, flat.
+Pega la placa de los tornillos.|Glue the bolt plate.
+Luego, las chapas que faltaban en el centro.|Then the missing sheets in the center.
+Pega las chapas que faltaban en el centro.|Glue the missing sheets in the center.
+Debajo, pega las placas del tren.|Glue the landing gear plates underneath.
+Rodea la unión con una tira de fibra de vidrio de {} cm y epoxi: ayuda a que el ala no se parta por el medio.|Wrap the joint with a {} cm strip of fiberglass and epoxy: it helps keep the wing from breaking in the middle.
+Pega las puntas del ala.|Glue the wing tips.
+Lija redondo el borde de ataque y compruébalo con sus plantillas.|Sand the leading edge round and check it with its templates.
+Deja fino el borde de atrás.|Leave the back edge thin.
+Pega las capas de cada alerón, una sobre otra.|Glue the layers of each aileron, one on top of another.
+Líjalas en forma de cuña, hasta la línea marcada.|Sand them into a wedge, down to the marked line.
+Ponlos con cinta de tela, para que se muevan.|Attach them with cloth tape so they can move.
+Pon un lateral sobre la mesa, con la cara de dentro hacia arriba.|Lay one side on the table, inner face up.
+Pega por dentro el tapajuntas en la unión de los trozos.|Glue the splice plate on the inside, over the joint between pieces.
+Pega también el refuerzo del lateral.|Glue the side doubler too.
+Mete las lengüetas de las cuadernas en las ranuras del lateral, sin pegamento.|Push the former tabs into the slots of the side, without glue.
+Mete también las bandejas y las placas.|Add the trays and the plates too.
+La de delante del todo es el cortafuegos: ahí va el motor y se pega con epoxi.|The one at the very front is the firewall: the motor goes there, and it is glued with epoxy.
+Pon el otro lateral y haz entrar todas las lengüetas.|Put on the other side and get all the tabs in.
+# (se queda lo que ya había) Míralo desde arriba: tiene que quedar recto.|Look at it from above: it has to be straight.
+Comprueba la escuadra, pega y sujeta con pinzas o cinta.|Check that it is square, glue, and hold it with clamps or tape.
+Pega los listones en las cuatro esquinas.|Glue the strips in the four corners.
+Repasa el cortafuegos con epoxi por dentro.|Go over the inside of the firewall with epoxy.
+Refuérzalo con los triángulos de balsa en las esquinas.|Reinforce it with the balsa triangles in the corners.
+Pega el piso por debajo.|Glue the floor from below.
+La veta va atravesada: así el cuerpo no se aplasta.|The grain runs across: that keeps the body from being crushed.
+Pega una cinta con fibra a lo largo: este avión aterriza de panza, en hierba.|Stick fiber tape along it: this plane lands on its belly, on grass.
+Pega el techo.|Glue the roof.
+La tapa no se pega: se quita para cambiar la batería.|Don't glue the hatch: it comes off to change the battery.
+Lleva una lengüeta delante y dos imanes detrás.|It has a tab in front and two magnets at the back.
+Mete la lengüeta del ala en la cuaderna de delante y apoya la parte de atrás.|Push the wing's tab into the front former and rest the back part.
+Atorníllala con los tornillos de nailon.|Fasten it with the nylon bolts.
+De cada punta a la cola tiene que haber la misma distancia.|The distance from each tip to the tail must be the same.
+Pega el estabilizador en su asiento.|Glue the stabilizer onto its seat.
+Mira el avión desde atrás: tiene que quedar paralelo al ala.|Look at the plane from behind: it has to be parallel to the wing.
+Mete las lengüetas de la deriva en las ranuras del estabilizador.|Push the fin tabs into the stabilizer slots.
+Comprueba con la escuadra que queda a {}° y pega.|Check with a square that it is at {}° and glue.
+Une las dos mitades del elevador con su listón.|Join the two elevator halves with their strip.
+Pon el elevador y el timón con cinta de tela, para que se muevan.|Attach the elevator and the rudder with cloth tape so they can move.
+Muévelos a los dos lados: no tienen que tocarse.|Move them both ways: they must not touch each other.
+Quita el ala, lija todo suave y limpia el polvo.|Take the wing off, sand everything lightly and clean off the dust.
+Pega la lámina con una plancha: primero por abajo y luego por arriba.|Iron the film on: first the bottom, then the top.
+Pon los servos en sus huecos y conecta los mandos con las varillas.|Put the servos in their holes and connect the control surfaces with the pushrods.
+Atornilla el motor al cortafuegos.|Screw the motor to the firewall.
+El centro de la batería va a {} mm del cortafuegos.|The center of the battery goes {} mm from the firewall.
+Marca bajo el ala un punto a {} mm del borde de delante, a cada lado del cuerpo.|Under the wing, mark a point {} mm from the front edge, on each side of the body.
+Levanta el avión con dos dedos ahí: tiene que quedar nivelado.|Lift the plane there with two fingers: it has to stay level.
+Si no, mueve la batería.|If it doesn't, move the battery.
+Nadie ha volado todavía este avión: revisa que el ala aguanta antes de volar.|Nobody has flown this plane yet: check that the wing holds before you fly.
+Las piezas se ven ya en su sitio del avión, también cuando se trabaja con el ala boca abajo.|Parts are shown in their place on the plane, even when you work with the wing upside down.
+En los pies de las costillas y del alma, lo morado es lo que se corta después.|On the feet of the ribs and the web, purple is what gets cut off later.
+Los laterales curvos se dibujan en franjas rectas: es una aproximación.|Curved sides are drawn as straight strips: this is an approximation.
+La madera de verdad se curva suave.|Real wood bends smoothly.
+Epoxi|Epoxy
+Pegamento fuerte de dos partes: se mezcla y tarda unos 30 minutos en agarrar.|Strong two-part glue: you mix it and it takes about 30 minutes to set.
+Cianoacrilato|Super glue (CA)
+Pegamento instantáneo: unas gotas.|Instant glue: just a few drops.
+No dejes que toque los dedos.|Don't let it touch your fingers.
+se corta de la plancha|cut from the sheet
+Ordenando los pasos y buscando dónde se pega cada pieza.|Putting the steps in order and finding where each part is glued.
+Pulsa «Siguiente»|Press “Next”
+y mira cómo entra cada pieza en su sitio.|and watch each part go into place.
+Lo nuevo sale en azul.|New parts are blue.
+Los números|The numbers
+son los que llevan grabados las piezas.|are the ones engraved on the parts.
+R es el lado derecho del avión y L, el izquierdo.|R is the right side of the plane and L is the left.
+para verla sola o saber con qué se pega.|to see it on its own or find out what it is glued to.
+van juntas las piezas con la misma letra.|parts with the same letter go together.
+Primero sin pegamento.|First without glue.
+Prueba que todo entra, comprueba la escuadra y luego pega.|Check that everything fits and is square, then glue.
+Los pies de las costillas: apoyan en la mesa y después se cortan.|The rib feet: they rest on the table and are cut off later.
+la que da la forma al ala.|the part that gives the wing its shape.
+la viga que recorre el ala: un alma de pie y dos tapas, arriba y abajo.|the beam that runs along the wing: an upright web and two caps, top and bottom.
+Semiala:|Wing half:
+cada mitad del ala.|each half of the wing.
+Chapa:|Sheet:
+lámina fina de balsa que cubre el ala.|thin balsa skin that covers the wing.
+Cunas:|Cradles:
+piezas que sujetan el ala boca abajo; no van en el avión.|parts that hold the wing upside down; they don't go in the plane.
+pared que va cruzada dentro del cuerpo.|wall that goes across the inside of the body.
+Cortafuegos:|Firewall:
+la de delante, donde va el motor.|the front one, where the motor goes.
+Beta: nadie ha armado todavía un avión con estos pasos.|Beta: nobody has built a plane with these steps yet.
+las dos mitades del ala, una contra otra|the two wing halves, one against the other
+las capas del alerón, una sobre otra|the aileron layers, one on top of another
+las capas de la placa del tren, una sobre otra|the landing gear plate layers, one on top of another
+el alerón con el larguero de atrás|the aileron to the rear spar
+el apoyo de la tapa con el techo|the hatch rest to the roof
+el cortafuegos con el lateral|the firewall to the side
+el elevador con el estabilizador|the elevator to the stabilizer
+el elevador con el listón del elevador|the elevator to the elevator strip
+el estabilizador con el lateral|the stabilizer to the side
+el lateral con el listón de la esquina|the side to the corner strip
+el marco del servo con las costillas|the servo frame to the ribs
+el piso con el cortafuegos|the floor to the firewall
+el piso con las cuadernas|the floor to the formers
+el refuerzo del lateral con el lateral|the side doubler to the side
+el tapajuntas con el piso|the splice plate to the floor
+el tapajuntas con el techo|the splice plate to the roof
+el tapajuntas del alma con el alma|the web splice plate to the web
+el tapajuntas del lateral con el lateral|the side splice plate to the side
+el techo con el cortafuegos|the roof to the firewall
+el techo con el lateral|the roof to the side
+el techo con las cuadernas|the roof to the formers
+el timón con la deriva|the rudder to the fin
+la bandeja de la batería con el lateral|the battery tray to the side
+la bandeja de la batería con el refuerzo del lateral|the battery tray to the side doubler
+la bandeja de la batería con las cuadernas|the battery tray to the formers
+la bandeja de los servos con el lateral|the servo tray to the side
+la bandeja de los servos con el refuerzo del lateral|the servo tray to the side doubler
+la costilla del centro con el alma|the center rib to the web
+la costilla del centro con la cuaderna|the center rib to the former
+la deriva con el estabilizador|the fin to the stabilizer
+la lengüeta de la tapa con la tapa del cuerpo|the hatch tab to the body hatch
+la placa de las tuercas con el lateral|the nut plate to the side
+la placa de las tuercas con el refuerzo del lateral|the nut plate to the side doubler
+la placa de los tornillos con la costilla|the bolt plate to the rib
+la placa de los tornillos con la costilla del centro|the bolt plate to the center rib
+la placa del tren con la costilla|the landing gear plate to the rib
+la placa del tren con la costilla del centro|the landing gear plate to the center rib
+la placa del tren con las chapas de abajo|the landing gear plate to the bottom sheets
+la placa del tren con las cuadernas|the landing gear plate to the formers
+la punta del ala con la costilla|the wing tip to the rib
+la segunda capa del cortafuegos con el cortafuegos|the second firewall layer to the firewall
+la tapa de la punta con la costilla|the tip cap rib to the rib
+la tapa del cuerpo con el apoyo de la tapa|the body hatch to the hatch rest
+las costillas con el alma|the ribs to the web
+las costillas con el larguero de atrás|the ribs to the rear spar
+las costillas con el listón del borde de ataque|the ribs to the leading edge strip
+las costillas con la tapa de abajo|the ribs to the bottom cap
+las costillas con la tapa de arriba|the ribs to the top cap
+las costillas con las chapas de abajo|the ribs to the bottom sheets
+las costillas con las chapas de arriba|the ribs to the top sheets
+las costillas con las varillas de carbono|the ribs to the carbon rods
+las cuadernas con el lateral|the formers to the side
+las cuadernas con los listones de las esquinas|the formers to the corner strips
+los cartabones de la punta con la costilla|the tip gussets to the rib
+los cartabones de la punta con la punta del ala|the tip gussets to the wing tip
+los refuerzos del alma con el alma|the web doublers to the web
+los tapajuntas con el techo|the splice plates to the roof
+los tapajuntas del alma con el alma|the web splice plates to the web
+los tapajuntas del lateral con el lateral|the side splice plates to the side

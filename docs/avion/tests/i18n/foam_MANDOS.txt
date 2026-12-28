@@ -1,0 +1,54 @@
+# mandos con la forma del ala (foamboard): docs/avion/specs/mandos_forma_spec.md §4
+Bisagra del mando: antes de curvar la pieza, corta la espuma en V (45°) por la línea roja, sin tocar el papel de fuera|Control surface hinge: before curving the part, cut a V (45°) into the foam along the red line, without touching the outer paper
+Ese papel, con una cinta por arriba, es la bisagra|That paper, with tape on top, is the hinge
+la bisagra del {} (el papel de fuera y cinta)|the hinge of the {} (the outer paper plus tape)
+Pon una cinta a lo largo de la bisagra, por arriba, y mueve el mando: tiene que bajar 25° sin tocar|Run tape along the hinge, on top, and move the control surface: it must go down 25° without touching
+Si roza, lija sus dos extremos|If it rubs, sand its two ends
+Los mandos del ala ya tienen su corte|The wing's control surfaces already have their cut
+El escalón de arriba es a propósito: así es este perfil|The step on top is on purpose: that is how this airfoil works
+El mando es la misma placa de abajo|The control surface is the same bottom plate
+Corta también sus dos extremos|Cut its two ends as well
+En cada mando, abre la bisagra en la cara de arriba: corte en V a 45° por dentro, sin tocar el papel de fuera|On each control surface, open the hinge in the top face: a 45° V cut from the inside, without touching the outer paper
+{}: En cada mando, abre la bisagra en la cara de arriba: corte en V a 45° por dentro, sin tocar el papel de fuera|{}: On each control surface, open the hinge in the top face: a 45° V cut from the inside, without touching the outer paper
+El mando queda suelto por detrás: todavía le falta su cara de abajo|The control surface is still open at the back: its bottom face goes on later
+Alinéala con el borde de atrás del ala|Line it up with the back edge of the wing
+Con el ala boca abajo, pega la cara de abajo de cada mando en su hueco|With the wing upside down, glue the bottom face of each control surface into its opening
+Junto a la bisagra queda una ranura libre: sin cola ahí, es la que deja bajar el mando|A gap stays open next to the hinge: no glue there, it is what lets the control surface go down
+Pega primero el frente del mando, de pie, al borde de la ranura|First glue the front strip of the control surface, standing, at the edge of the gap
+Así es la bisagra de un mando del ala (vista de canto, ya en su sitio)|This is the hinge of a wing control surface (seen edge-on, already in place)
+Debajo queda la ranura, sin cola: el mando tiene que bajar 25° sin tocar|The gap stays underneath, with no glue: the control surface must go down 25° without touching
+El corte en V ya está hecho por dentro; la cara de arriba queda lisa|The V cut is already made on the inside; the top face stays smooth
+Pon cinta a lo largo de la bisagra, por arriba (la raya roja)|Run tape along the hinge, on top (the red line)
+bisagra: V a 45° (deja el papel de fuera)|hinge: 45° V cut (leave the outer paper)
+Debajo del {}, en el hueco que deja la cara de abajo del ala|Under the {}, in the opening left by the bottom face of the wing
+Junto a la bisagra queda una ranura libre|A gap stays open next to the hinge
+Pégala con el ala ya cerrada y boca abajo: su borde de atrás, con el del ala|Glue it once the wing is closed and upside down, its back edge lined up with the wing's
+Dentro del {}, de pie, al borde de la ranura|Inside the {}, standing, at the edge of the gap
+Pégala antes que la cara de abajo: cierra el mando por delante|Glue it before the bottom face: it closes the front of the control surface
+Junto a la bisagra queda una ranura libre, sin cola: es la que deja bajar el mando|A gap stays open next to the hinge, with no glue: it is what lets the control surface go down
+{}: con el ala boca abajo, pega la cara de abajo de cada mando{} en su hueco, alineada con el borde de atrás del ala|{}: with the wing upside down, glue the bottom face of each control surface{} into its opening, lined up with the back edge of the wing
+{}: con el ala boca abajo, pega primero el frente del mando{}, de pie, al borde de la ranura, y luego pega la cara de abajo de cada mando{} en su hueco, alineada con el borde de atrás del ala|{}: with the wing upside down, first glue the front strip of the control surface{}, standing, at the edge of the gap, and then glue the bottom face of each control surface{} into its opening, lined up with the back edge of the wing
+{}: pon una cinta a lo largo de cada bisagra, por arriba, y mueve el mando: tiene que bajar 25° sin tocar|{}: run tape along each hinge, on top, and move the control surface: it must go down 25° without touching
+Detrás de la bisagra queda una sola capa: el mando saldría más fino que el ala, con un escalón|Only one layer is left behind the hinge: the control surface would end up thinner than the wing, with a step
+Larguerillo|Stringer
+Aquí el mando es una sola capa|Here the control surface is a single layer
+Para que siga la forma del ala, pulsa «Mejorar el ala»|To make it follow the shape of the wing, press “Improve the wing”
+Cara de abajo del {} derecho|Right {} bottom face
+Cara de abajo del {} derecho {}|Right {} bottom face {}
+Cara de abajo del {} izquierdo|Left {} bottom face
+Cara de abajo del {} izquierdo {}|Left {} bottom face {}
+la cara de abajo del {}|the bottom face of the {}
+el frente del {}|the front strip of the {}
+Cara de abajo del mando|Control surface bottom face
+Frente del mando|Control surface front strip
+{}: cara de abajo de los mandos|{}: bottom face of the control surfaces
+cara de abajo de los mandos|bottom face of the control surfaces
+Cara de abajo de los mandos|Bottom face of the control surfaces
+Frente del {}|Front strip of the {}
+Frente del {} {}|Front strip of the {} {}
+la cara de arriba de la semiala con la cara de abajo del {}|the top face of the wing half with the bottom face of the {}
+la cara de arriba del {} con la cara de abajo del {}|the top face of the {} with the bottom face of the {}
+la cara de arriba de la semiala con el frente del {}|the top face of the wing half with the front strip of the {}
+la cara de arriba del {} con el frente del {}|the top face of the {} with the front strip of the {}
+la cara de abajo del {} con el frente del {}|the bottom face of the {} with the front strip of the {}
+Los demás mandos, cuando les toque, van así|The other control surfaces, when their turn comes, are made like this

@@ -1,0 +1,661 @@
+{
+ "type": "glider",
+ "name": "Planeador / velero",
+ "spans": {
+  "min": 900,
+  "def": 1500,
+  "max": 2200
+ },
+ "designs": {
+  "min": {
+   "version": 1,
+   "type": "classic",
+   "name": "Planeador 0,9 m",
+   "wing": {
+    "airfoil": "sd7037-il",
+    "tip_airfoil": null,
+    "span": 900,
+    "root_chord": 106,
+    "tip_chord": 58,
+    "sweep": 0,
+    "dihedral": 5,
+    "twist": -2,
+    "twist_auto": false,
+    "x": 149,
+    "z": 15,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 3,
+      "end": 0.8
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.78,
+     "start": 0.55,
+     "end": 0.92,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    }
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 188,
+    "root_chord": 55,
+    "tip_chord": 39,
+    "sweep": 8,
+    "dihedral": 0,
+    "x": 472,
+    "z": 12,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    }
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 100,
+    "root_chord": 73,
+    "tip_chord": 51,
+    "sweep": 37,
+    "x": 458,
+    "z": 19,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 535,
+    "width": 45,
+    "height": 45,
+    "nose": 147,
+    "tail_w": 12,
+    "tail_h": 17,
+    "round": 0.75,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 21,
+     "len": 104
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     225
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     178,
+     357
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 370,
+    "battery_g": 150,
+    "battery_len": 70,
+    "motor_g": 35,
+    "servo_g": 9,
+    "rx_esc_g": 35
+   },
+   "assist": {
+    "type": "glider",
+    "v": 3,
+    "span": 900,
+    "pos": "high",
+    "auto": {
+     "wing": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   }
+  },
+  "def": {
+   "version": 1,
+   "type": "classic",
+   "name": "Planeador 1,5 m",
+   "wing": {
+    "airfoil": "sd7037-il",
+    "tip_airfoil": null,
+    "span": 1500,
+    "root_chord": 176,
+    "tip_chord": 97,
+    "sweep": 0,
+    "dihedral": 5,
+    "twist": -2,
+    "twist_auto": false,
+    "x": 257,
+    "z": 24,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 5
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.78,
+     "start": 0.55,
+     "end": 0.92,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    }
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 311,
+    "root_chord": 91,
+    "tip_chord": 64,
+    "sweep": 14,
+    "dihedral": 0,
+    "x": 801,
+    "z": 22,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 3
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    }
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 166,
+    "root_chord": 122,
+    "tip_chord": 85,
+    "sweep": 61,
+    "x": 774,
+    "z": 31,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 900,
+    "width": 68,
+    "height": 75,
+    "nose": 258,
+    "tail_w": 18,
+    "tail_h": 23,
+    "round": 0.75,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 18,
+     "len": 149
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     188,
+     375,
+     563
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     225,
+     450,
+     675
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 970,
+    "battery_g": 150,
+    "battery_len": 70,
+    "motor_g": 35,
+    "servo_g": 9,
+    "rx_esc_g": 35
+   },
+   "assist": {
+    "type": "glider",
+    "v": 3,
+    "span": 1500,
+    "pos": "high",
+    "auto": {
+     "wing": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   }
+  },
+  "max": {
+   "version": 1,
+   "type": "classic",
+   "name": "Planeador 2,2 m",
+   "wing": {
+    "airfoil": "sd7037-il",
+    "tip_airfoil": null,
+    "span": 2200,
+    "root_chord": 258,
+    "tip_chord": 142,
+    "sweep": 0,
+    "dihedral": 5,
+    "twist": -2,
+    "twist_auto": false,
+    "x": 411,
+    "z": 36,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.78,
+     "start": 0.55,
+     "end": 0.92,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    }
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 457,
+    "root_chord": 135,
+    "tip_chord": 94,
+    "sweep": 20,
+    "dihedral": 0,
+    "x": 1202,
+    "z": 33,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 3
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    }
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 244,
+    "root_chord": 179,
+    "tip_chord": 126,
+    "sweep": 90,
+    "x": 1162,
+    "z": 45,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1345,
+    "width": 99,
+    "height": 110,
+    "nose": 404,
+    "tail_w": 26,
+    "tail_h": 33,
+    "round": 0.75,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "19x25",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 15,
+     "len": 201
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     220,
+     440,
+     660,
+     880
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     224,
+     448,
+     673,
+     897,
+     1121
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 1960,
+    "battery_g": 150,
+    "battery_len": 70,
+    "motor_g": 35,
+    "servo_g": 9,
+    "rx_esc_g": 35
+   },
+   "assist": {
+    "type": "glider",
+    "v": 3,
+    "span": 2200,
+    "pos": "high",
+    "auto": {
+     "wing": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   }
+  }
+ }
+}

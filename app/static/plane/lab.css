@@ -1,0 +1,59 @@
+#inspect-tabs button{font-size:11.5px;padding:8px 2px}
+#right.balancing .rbody,#right:not(.balancing) #balance-lab{display:none}
+#balance-lab{padding:0 12px 28px;overflow:auto;scrollbar-width:thin;font-size:12px}
+#balance-lab h3{font-size:14px;margin:15px 0 6px}
+#balance-lab p,#resize-aircraft p{color:#b1bed0;line-height:1.45}
+#balance-lab .lab-read,.lab-lift,#resize-aircraft output{display:block;padding:12px;background:linear-gradient(135deg,#203956,#122236);border:1px solid #385577;border-radius:10px;line-height:1.6;font-variant-numeric:tabular-nums}
+.lab-read strong{font-size:16px;color:#72efac}
+.lab-read svg{display:block;width:100%;max-width:420px;font:11px system-ui;text-anchor:middle}
+.lab-cp{color:#ffc36c;margin-top:5px}
+.lab-target,.paper-note{color:#80caff;margin:6px 0 12px}
+.lab-row{display:grid;grid-template-columns:minmax(65px,1fr) 27% 30%;gap:5px;align-items:center;margin-bottom:6px}
+#balance-lab input{min-width:0;padding:6px 4px;font-variant-numeric:tabular-nums}
+#balance-lab input:invalid{outline:1px solid #ff756c}
+#balance-lab input[type=range]{width:100%;accent-color:#44bcff;cursor:grab}
+#balance-lab label,#resize-aircraft div{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:6px 0}
+#balance-lab label input{width:32%}
+#resize-aircraft{background:#1a2637;color:#ebf4ff;border:1px solid #47658a;width:min(94vw,405px);padding:20px;border-radius:14px;max-height:90vh}
+#resize-aircraft::backdrop{background:#040910ab}
+#resize-aircraft h2{margin:0 0 14px;font-size:19px}
+#resize-aircraft label{display:block;margin:7px 0}
+#resize-aircraft select{margin-top:6px;background:#263d55;padding:9px}
+#resize-aircraft output{margin:14px 0}
+#resize-aircraft output b{color:#87ccff}
+#resize-aircraft button{padding:8px 12px}
+#view .lbl.battery{color:#6aceff}
+#view .lbl.pressure{color:#ffc565}
+#left .seg[data-p="foam.page"]{display:grid;grid-template-columns:repeat(3,1fr);gap:4px}
+#left .seg[data-p="foam.page"] button{border:1px solid #42617d;border-radius:6px;padding:7px 2px}
+#plans.expanded{position:fixed;inset:0;z-index:1000}
+body:has(#plans.expanded) #view{z-index:900;position:fixed;inset:0;grid-area:auto}
+#plans .pl-bar{flex-wrap:wrap;height:auto;gap:5px;padding:8px;background:#192a3b}
+#pl-sheet{width:auto;min-width:80px}
+#plans .pl-stage{background:radial-gradient(#32445c,#152130)}
+#pl-svg .sh{fill:#fcfdff;filter:drop-shadow(0 6px 6px #0814248a)}
+#pl-svg .ln.cut{stroke-width:1.35;stroke:#17344f}
+#pl-svg .tx.nm{font-weight:700;fill:#092748}
+#plans .pl-legend{background:#101f32ef}
+#balance-lab input[type=checkbox]{width:auto}
+#balance-lab input:disabled{color:#82d0ff}
+#view .lbl.tail-load{color:#efa2ff}
+#plans .plan-index{display:none}
+@media(min-width:960px){
+ #plans.expanded .plan-index{display:flex;position:absolute;top:55px;bottom:10px;left:10px;overflow:auto;flex-direction:column;gap:4px;width:202px;padding:6px;background:#172435;border:1px solid #364d69;border-radius:9px;scrollbar-width:thin}
+ #plans.expanded .plan-index button{text-align:left;font-size:12px;padding:8px;background:#25415e}
+ #plans.expanded .plan-index .entry{background:#1a2a40}
+ .plan-index small{display:block;color:#9cbad4}
+ #plans.expanded .pl-stage{margin-left:220px}
+ #plans.expanded .pl-legend{left:228px}
+}
+#plans #pl-svg .pp:not(.hi):not(.sel):not(.paper) .hit{fill:#2d8dc7;fill-opacity:.055}
+#plans #pl-svg .pp:nth-child(even):not(.hi):not(.sel):not(.paper) .hit{fill:#409f80;fill-opacity:.09}
+body:has(#right.balancing) #labels .battery{pointer-events:auto;cursor:grab;touch-action:none;user-select:none;background:#082d4e;border:1px solid #47b5ff}
+#inspect-tabs button{white-space:nowrap}
+#balance-lab .lab-read{position:sticky;top:0;z-index:1}
+@media(max-height:680px),(max-width:820px){#balance-lab .lab-read{position:static}}
+#pl-svg .print-tile{display:none;pointer-events:none}
+#pl-svg.show-tiles .print-tile{display:inline}
+.print-tile rect{fill:#4f96cd15;stroke:#005dc3;stroke-width:1.4;stroke-dasharray:5 3;vector-effect:non-scaling-stroke}
+.print-tile text{font:bold 23px system-ui;fill:#06489f;paint-order:stroke;stroke:#fff;stroke-width:5px}

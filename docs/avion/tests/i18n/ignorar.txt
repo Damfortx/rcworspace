@@ -1,0 +1,42 @@
+# Textos del código que no se ven nunca (o no se traducen a propósito). Una expresión regular por línea, sobre el patrón entero.
+prefers-.*|pointer: fine|Arrow\w+|afsvg.*|srib .*|mlbl .*|lbl .*|bedlbl .*|psil .*|seg \w+|st [\w-]+|fl fl-.*|radio (on|e|deg|\w)|svg .*|btn .*
+(attribute|varying|uniform) .*|translate\(.*|.*localP.*|sin entorno PMREM|sin Wake Lock
+Mozilla.*|.* AIRFOILS?|OrderedDict.*|cabane\{\}_R|.*"mesh".*|.*"extras".*|aircraft_build\] .*
+q \{\} .*|id:.*|style>.*|BT \{\}.*|\{\} \{\} \{\} RG .*|áéíóú.*|Continuous|.*</title
+SystemData/.*|SystemSettings/.*|UserData/.*|UserSettings/.*|AppData.*|Library/.*|Applications/.*|Perfil_.*|Mech3D_\{\}
+(Physics|Dynamics|Aerodynamics|Wing|Fuselage|PropellerEngine|JetEngine|Wheels?|Geometry|Shape|CrashShapes?|Graphics|Model|ControlSurface|Audio|AirFlow|AeroplaneSettings|Aerofoil|TwoSticks\w+)
+(Capsula|Bancada|Fuselaje|Gondola|Pilon|Tomas y escape|Rueda|Varillas_|Helice_|Servo_|Varios|Lastre|Bateria|Ala2|Ala3|Deriva_|Golpe_|Quilla|Fuselaje_|Choque_|Mando_|Aleron|Flaperon|Elevon|Timon|Avion|Motor|Turbina)(\{\})?(_[RL])?
+Fuselaje visto (desde arriba|de lado)
+Perfil calculado por Mech3D .*|Carpeta hecha por Mech3D\. .*|\{\} \(carpeta \{\}\)\. .*
+MATERIAL .*|OBJECT .*|SURF .*
+Canard \$1o|parte desconocida: .*
+# trozos que foldblocks.js junta con «la/lo/las/los»: las frases enteras sí están (Pégala donde coincide la letra {}…)
+(Encája|Ensárta|Sujéta|Péga|1: va hundida)|Trae «\{\}», que ya tienes hech[ao]\{\}\. \{\}|(Cúrva|Dóbla)\{\} primero|Pon\{\} en su sitio.*|\{\}Empieza por aquí: déja\{\} sobre la mesa|\{\} Hazlo con esa cara suelta, en la mesa: luego cierra el ala
+defs><pattern .*|b-picasim\{.*|\{\} otra igual.*
+Pega \{\} en cada mitad, .*\{\}\.\{\}|Antes de colocar \{\}, pégale por dentro .*\{\}\.\{\}
+vPaint=.*|if\(uPaintOn\).*|num\{\}\.badge.*|xml version.*|(rect|text) class=.*|pointer: coarse|toast (ok|err|warn)|fill="none".*|body\{\}article.*|transformed \+=.*
+# engine.js y engine_worker.js: motivos internos (planeEngine.log), estilos y código; no se ven en la página
+AbortError|Aborted|navegador antiguo|descarga parada|poca memoria|ahorro de datos|no arranca: .*|demasiado lento|position:fixed;inset:auto.*|not allowed: .*|import sys sys\.path.*
+# engine_cad.js, engine_worker.js y ready.js: lo mismo
+móvil o tableta|memoria del equipo|se quedó sin memoria|lo prefiere así|faltan trabajos|margin-top:10px;min-height.*|border:0;border-radius:16px.*|display:block;width:100%;min-height.*|OCP: .*|import sys, os.*|paquete incompleto|xref 0 .*
+path style="fill:none.*
+English
+Español
+studio.*
+.*diffuseColor\.rgb=base.*
+Ala de \{\}, pegada a la costilla del montante.*
+# rediseño: estilos, clases y atributos
+dialog\.pica\{.*|u-seg .*|m-(lang|home) .*|data-t[ipn]+="\{\}.*|icono que no existe: .*|u-hoja .*
+vspin u-ib.*
+vbar \[data-view.*
+border:0;border-radius:.*
+# indice_txt.js: los sinónimos del buscador van en los dos idiomas; indice.js, selectores y palabras vacías
+s: [a-z].*|(radio-panel|gal|parts|vmodes|right|stats|menu|m-mios|tplbox|wtabs|balance-lab|simple|cm|equipo|partes|m-partes|fab-sel|step-body|shop|tengo|imp|sh-page|sh-pub|h-compartir) (\.|\[|#|h\d|textarea|button|summary).*|dialog\[open\] .*|el la lo le los las un una de del .*|cambiar cambio poner pongo .*|indice: falta .*
+segunda cuaderna cruceta cubierta .*
+# camas.js: sombreadores y aviso de la consola
+.*(bRaya|bSurco|vBW|viewMatrix).*|cama de
+Ala hueca: pared de
+Ala geodésica: piel de
+Piezas macizas: 2 per
+Las piezas apoyadas sobre su cara de corte no
+Imprime primero una junta de prueba

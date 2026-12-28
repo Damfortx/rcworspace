@@ -1,0 +1,10 @@
+/* Estilos auxiliares de barra de navegación */
+nav.modes{display:inline-flex;align-items:stretch;gap:2px;padding:2px;margin-right:8px;border:1px solid var(--line,#3a414d);border-radius:9px;background:rgba(0,0,0,.22);flex:none}
+nav.modes a{display:inline-flex;align-items:center;gap:5px;padding:4px 11px;border-radius:7px;color:var(--m,#8b95a5);text-decoration:none;font:600 12.5px system-ui,sans-serif;white-space:nowrap;transition:background .15s,color .15s}
+nav.modes a:hover{color:var(--t,#dde2ea);background:rgba(255,255,255,.06)}
+nav.modes a.on{color:#fff;background:var(--a,#4f9cf0);box-shadow:0 1px 6px rgba(79,156,240,.35)}
+nav.modes a .mi{font-size:14px;line-height:1}
+/* las cabeceras de los tres modos no caben con las tres etiquetas por debajo de ~1600 px: primero se quedan sólo con
+   el icono los modos que no estás usando, y por debajo de 1400 px todos (el nombre sigue en el título y en aria-label) */
+@media (max-width:1700px){nav.modes a:not(.on) .ml{display:none}nav.modes a:not(.on){padding:4px 8px}}
+@media (max-width:1400px){nav.modes a .ml{display:none}nav.modes a{padding:4px 8px}}

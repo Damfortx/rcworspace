@@ -1,0 +1,31 @@
+{
+  "_doc": "Balsa, maneras de construir: Colas, canard, tándem y mandos (encargo C). Mismo formato que «familias» de balsa.json; lo leen mech3d/balsa_kit.py y app/static/plane/balsafam.js. Contrato: docs/avion/specs/balsa_todos.md §3.",
+  "familias": [
+    {"id": "t", "de": "tail", "mod": "balsa_cola", "fn": "pie", "da": ["rebaje", "cola"], "if": {"tail": ["t"], "fins": [1, 1]}},
+    {"id": "cruz", "de": "tail", "mod": "balsa_cola", "fn": "pie", "da": ["rebaje", "cola"], "if": {"tail": ["cruciform"], "fins": [1, 1]}},
+    {"id": "deriva", "de": "tail", "mod": "balsa_cola", "fn": "pie", "da": ["rebaje", "cola", "deriva"], "if": {"fw": false, "tail": ["none"], "fins": [1, 1], "wings": [1, 1]}},
+    {"id": "v", "de": "tail", "mod": "balsa_cola", "fn": "uve", "da": ["rebaje", "cola"], "if": {"tail": ["v"], "booms": false}},
+    {"id": "v_inv", "de": "tail", "mod": "balsa_cola", "fn": "vinv", "da": ["vigas", "cola"], "if": {"tail": ["inv_v"], "booms": true}},
+    {"id": "doble", "de": "tail", "mod": "balsa_cola", "fn": "doble", "da": ["rebaje", "cola"], "if": {"tail": ["twin", "h"], "fins": [2, 2], "booms": false}},
+    {"id": "vigas_dos", "de": "tail", "mod": "balsa_cola", "fn": "vigas", "da": ["vigas", "cola"], "if": {"tail": ["twin", "h"], "fins": [2, 2], "booms": true}},
+    {"id": "vigas_una", "de": "tail", "mod": "balsa_cola", "fn": "una", "da": ["vigas", "cola"], "if": {"tail": ["conventional"], "fins": [1, 1], "booms": true}},
+    {"id": "aletas_ala", "de": "tail", "mod": "balsa_cola", "fn": "ala", "da": ["cola", "aleta"], "if": {"fw": false, "tail": ["none"], "fins": [2, 2]}},
+    {"id": "deriva_ala", "de": "tail", "mod": "balsa_cola", "fn": "ala", "da": ["cola", "aleta", "deriva"], "if": {"fw": false, "tail": ["none"], "fins": [1, 1], "wings": [2, 2]}},
+    {"id": "alita", "de": "wing", "mod": "balsa_canard", "fn": "alita", "da": ["pegada"], "span": [150, 900], "if": {"fw": false, "role": ["canard"], "breaks": [0, 0], "dih": [-1, 1]}},
+    {"id": "peine_tandem", "de": "wing", "mod": "balsa_canard", "fn": "tandem", "da": ["asiento"], "span": [600, 1600],
+     "if": {"fw": false, "role": ["tandem"], "shape": ["trap", "panels"], "breaks": [0, 0], "dih": [0, 7], "theta": [0, 11.999], "band": true, "seat": ["alta", "baja"]}},
+    {"id": "chapa_perfil", "de": "tail", "mod": "balsa_cola", "fn": "perfil", "da": ["cola", "perfil"], "pide": {"body": ["perfil"]}, "if": {"tail": ["conventional"], "body": ["profile"]}},
+    {"id": "varillas_perfil", "de": "control", "mod": "balsa_mandos", "fn": "varillas", "if": {"tail": ["conventional"], "body": ["profile"]}},
+    {"id": "palo_una", "de": "tail", "mod": "balsa_cola", "fn": "una", "da": ["palo", "cola"], "if": {"tail": ["conventional"], "fins": [1, 1], "body": ["pod_boom"]}},
+    {"id": "varillas_palo", "de": "control", "mod": "balsa_mandos", "fn": "varillas", "if": {"tail": ["conventional"], "body": ["pod_boom"]}},
+    {"id": "varillas_vigas", "de": "control", "mod": "balsa_mandos", "fn": "varillas", "if": {"tail": ["conventional"], "booms": true}},
+    {"id": "varillas_turbina", "de": "control", "mod": "balsa_mandos", "fn": "varillas", "if": {"tail": ["conventional"], "engine": ["edf"]}},
+    {"id": "varillas", "de": "control", "mod": "balsa_mandos", "fn": "varillas", "if": {"fw": false, "tail": {"no": ["conventional", "parte"]}}}
+  ],
+  "msgs": {
+    "cola": "Con estas medidas, la cola no aguanta.",
+    "alita": "La alita de delante es demasiado fina para esta carga.",
+    "cola_servo": "La deriva es demasiado pequeña para llevar dentro el servo del elevador."
+  },
+  "size_codes": ["cola", "cola_servo", "alita"]
+}

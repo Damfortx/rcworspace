@@ -1,0 +1,72 @@
+{
+  "_doc": "Catálogo de partes para «Armar por partes» (contrato v3 §1.3–§1.6): nombre, icono, descripción y para quién. Los fuselajes están en fuselages.json.",
+  "wing_layouts": {
+    "mono": {"name": "Un ala", "icon": "✈️", "desc": "Lo normal: eficiente y fácil de montar.", "for": ["todos"], "lvl": "g"},
+    "biplane": {"name": "Biplano", "icon": "🎩", "desc": "Dos alas una encima de otra: más sustentación en poca envergadura. Vuela lento y se ve precioso.", "for": ["clásicos", "acrobacia"], "lvl": "b"},
+    "triplane": {"name": "Triplano", "icon": "🎪", "desc": "Tres alas cortas: muy ágil y muy vistoso; pide más motor.", "for": ["clásicos"], "lvl": "y"},
+    "canard": {"name": "Canard (alita delante)", "icon": "🦆", "desc": "El plano pequeño va delante y el ala grande detrás. El CG va más adelante de lo que parece.", "for": ["raros"], "lvl": "r"},
+    "tandem": {"name": "Tándem", "icon": "🐉", "desc": "Dos alas casi iguales, una detrás de otra: mucha ala en poco ancho.", "for": ["raros", "carga"], "lvl": "y"}
+  },
+  "wing_shapes": {
+    "trap": {"name": "Recta o trapecial", "icon": "▱", "desc": "La más fácil de imprimir. Con la punta igual que la raíz es un rectángulo: suele perder fuerza primero en el centro.", "for": ["entrenador", "general"], "lvl": "g"},
+    "panels": {"name": "Por tramos", "icon": "🔗", "desc": "Hasta 5 tramos con su cuerda, flecha y diedro: ala de gaviota, poliedro o doble flecha.", "for": ["veleros", "gaviota"], "lvl": "b"},
+    "elliptic": {"name": "Elíptica", "icon": "🍃", "desc": "La más bonita y con menos resistencia. Punta fina: vuela con algo más de velocidad.", "for": ["cazas de hélice"], "lvl": "y"},
+    "delta": {"name": "Delta", "icon": "🔺", "desc": "Triángulo con mucha ala en poco ancho. Lento, vuela con el morro muy alto y pide más motor.", "for": ["reactores", "sin cola"], "lvl": "y"}
+  },
+  "tips": {
+    "square": {"name": "Recta", "icon": "▯", "desc": "Punta cortada: la más simple."},
+    "round": {"name": "Redonda", "icon": "◗", "desc": "Punta redondeada: más bonita y con menos remolino."},
+    "raked": {"name": "Inclinada", "icon": "◣", "desc": "Punta en flecha: aspecto moderno y algo más eficiente."}
+  },
+  "struts": {
+    "none": {"name": "Sin montantes", "icon": "∅", "desc": "Las alas se sostienen solas con sus largueros."},
+    "I": {"name": "En I", "icon": "❘", "desc": "Un solo montante ancho por lado, como los biplanos acrobáticos modernos."},
+    "N": {"name": "En N", "icon": "И", "desc": "El clásico: dos montantes y una diagonal que fija el ángulo del ala."},
+    "V": {"name": "En V", "icon": "V", "desc": "Dos montantes que se juntan abajo."},
+    "X": {"name": "En X", "icon": "✕", "desc": "Dos diagonales cruzadas: muy rígido."},
+    "wing": {"name": "Tornapunta de ala", "icon": "⟋", "desc": "Un montante por lado, del cuerpo al ala alta, como los aviones de monte."}
+  },
+  "tails": {
+    "conventional": {"name": "Convencional", "icon": "┻", "desc": "Estabilizador abajo y deriva arriba. La más fácil de ajustar.", "for": ["todos"], "lvl": "g"},
+    "t": {"name": "En T", "icon": "┳", "desc": "El estabilizador va encima de la deriva, lejos del aire sucio del ala y del pasto.", "for": ["veleros", "reactores"], "lvl": "b"},
+    "cruciform": {"name": "En cruz", "icon": "✚", "desc": "El estabilizador va a media altura de la deriva.", "for": ["hidroaviones", "clásicos"], "lvl": "b"},
+    "v": {"name": "En V", "icon": "∨", "desc": "Dos superficies en vez de tres. Necesita mezclar los mandos en la emisora.", "for": ["veleros", "carreras"], "lvl": "y"},
+    "inv_v": {"name": "V invertida", "icon": "∧", "desc": "La V al revés, colgada entre dos largueros de cola.", "for": ["doble larguero"], "lvl": "y"},
+    "twin": {"name": "Dos derivas", "icon": "╨", "desc": "Dos derivas a los lados: más control y aspecto de caza.", "for": ["reactores", "doble larguero"], "lvl": "b"},
+    "h": {"name": "En H", "icon": "Ħ", "desc": "Derivas en las puntas del estabilizador: la hélice sopla sobre los timones.", "for": ["bimotores", "carga"], "lvl": "b"},
+    "none": {"name": "Sin cola horizontal", "icon": "△", "desc": "Para deltas y canards: el ala (o la alita de delante) hace el trabajo.", "for": ["delta", "canard"], "lvl": "r"}
+  },
+  "engines": {
+    "nose": {"name": "Motor en el morro", "icon": "🌀", "desc": "Lo clásico: la hélice tira del avión.", "for": ["todos"], "props": 1, "lvl": "g"},
+    "none": {"name": "Sin motor", "icon": "🪶", "desc": "Planeador puro: se lanza a mano, con goma o desde una ladera.", "for": ["planeador"], "props": 0, "lvl": "g"},
+    "twin": {"name": "Bimotor", "icon": "🌀🌀", "desc": "Dos góndolas en el ala, cada una con su motor. Los cables van por dentro del ala.", "for": ["trabajo", "pasajeros"], "props": 2, "lvl": "y"},
+    "quad": {"name": "Cuatrimotor", "icon": "🌀×4", "desc": "Cuatro góndolas pequeñas en el ala, para cargar peso.", "for": ["carga"], "props": 4, "lvl": "r"},
+    "pusher": {"name": "Empujador", "icon": "↩️", "desc": "El motor va detrás y empuja: el morro queda libre para una cámara.", "for": ["cámara", "canard"], "props": 1, "lvl": "b"},
+    "pylon": {"name": "Motor en pilón", "icon": "📍", "desc": "El motor va en alto, sobre el ala o el cuerpo: la hélice no toca el suelo ni el agua.", "for": ["hidroavión", "aprender"], "props": 1, "lvl": "g"},
+    "edf": {"name": "Turbina dentro (EDF)", "icon": "⚡", "desc": "Una turbina eléctrica dentro del cuerpo con tomas a los lados y tobera atrás.", "for": ["reactor"], "props": 0, "lvl": "r"},
+    "edf_pods": {"name": "Turbinas en góndola", "icon": "⚡⚡", "desc": "Dos turbinas eléctricas colgadas del ala o a los lados de la cola.", "for": ["pasajeros"], "props": 0, "lvl": "r"}
+  },
+  "gears": {
+    "none": {"name": "Sin tren", "icon": "∅", "desc": "Se lanza a mano y aterriza de panza sobre el pasto.", "for": ["planeador", "ligeros"], "lvl": "g"},
+    "tricycle": {"name": "Triciclo", "icon": "🛞", "desc": "Rueda delante y dos detrás: el más fácil para despegar y aterrizar.", "for": ["entrenador", "reactor"], "lvl": "g"},
+    "taildragger": {"name": "Patín de cola", "icon": "🛞🛞", "desc": "Dos ruedas delante y un patín atrás: más hélice libre y aspecto clásico.", "for": ["biplano", "caza", "monte"], "lvl": "b"},
+    "skid": {"name": "Patín de panza", "icon": "⛸️", "desc": "Una quilla impresa bajo la panza: protege el cuerpo y casi no pesa.", "for": ["planeador", "velero"], "lvl": "g"},
+    "floats": {"name": "Flotadores", "icon": "🛶", "desc": "Dos flotadores con rediente para despegar del agua.", "for": ["hidroavión"], "lvl": "r"},
+    "hull": {"name": "Casco", "icon": "⛵", "desc": "El cuerpo mismo flota. Lo sostienen de lado dos flotadores pequeños en las puntas del ala o, en el anfibio, dos aletas flotantes pegadas al casco.", "for": ["hidroavión de casco"], "needs": "flying_boat", "lvl": "y"}
+  },
+  "canopies": {
+    "none": {"name": "Sin cabina", "icon": "∅", "desc": "Lomo liso, con la tapa de batería normal."},
+    "bubble": {"name": "Burbuja", "icon": "🫧", "desc": "Cúpula redonda; se quita entera para meter la batería."},
+    "razorback": {"name": "Lomo alto", "icon": "🦈", "desc": "Parabrisas inclinado y un lomo que baja hasta la cola, como los cazas antiguos."},
+    "glider": {"name": "De velero", "icon": "💧", "desc": "Larga y muy baja: sigue la forma del morro."},
+    "open": {"name": "Abierta", "icon": "🧣", "desc": "Hueco para el piloto, parabrisas y apoyacabezas."},
+    "cabin": {"name": "Cabina cerrada", "icon": "🪟", "desc": "Parabrisas y ventanas grabadas en el cuerpo; se pintan o se dejan en relieve.", "needs": "cabin"},
+    "airliner": {"name": "Ventanillas", "icon": "🔲", "desc": "Fila de ventanillas y cabina de avión de línea, grabadas en el cuerpo.", "needs": "airliner|cargo"}
+  },
+  "cowls": {
+    "none": {"name": "Sin carenado", "icon": "∅", "desc": "Motor a la vista: se enfría solo y se llega fácil a los tornillos."},
+    "round": {"name": "Redondo", "icon": "⭕", "desc": "Capó liso con dos entradas de aire a los lados del cono."},
+    "radial": {"name": "Radial", "icon": "🔆", "desc": "Anillo ancho y abierto, como los motores de estrella."},
+    "scoop": {"name": "Con toma inferior", "icon": "👄", "desc": "Capó redondo con una toma de aire abajo."}
+  }
+}

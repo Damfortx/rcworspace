@@ -1,0 +1,76 @@
+/* Taller de aviones RC — vista detallada: barra «Vista», leyenda con casillas, panel del modo, tarjeta de la pieza, globo y cotas */
+#legend{display:none}                                   /* su contenido (colores por grupo / por pieza) se muestra dentro de #vlegend */
+#af-chip,#cut-banner{top:84px}
+
+/* barra «Vista» (segunda fila) y deslizador «Separar» */
+.vmodes{position:absolute;top:44px;left:10px;display:flex;align-items:center;gap:6px;z-index:5;max-width:calc(100% - 20px)}
+
+.vmodes .seg{width:auto;min-width:0;overflow-x:auto;scrollbar-width:none}
+.vmodes .seg button{background:#23272ee6;backdrop-filter:blur(4px);padding:4px 8px;font-size:12px;white-space:nowrap;flex:none}
+.vmodes .seg button.on{background:var(--a);border-color:var(--a);color:#fff}
+.vbar input.vexk{width:74px;height:18px;flex:none;background:transparent;border:0;padding:0;margin-left:-2px}
+.vbar button{white-space:nowrap}
+
+/* leyenda */
+
+
+
+
+.vlb{display:grid;grid-template-columns:auto auto;column-gap:14px;row-gap:1px}
+.vlhint{grid-column:1/3;display:flex;flex-wrap:wrap;gap:2px 10px;color:var(--m);font-size:11px;margin:1px 0 4px;padding-bottom:5px;border-bottom:1px solid var(--line)}
+.vlhint span{display:inline-flex;align-items:center;gap:4px}.vlhint i{width:9px;height:9px;border-radius:2px;display:inline-block}
+.vlhint i.ln{height:2px;background:#fff;width:12px}
+.vli{display:flex;align-items:center;gap:6px;padding:1px 0;cursor:pointer;user-select:none;white-space:nowrap;color:var(--t)}
+.vli input{width:13px;height:13px;margin:0;padding:0;accent-color:var(--a);cursor:pointer}
+.vli i{width:11px;height:11px;border-radius:3px;display:inline-block;box-shadow:inset 0 0 0 1px #ffffff26;flex:none}
+.vli i.multi,.vlhint i.multi{background:linear-gradient(90deg,#5aa9e6 33%,#7bc87b 33% 66%,#e5a53b 66%)}
+.vli.none{opacity:.42}
+
+/* panel del modo (corte, capas, cama…) */
+.vpanel{position:absolute;right:10px;bottom:10px;z-index:5;width:min(300px,calc(100% - 20px));background:#23272ef2;backdrop-filter:blur(4px);border:1px solid var(--line);border-radius:10px;padding:8px 10px;font-size:12px;box-shadow:0 8px 24px #0006}
+.vpanel[hidden]{display:none}
+.vph{display:flex;flex-direction:column;gap:1px;margin-bottom:6px}.vph b{font-size:12.5px}.vph .muted{font-size:11.5px;line-height:1.35}
+.vrow{display:flex;align-items:center;gap:8px;margin:6px 0}.vrow input[type=range]{flex:1;min-width:0}.vrow select{flex:1;min-width:0}
+.vval{font-variant-numeric:tabular-nums;white-space:nowrap;font-size:12px}
+.vpanel .seg{width:100%}.vpanel .sum{margin:4px 0}
+.vnote{margin-top:8px;background:#4f9cf01a;color:#a9cdf7;border-radius:7px;padding:6px 8px;font-size:11.5px;line-height:1.4}
+.vnote button{margin-top:5px;display:block}
+.vpanel .ok,.vcard .ok{color:var(--g)}.vpanel .no,.vcard .no{color:var(--r)}
+
+/* vista Cama: el renglón de la pieza tocada */
+.bedpz{margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}.bedpz-l{margin-top:2px;line-height:1.4}.bedpz-l span{white-space:nowrap}
+.bedpz-b{display:flex;gap:6px;margin-top:7px}.bedpz-b button{flex:1;white-space:nowrap}
+
+/* tarjeta de la pieza elegida */
+.vcard{position:absolute;top:84px;right:10px;z-index:6;width:268px;max-height:calc(100% - 96px - var(--vpanel-h,0px));overflow:auto;background:#23272ef5;backdrop-filter:blur(6px);border:1px solid var(--line);border-radius:11px;padding:8px 10px 10px;font-size:12px;box-shadow:0 12px 32px #0008}
+.vcard[hidden]{display:none}
+.vch{display:flex;align-items:center;gap:7px}.vch b{flex:1;font-size:13px;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.vch .sw{width:12px;height:12px;border-radius:3px;flex:none;box-shadow:inset 0 0 0 1px #ffffff30}
+.vcs{color:var(--m);font-size:11px;margin:1px 0 7px 19px}
+.kv2{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:10px;row-gap:3px;align-items:baseline}
+.kv2>span{color:var(--m);font-size:11.5px}.kv2>b{font-weight:600;font-variant-numeric:tabular-nums;font-size:12px}.kv2 b small{font-weight:400}
+.kv2.more{margin-top:9px}
+.vsub{margin:9px 0 3px;font-size:10.5px;text-transform:uppercase;letter-spacing:.06em;color:var(--m)}
+.vcard ul{margin:0;padding-left:16px}.vcard li{margin:2px 0;line-height:1.38}.vcard li b{font-weight:600}
+.vwarn{margin-top:7px;color:#f3d27a;font-size:11.5px;line-height:1.4}
+.vnotes{margin-top:7px;color:var(--m);font-size:11px;line-height:1.4}.vnotes div{margin:2px 0}
+.vbtns{display:grid;grid-template-columns:1fr 1fr;gap:5px;margin-top:9px}.vbtns button{padding:4px 6px;font-size:11.5px;white-space:nowrap}
+
+/* globo al pasar el ratón y aviso de piezas ocultas */
+.vtip{position:absolute;z-index:7;pointer-events:none;background:#111418ee;border:1px solid var(--line);border-radius:8px;padding:4px 9px;font-size:12px;white-space:nowrap;box-shadow:0 6px 18px #0008}
+.vtip[hidden]{display:none}.vtip small{display:block;color:var(--m);font-size:10.5px}
+.vchip{position:absolute;top:84px;left:10px;z-index:5;background:#23272ef0;border:1px solid var(--line);border-radius:14px;padding:3px 5px 3px 11px;font-size:12px;white-space:nowrap}
+.vchip[hidden]{display:none}.vchip button{margin-left:6px;padding:1px 8px;font-size:11.5px}
+
+/* etiquetas 3D: juntas, camas y cotas */
+.lbl.jlbl{translate:-50% 0;margin:-24px 0 0 0;color:#ffe08a;border:1px solid #ffc94a77;font-weight:500;font-size:10.5px}
+
+.lbl.bedlbl{translate:-50% 0;margin:5px 0 0 0;max-width:150px;overflow:hidden;text-overflow:ellipsis;font-weight:500;font-size:10.5px;border:1px solid #57c77a55}
+.lbl.bedlbl b{font-weight:600}.lbl.bedlbl .ok{color:var(--g)}.lbl.bedlbl .no{color:#ff9b94}.lbl.bedlbl.bad{border-color:#e5534b99}
+.lbl.mlbl{translate:-50% 0;margin:-11px 0 0 0;font-size:11px}
+.lbl.mx{color:#ffaaa4;border:1px solid #ff7b7288}.lbl.my{color:#9be8b2;border:1px solid #6fdc8c88}.lbl.mz{color:#b3d6ff;border:1px solid #79b8ff88}
+#view[data-vmode=bed] .lbl.np,#view[data-vmode=layers] .lbl.np{display:none}
+
+/* lista de piezas: la elegida */
+.pi[data-pid]{cursor:pointer}
+.pi.sel{background:#294a73;box-shadow:inset 3px 0 0 var(--a)}

@@ -1,0 +1,89 @@
+/* Taller de aviones RC — BALSA (balsaui.js). Va antes de simple.css, que manda en Simple. Lo de cada tamaño de pantalla está al final. */
+.no-balsa :is([data-fab=balsa],[data-s=balsa],[data-m=balsa]){display:none!important}
+
+/* ---- tres formas de hacerlo */
+.s-two.s-how{grid-template-columns:repeat(3,minmax(0,1fr))}.s-how button{position:relative;min-width:0}.s-how .no{color:var(--soft)}.s-how .no i{filter:grayscale(1);opacity:.6}
+.s-how .ny{padding:1px 8px;border-radius:10px;background:var(--mat3);color:var(--say);font-size:12.5px!important;line-height:1.3}
+
+/* ---- «aún no» */
+.bal-no{padding:2px 0 4px}.bal-no p{margin:0 0 8px}.bal-nt{display:block;margin:10px 0 6px;font-size:16px}.bal-no p.s-help{margin-top:10px}.bal-no h4{margin:14px 0 8px;font-size:14px;color:var(--soft);font-weight:600}
+.bal-fix{width:100%;min-height:46px;font-size:15.5px;font-weight:650}
+.bal-yes{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:7px}.bal-yes button{display:flex;align-items:center;gap:8px;min-height:44px;padding:5px 10px;text-align:left;font-size:14px;line-height:1.2}.bal-yes b,.bal-yes b+span{display:block}.bal-yes+.s-help{margin:12px 0 0}.bal-yes b{font-size:12px;font-weight:500;color:var(--soft)}.bal-yes i{font-style:normal;font-size:20px;flex:none}
+#bal-no{box-sizing:border-box;width:min(480px,calc(100vw - 20px));max-height:calc(100dvh - 20px);overflow:auto;padding:0 18px 18px;border:1px solid var(--linea);border-radius:16px;background:var(--mat);color:var(--t);font-size:15px;line-height:1.4;box-shadow:0 30px 90px #000d}#bal-no::backdrop{background:#050a11b8}
+#bal-no header{display:flex;align-items:center;gap:8px;position:sticky;top:0;background:var(--mat);padding:10px 0 6px}#bal-no h3{flex:1;margin:0;font:900 22px/1.2 var(--d)}#bal-no header button{width:44px;height:44px;flex:none}
+
+/* ---- la vista: cartel de espera y lo que no toca en balsa */
+#bal-wait{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);z-index:8;display:flex;align-items:center;gap:12px;box-sizing:border-box;width:max-content;max-width:calc(100% - 20px);padding:10px 12px 10px 16px;border-radius:14px;background:#0f1a27f2;border:1px solid var(--linea);color:#fff;font-size:15px;line-height:1.3;box-shadow:0 10px 36px #0009}
+#bal-wait[hidden]{display:none}#bal-wait .spin{flex:none}#bal-wait b{display:block}#bal-wait small{color:var(--soft);font-size:13px}#bal-wait button{min-height:44px;flex:none}#bal-wait.bad{border-color:var(--warn)}
+#view.bal-dim canvas{opacity:.45;transition:opacity .25s}#view.plans-on #bal-wait{z-index:12}
+body.balsa :is(#vmodes,#vspin,#vlegend,#vpanel,#v-cut,#v-explode,.vexk,#cut-banner,#legend,#foam-leg,.finish,#s-view [data-s=apart]){display:none!important}
+body.balsa #foam-inside{display:inline-flex}body.balsa details:is([data-sec="w-str"],[data-sec="t-str"]){display:none}
+
+/* ---- planchas en 2D: los mismos colores que los archivos */
+#pl-svg .ln.engrave{stroke:#15171a;stroke-width:1}#pl-svg .ln.hole{stroke:#1f4fff;stroke-width:1.4}#pl-svg .ln.out{stroke:#e02020;stroke-width:1.6}.k-balsa #pl-svg .sh{fill:#f6e7c8}.k-balsa #pl-svg .shg{opacity:.35}
+#pl-svg .pp.hi .ln.out{stroke-width:2.6}#pl-svg .pp.sel .ln.out{stroke-width:3}.k-balsa #pl-svg .tx{fill:#15171a}
+#pl-svg.no-engrave .ln.engrave,#pl-svg.no-hole .ln.hole,#pl-svg.no-out .ln.out{display:none}
+
+/* ---- trozos de panel */
+.bal-two{display:grid;grid-template-columns:1fr 1fr;gap:8px}.bal-two button{display:flex;align-items:center;justify-content:center;gap:8px;min-height:46px}.bal-two i{font-style:normal;font-size:19px}
+:is(.bal-two,.bal-slots,.bal-units) [aria-pressed=true]{background:var(--foam);border-color:var(--foam);color:var(--ink)}:is(.bal-sum,.bal-test,.bal-warn,.bal-units,.bal-no,.bal-card,.s-big) button{min-height:var(--b)}.bal-slots [aria-pressed=true] b{color:inherit}:is(#step-body,#simple) .bal-units.bal-units button{min-height:var(--b)}:is(#step-body,#simple) .bal-units.bal-units button[aria-pressed=true]{background:var(--foam);color:var(--ink)}
+.bal-pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px;font-size:13.5px}.bal-pair input{width:86px}
+.bal-wood{display:grid;gap:8px;margin-top:8px}.bal-wood label{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:8px;font-size:14px}.bal-wood select{width:100%;min-width:0}
+.bal-sum{display:flex;align-items:center;gap:10px}.bal-sum b{font:900 34px/1 var(--d);color:var(--say)}.bal-sum span:not(.spin){flex:1}.bal-sum .spin{flex:none}
+.bal-by{list-style:none;margin:8px 0 0;padding:0;font-size:14px}.bal-by li{display:flex;justify-content:space-between;gap:10px;padding:3px 0;border-bottom:1px solid #ffffff12}.bal-by b{font-weight:600;white-space:nowrap}
+.bal-warn{padding:10px 12px;border-radius:var(--r0);background:#ff9d5c1f;color:#ffd9bf}.bal-warn .ic,.bal-w:not(.info) .ic,.s-warn .ic{color:var(--warn)}.bal-warn p,.bal-w{margin:0 0 8px}.bal-w{margin-top:8px;color:#ffd9bf;font-size:13.5px;line-height:1.4}.bal-w.info{color:var(--soft)}
+.bal-help{color:var(--soft);font-size:13.5px;margin:6px 0 0}.bal-ok{color:var(--ok);margin:8px 0 0}.bal-bad{color:#ffd3cd;margin:4px 0 0;font-size:13.5px}.bal-link{background:transparent;border-color:transparent;color:var(--say);text-decoration:underline;padding:4px 0;text-align:left}
+.bal-beta{position:relative;margin:0;padding:10px 12px 10px 46px;border-radius:var(--r0);background:#ff9d5c1f;color:#ffd9bf;font-size:14px;line-height:1.4}
+.s-sec.bal-card{margin-top:14px;padding:12px;border-radius:12px;background:var(--mat2)}
+.bal-test{list-style:none;counter-reset:b;margin:0;padding:0;display:grid;gap:14px}.bal-test li{counter-increment:b;position:relative;padding-left:32px;display:grid;gap:6px;font-size:14.5px;line-height:1.35}
+.bal-test li::before{content:counter(b);position:absolute;left:0;top:0;width:23px;height:23px;border-radius:50%;background:var(--foam);color:var(--ink);display:grid;place-items:center;font-size:13px;font-weight:700}
+.bal-mm{display:flex;align-items:center;gap:8px}.bal-mm input{width:110px;min-height:44px;font-size:16px;box-sizing:border-box}.bal-test select{width:100%;min-width:0}
+.bal-slots{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.bal-slots button{display:grid;justify-items:center;gap:1px;min-width:0;padding:5px 0;color:#ffd9bf}.bal-slots b{color:#fff;font-size:14px}
+.bal-steps{margin:8px 0 0;padding-left:22px;font-size:14px;line-height:1.45}.bal-steps li{margin:0 0 7px}
+
+/* ---- Avanzado */
+.bal-adv{font-size:13px;line-height:1.4}.bal-adv select{width:100%;margin:4px 0}.bal-adv .bal-l{display:block;margin-top:10px;color:var(--m);font-size:12px}.bal-adv .bal-test li{font-size:13px}.bal-adv .bal-by{font-size:12.5px}.bal-adv .bal-sum b{font-size:26px}.bal-adv .bal-see{margin-top:8px}
+.bal-tab{width:100%;border-collapse:collapse;font-size:12.5px}.bal-tab th{width:34%;text-align:left;vertical-align:top;padding:7px 8px 7px 0;font-weight:500;color:var(--soft)}.bal-tab td{padding:7px 0}.bal-tab td b{display:block}.bal-tab small{color:var(--m);font-size:12px}.bal-tab tr+tr{border-top:1px solid var(--line)}
+.bal-fit{display:grid;gap:7px;margin:8px 0}.bal-fit label{display:flex;justify-content:space-between;align-items:center;gap:8px}.bal-fit span{white-space:nowrap}.bal-fit input{width:74px}.bal-chk{display:flex;gap:8px;align-items:center;margin-top:8px}
+
+/* ---- pantallas pequeñas */
+@media(max-width:480px){
+ #s-start .s-two.s-how{grid-template-columns:1fr}#s-start .s-how button{min-height:64px;grid-template-columns:44px minmax(0,1fr) auto;justify-items:start;text-align:left;gap:0 10px;padding:8px 12px}#s-start .s-how i{grid-row:1/3;align-self:center;font-size:28px;line-height:1.1}#s-start .s-how b{font-size:16.5px;align-self:end}#s-start .s-how small{grid-column:2;font-size:13px;line-height:1.25}
+ #s-start .s-how .ny{grid-column:3;grid-row:1/3;align-self:center}#s-start .s-how .no b{grid-row:1/3;align-self:center}
+ .bal-yes{grid-template-columns:repeat(2,minmax(0,1fr))}#bal-wait{font-size:14px;gap:9px}
+}
+@media(max-width:820px),(max-height:500px) and (max-width:1000px){
+ 
+ html:not(.simple) .bal-adv{font-size:14.5px}html:not(.simple) .bal-adv button{min-height:44px;font-size:14.5px}html:not(.simple) .bal-adv :is(.bal-l,.help,.bal-tab,.bal-tab small){font-size:13.5px}html:not(.simple) .bal-adv input[type=checkbox]{width:22px;height:22px}
+}
+.s-inline+.s-wide{margin-top:10px}
+
+/* avisos: en pantallas pequeñas, sobre el avión y nunca sobre los botones del panel */
+@media(max-width:820px){html body.balsa:not(.fold-on):not(.trace-on):not(.radio-on) #toasts#toasts{top:166px;bottom:auto;left:10px;right:10px;max-width:none}}
+@media(max-height:500px) and (max-width:1000px){html body.balsa:not(.fold-on):not(.trace-on):not(.radio-on) #toasts#toasts{top:112px;bottom:auto;left:auto;right:10px;max-width:46vw}}
+/* barra de Avanzado en portátiles pequeños: con el tercer botón no cabía en una línea; las mismas palabras cortas que en el teléfono */
+
+/* visor de planchas en pantallas pequeñas: una sola fila */
+@media(max-width:820px),(max-height:500px) and (max-width:1000px){.k-balsa .pl-bar{flex-wrap:nowrap;gap:5px;padding:6px 8px}.k-balsa .pl-bar :is(.pl-t,.pl-sum,.pl-zoom,.grow,[data-pl=fit],[data-pl=expand],[data-pl=pdf]){display:none!important}.k-balsa .pl-bar select{flex:1;min-width:0;min-height:40px;font-size:14px}.k-balsa .pl-bar button{min-width:40px;min-height:40px;font-size:13.5px}}
+
+/* visor de planchas en portátiles: el resumen ya está en el panel; sin él la barra cabe en una fila */
+@media(min-width:821px) and (max-width:1500px){.k-balsa .pl-bar :is(.pl-sum,.pl-zoom){display:none}#plans.k-balsa .pl-bar select{flex:0 1 170px;min-width:90px;width:auto}}
+/* armar paso a paso en el teléfono: el texto ocupa todo el ancho y las flechas van abajo, con la lista de pasos en medio (en 360 px sólo se leían dos renglones) */
+@media(max-width:620px){
+ body.balsa.fold-on .fd-bottom{display:grid;grid-template-columns:52px minmax(0,1fr) auto;align-items:center;gap:7px 9px;padding:10px 12px;bottom:8px}
+ body.balsa.fold-on .fd-bottom .fd-row{display:contents}body.balsa.fold-on .fd-bottom :is(.fd-st,.fd-js,.fd-prog,[data-f=showall],[data-f=together]){grid-column:1/-1;margin:0;min-width:0}
+ body.balsa.fold-on .fd-bottom .fd-st{order:1}body.balsa.fold-on .fd-bottom .fd-js{order:2}body.balsa.fold-on .fd-bottom .fd-js:not(.all){flex-wrap:nowrap!important}body.balsa.fold-on .fd-bottom .fd-j{min-width:0}body.balsa.fold-on .fd-bottom .fd-j span{min-width:0;overflow-wrap:break-word;hyphens:auto}
+ body.balsa.fold-on .fd-bottom .fd-play{order:3;justify-self:center}body.balsa.fold-on .fd-bottom #fd-u{order:4;width:100%;min-width:0}body.balsa.fold-on .fd-bottom .fd-done{order:5}
+ body.balsa.fold-on .fd-bottom [data-f=prev]{order:6}body.balsa.fold-on .fd-bottom #fd-stepsel{order:7;width:100%;max-width:none;min-height:48px}body.balsa.fold-on .fd-bottom [data-f=next]{order:8;width:100%;min-width:84px;font-size:20px}
+ body.balsa.fold-on .fd-bottom :is([data-f=showall],[data-f=together]){order:9}body.balsa.fold-on .fd-bottom .fd-prog{order:10}body.balsa.fold-on .fd-bottom :is([data-f=chain],[data-f=speed]){display:none}
+ body.balsa.fold-on .fd-tx{font-size:14px;max-height:11.3em}
+}
+
+body.balsa.fold-on .fd-aside{white-space:normal}
+@media(max-height:660px) and (max-width:620px){body.balsa.fold-on .fd-tx{max-height:9.6em}}
+@media(min-height:641px) and (min-width:621px){body.balsa.fold-on .fd-tx{max-height:9.2em}}      /* los pasos de los aviones raros llegan a seis renglones */
+@media(max-height:640px) and (min-width:621px){body.balsa.fold-on .fd-tx{max-height:4.3em}}      /* teléfono tumbado: tres renglones, que es lo que miden los pasos */
+@media(max-height:660px) and (max-width:1000px){html.simple .s-sec:has(>.bal-beta){margin-bottom:0;padding-bottom:0}.bal-beta{padding:5px 10px 5px 42px;font-size:13px;line-height:1.3}.bal-beta>.ic{top:5px;left:10px}}
+
+.bal-beta>.ic{position:absolute;left:12px;top:10px;color:var(--warn)}
+.bal-beta .bal-fb{display:flex;width:max-content;max-width:100%;margin:2px 0 -4px -10px;min-height:44px;padding:4px 10px;border-radius:var(--r0);border:0;background:none;color:var(--say);font-weight:500}

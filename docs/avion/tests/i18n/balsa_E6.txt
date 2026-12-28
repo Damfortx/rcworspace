@@ -1,0 +1,64 @@
+listón|strip
+de pino|pine
+kind debe ser {}|kind must be {}
+{}, segunda capa|{}, second layer
+el tapajuntas del alma|the spar web splice plate
+los tapajuntas del alma|the spar web splice plates
+las chapas de abajo|the bottom sheets
+las chapas de arriba|the top sheets
+la placa de las tuercas|the nut plate
+la placa de los tornillos|the bolt plate
+las placas del tren|the landing gear plates
+el cartabón de la punta|the tip gusset
+los cartabones de la punta|the tip gussets
+el tapajuntas del lateral|the side splice plate
+los laterales|the sides
+los tapajuntas del lateral|the side splice plates
+el triángulo de refuerzo|the corner brace
+los triángulos de refuerzo|the corner braces
+la bandeja de la batería|the battery tray
+la segunda capa del cortafuegos|the second layer of the firewall
+el listón de la esquina|the corner strip
+los listones de las esquinas|the corner strips
+el tapajuntas|the splice plate
+los tapajuntas|the splice plates
+el listón del elevador|the elevator strip
+{}: no está en ninguna plancha|{}: it isn't on any sheet
+{}: sin sitio en el avión|{}: it has no place on the airplane
+unión {}: pieza que no existe|joint {}: that part doesn't exist
+unión {}: las dos piezas quedan a {} mm|joint {}: the two parts are {} mm apart
+unión {}: no se tocan|joint {}: they don't touch
+la línea de corte cruza la pieza {} veces|the cut line crosses the part {} times
+{}: el contorno se cruza al descontar lo que se come el láser|{}: the outline crosses itself once the laser's width is taken off
+SVG: el tamaño tiene que ir en mm|SVG: the size must be in mm
+SVG: 1 unidad tiene que ser 1 mm|SVG: 1 unit must be 1 mm
+SVG: capa rara|SVG: unknown layer
+SVG: sobra {}|SVG: unexpected {}
+SVG: color que no es el de su capa|SVG: a color that doesn't match its layer
+SVG: trazo mal escrito|SVG: badly written path
+DXF: con errores|DXF: it has errors
+DXF: versión o unidades|DXF: version or units
+DXF: entidad, capa o color|DXF: entity, layer or color
+orden de trabajo o capa desconocida|unknown layer or work order
+coordenadas que no son números|coordinates that aren't numbers
+la fila de cuadros no tiene sus rayas|the row of squares is missing its lines
+{}: fuera de la plancha|{}: outside the sheet
+{}: lado de menos de 0,01 mm|{}: an edge shorter than 0.01 mm
+{}: se cruza consigo mismo|{}: it crosses itself
+{}: {} no está dentro de una sola pieza|{}: {} isn't inside a single part
+{}: agujero pegado al borde|{}: hole too close to the edge
+{}: líneas repetidas o una encima de otra|{}: repeated or overlapping lines
+este avión no tiene planchas|this airplane has no sheets
+no coincide con lo pedido|it doesn't match what was requested
+la línea de corte no parte bien la pieza|the cut line doesn't split the part cleanly
+«{}» no cabe: pide una {} de al menos {} × {} cm|“{}” doesn't fit: get a {} of at least {} × {} cm
+Tapajuntas de {} {}|Splice plate for {} {}
+de junto al cuerpo|one next to the body
+No se pudo dibujar la estructura: {}|The frame couldn't be drawn: {}
+planchas en {}|sheets from {}
+los archivos para la láser|the laser files
+el plano|the plan
+corte por dentro|inside cut
+cortes por dentro|inside cuts
+corte por fuera|outside cut
+cortes por fuera|outside cuts

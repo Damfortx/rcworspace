@@ -1,0 +1,58 @@
+home|.venv/bin/python docs/avion/tests/test_home.py --port 8210
+s1|.venv/bin/python docs/avion/tests/test_simple_ui.py http://127.0.0.1:8190/workshop impresora foamboard balsa
+s2|.venv/bin/python docs/avion/tests/test_simple_ui.py http://127.0.0.1:8190/workshop pantallas inicio ingles
+s3|.venv/bin/python docs/avion/tests/test_simple_ui.py http://127.0.0.1:8190/workshop interruptor compartir ajeno atras bajar
+r1|.venv/bin/python docs/avion/tests/test_recorrido.py --puertos 8216,8217 nuevo manana comunidad
+r2|.venv/bin/python docs/avion/tests/test_recorrido.py --puertos 8218,8219 viejos avanzado sinjs lenta
+pc|.venv/bin/python docs/avion/tests/test_pc.py --puertos 8222,8223 inicio teclado taller zoom datos
+hui|.venv/bin/python docs/avion/tests/test_home_ui.py solo vuelve raro tallas
+rdy|.venv/bin/python docs/avion/tests/test_ready.py --port 8294 claves paquetes limpio
+conj|.venv/bin/python docs/avion/tests/comunidad/test_conjunto.py http://127.0.0.1:8190
+eng|CASOS=trainer:def,biplane:def .venv/bin/python docs/avion/tests/test_engine.py 8190 balsa respuestas
+lui|.venv/bin/python docs/avion/tests/test_foam_laser_ui.py http://127.0.0.1:8190/workshop simple ingles
+com|.venv/bin/python docs/avion/tests/compras/ui_compras.py
+pru|node docs/avion/tests/tengo/pruebas.mjs
+rpu|.venv/bin/python docs/avion/tests/test_ready.py --port 8295 puertas --types trainer,biplane
+i18|.venv/bin/python docs/avion/tests/test_i18n.py texts
+ten|timeout 1200 .venv/bin/python docs/avion/tests/tengo/test_tengo.py --raiz . --puerto 8340
+azr|node docs/avion/tests/tengo/azar.mjs 1000 7 1
+mio|.venv/bin/python docs/avion/tests/test_equilibrio.py
+todo|.venv/bin/python docs/avion/tests/rediseno/test_todo.py http://127.0.0.1:8190 --tam 1366x768,390x844 --lang en
+sol|.venv/bin/python docs/avion/tests/rediseno/test_solidez.py http://127.0.0.1:8190 deshacer teclado dedo html
+inap|.venv/bin/python docs/avion/tests/test_inapp.py http://127.0.0.1:8190/workshop
+cvr|mkdir -p /tmp/rcworkshop-scratch/d_c; .venv/bin/python -u docs/avion/tests/importar/convertir/recorrido.py . http://127.0.0.1:8190 /tmp/rcworkshop-scratch/d_c /tmp/rcworkshop-scratch/cmod/canard.stl && .venv/bin/python docs/avion/tests/importar/convertir/revisar_zip.py /tmp/rcworkshop-scratch/d_c/canard.zip
+cvt|mkdir -p /tmp/rcworkshop-scratch/d_t; .venv/bin/python -u docs/avion/tests/importar/convertir/recorrido.py . http://127.0.0.1:8190 /tmp/rcworkshop-scratch/d_t /tmp/rcworkshop-scratch/cmod/avion_linea.glb --tel --en
+cvn|mkdir -p /tmp/rcworkshop-scratch/d_n; .venv/bin/python -u docs/avion/tests/importar/convertir/recorrido.py . http://127.0.0.1:8190 /tmp/rcworkshop-scratch/d_n /tmp/rcworkshop-scratch/cmod/no_* /tmp/rcworkshop-scratch/cmod/tarde_*
+e_pc|timeout 200 .venv/bin/python docs/avion/tests/equipo/test_equipo_ui.py http://127.0.0.1:8190/workshop pc
+e_movil|timeout 200 .venv/bin/python docs/avion/tests/equipo/test_equipo_ui.py http://127.0.0.1:8190/workshop movil
+e_justo|timeout 200 .venv/bin/python docs/avion/tests/equipo/test_equipo_ui.py http://127.0.0.1:8190/workshop justo
+e_foam|timeout 200 .venv/bin/python docs/avion/tests/equipo/test_equipo_ui.py http://127.0.0.1:8190/workshop foam
+im1|MECH3D_PRIO=foam timeout 900 .venv/bin/python docs/avion/tests/importar/test_import.py --raiz . --puerto 8290 --a-la-vez 2 balsa compartir cambiar modos idiomas roto pesos textos entradas impresora piezas foam
+im2|MECH3D_PRIO=foam timeout 900 .venv/bin/python docs/avion/tests/importar/test_import.py --raiz . --puerto 8297 --a-la-vez 2 flujo guia privado fugas teclado malos primera grande tallas:360x640:es:simple tallas:360x640:en:full tallas:390x844:es:full tallas:844x390:es:simple tallas:1280x800:es:full
+avz|.venv/bin/python docs/avion/tests/rediseno/test_avanzado.py http://127.0.0.1:8190
+v3|.venv/bin/python docs/avion/tests/test_v3_ui.py http://127.0.0.1:8190/workshop
+ent1|.venv/bin/python docs/avion/tests/publicar/entradas.py http://127.0.0.1:8190 nuevo simple cierra portada
+ent2|.venv/bin/python docs/avion/tests/publicar/entradas.py http://127.0.0.1:8190 portada_simple comunidad tengo tel tel_simple
+rad|timeout 900 .venv/bin/python docs/avion/tests/test_radio_ui.py http://127.0.0.1:8190/workshop --types sport,trainer,twin_boom,fw_zagi tipos
+sxc|.venv/bin/python docs/avion/tests/test_servo_xc.py
+twi|MECH3D_PRIO=foam timeout 1200 python3 docs/avion/tests/test_twin_visita.py http://127.0.0.1:8190 dos twin comunidad print3d
+cmpt|.venv/bin/python docs/avion/tests/compartir/test_compartir.py http://127.0.0.1:8190
+ind1|.venv/bin/python docs/avion/tests/indice/test_indice.py http://127.0.0.1:8190 pc pc-simple teclado ingles
+ind2|.venv/bin/python docs/avion/tests/indice/test_indice.py http://127.0.0.1:8190 tel tel-simple movil enlace
+ind3|.venv/bin/python docs/avion/tests/indice/test_indice.py http://127.0.0.1:8190 foam balsa volante barra
+ay1|.venv/bin/python docs/avion/tests/ayuda/test_ayuda.py http://127.0.0.1:8190 pagina entradas
+ay2|.venv/bin/python docs/avion/tests/ayuda/test_ayuda.py http://127.0.0.1:8190 enlaces
+paq1|timeout 300 .venv/bin/python docs/avion/tests/test_paquete.py --port 8360 huella trozos viejo
+paq2|timeout 300 .venv/bin/python docs/avion/tests/test_paquete.py --port 8364 servidor cortes simulador
+ecu|node docs/avion/tests/test_fuerza_ecuaciones.mjs
+cue|node docs/avion/tests/test_fuerza_cuentas.mjs
+fz1|.venv/bin/python docs/avion/tests/test_fuerza_ui.py http://127.0.0.1:8190/workshop cuentas telefono ingles
+hil|.venv/bin/python docs/avion/tests/hilo/test_hilo_ui.py http://127.0.0.1:8190/workshop
+prop|node docs/avion/tests/test_proporciones.mjs
+antv|node docs/avion/tests/test_antes.mjs
+cres|node docs/avion/tests/cola_resiste.mjs
+int1|node docs/avion/tests/test_intermedios.mjs 0 2
+int2|node docs/avion/tests/test_intermedios.mjs 1 2
+ls0|node docs/avion/tests/compras/listas.mjs --parte 0 3
+ls1|node docs/avion/tests/compras/listas.mjs --parte 1 3
+ls2|node docs/avion/tests/compras/listas.mjs --parte 2 3

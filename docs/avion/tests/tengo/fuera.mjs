@@ -1,0 +1,8 @@
+// Ensayos publicados que NO entraron en el primer ajuste del modelo: tablas de Scorpion (SII-2208 a 4025), T-Motor MN4006, Hobbywing M4006, EMAX RS2205 y tres blogs.   node fuera.mjs [VER=1]
+// Cada uno: [motor, hélice, KV, peso g, V, diámetro, paso, A, W, empuje g, rpm]. Mira que el margen que pone la cuenta (×1,3) tape lo que se equivoca.
+import { calc } from './lib.mjs'; import { otra } from './azar_modelo.mjs'; import { readFileSync } from 'node:fs';
+const C = await calc(), E = JSON.parse(readFileSync(new URL('./ensayos_fuera.json', import.meta.url))), q = (L, p) => [...L].sort((a, b) => a - b)[Math.round(p * (L.length - 1))].toFixed(2), G = {}; let pasa = 0, n = 0; const peor = [];
+for (const [m, h, kv, g, V, D, P, A, , T] of E) { if (D < 4.5 || D > 16 || P > 1.05 * D) continue; n++; const a = C.modelo(kv, g, V, D, P), b = otra(kv, g, V, D, P); (G[m] ??= []).push([a.A / A, a.T / T, b.A / A, b.T / T]); if (a.A * 1.3 < A) pasa++; peor.push([a.A / A, `${m} ${D}x${P} ${h} ${V} V: midió ${A} A ${T} g; cuenta ${a.A.toFixed(1)} A ${Math.round(a.T)} g`]); }
+const fila = (k, L) => console.log(k.padEnd(22), String(L.length).padStart(3), ['A', 'T', 'A otra', 'T otra'].map((t, i) => `${t} ${q(L.map((x) => x[i]), 0.1)} · ${q(L.map((x) => x[i]), 0.5)} · ${q(L.map((x) => x[i]), 0.9)}`).join('   '));
+console.log('calculado ÷ medido: p10 · mediana · p90'); for (const [k, L] of Object.entries(G)) fila(k, L); fila('TODOS', Object.values(G).flat()); peor.sort((a, b) => a[0] - b[0]); for (const x of peor.slice(0, +process.env.VER || 5)) console.log('  ', x[0].toFixed(2), x[1]);
+console.log(`corriente real por encima de la calculada × 1,3: ${pasa} de ${n}`); process.exit(pasa > 0.03 * n ? 1 : 0);

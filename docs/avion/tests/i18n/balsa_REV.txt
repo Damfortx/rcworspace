@@ -1,0 +1,20 @@
+Beta: nadie ha cortado todavía estos planos. Corta primero dos piezas que vayan juntas y mira si encajan.|Beta: nobody has cut these plans yet. First cut two parts that go together and check that they fit.
+Beta: nadie ha cortado todavía estos planos. Pide primero una sola plancha y mira si las piezas encajan.|Beta: nobody has cut these plans yet. Order a single sheet first and check that the parts fit.
+Listo para volar: unos {} g.|Ready to fly: about {} g.
+Se equilibra con la batería a {} mm del cortafuegos, sin plomo.|It balances with the battery {} mm behind the firewall, with no lead.
+Cuerpo: techo y tapa|Body: top and hatch
+el apoyo de la tapa con el techo|the hatch rest to the top
+el tapajuntas con el techo|the splice plate to the top
+el techo con el cortafuegos|the top to the firewall
+el techo con el lateral|the top to the side
+el techo con las cuadernas|the top to the formers
+los tapajuntas con el techo|the splice plates to the top
+Pega el piso y el techo, y prueba la tapa|Glue the floor and the top, and try the hatch
+Pega el techo|Glue the top
+Refuerzo del alma {}|Web doubler {}
+Tapajuntas de alma del larguero {}|Spar web splice plate {}
+Tapajuntas de lateral {}|Side splice plate {}
+Las costillas entran desde arriba en sus ranuras|The ribs go into their slots from above
+Primero encaja la bandeja de la batería en las cuadernas en forma de U: después ya no entra.|First fit the battery tray into the U-shaped formers: it won't go in later.
+Por dentro, en las esquinas del cuerpo.{}|Inside, in the corners of the body.{}
+Lija a ras lo que asome.|Sand flush anything that sticks out.

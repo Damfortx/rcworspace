@@ -1,0 +1,155 @@
+Balsa|Balsa wood
+Madera|Wood
+Madera ligera, cortada con láser o cúter.|Light wood, cut with a laser or a craft knife.
+aún no|not yet
+Este avión todavía no sale en balsa|This plane can't be built in balsa yet
+Estos sí se pueden hacer en balsa|These can be built in balsa
+Hacerlo de {} cm|Make it {} cm
+Quitarle los flotadores|Remove its floats
+Tiene más de un ala.|It has more than one wing.
+El ala pasa por el medio del cuerpo.|The wing goes through the middle of the body.
+Su cola tiene otra forma.|Its tail has a different shape.
+Así de pequeño, la madera queda demasiado fina. Desde {} cm sí.|At this size the wood gets too thin. From {} cm up it works.
+Así de grande, la estructura no aguanta. Hasta {} cm sí.|At this size the frame isn't strong enough. Up to {} cm it works.
+Desde {} cm sí.|From {} cm up it works.
+Hasta {} cm sí.|Up to {} cm it works.
+¿Cómo vas a cortar?|How will you cut it?
+Láser|Laser
+Cúter|Craft knife
+Tu máquina|Your machine
+Un taller o servicio de corte (ellos ajustan)|A shop or cutting service (they adjust it)
+Haciendo la estructura de madera…|Building the wooden frame…
+No se pudo hacer la estructura|The frame couldn't be built
+No salió ninguna pieza.|No parts came out.
+Cancelado.|Canceled.
+{} planchas en {} tablas|{} sheets from {} boards
+{} plancha en {} tabla|{} sheet from {} board
+{} planchas en {} tabla|{} sheets from {} board
+!planchas en {} tablas|sheets from {} boards
+!planchas en {} tabla|sheets from {} board
+!plancha en {} tabla|sheet from {} board
+{} tablas|{} boards
+{} tabla|{} board
+Verlas|See them
+Cambiar medidas de la madera|Change the wood sizes
+Ocultar medidas de la madera|Hide the wood sizes
+Tablas de balsa|Balsa boards
+Contrachapado|Plywood
+Medidas de la madera|Wood measurements
+Milímetros|Millimeters
+Pulgadas|Inches
+Balsa de {} mm|{} mm balsa
+!Balsa de {}″|{}″ balsa
+Balsa {} mm|{} mm balsa
+Contrachapado de chopo|Lite plywood (poplar)
+Contrachapado de abedul|Birch plywood
+Contrachapado de chopo de {} mm|{} mm lite plywood (poplar)
+Contrachapado de abedul de {} mm|{} mm birch plywood
+!Contrachapado de chopo de {}″|{}″ lite plywood (poplar)
+!Contrachapado de abedul de {}″|{}″ birch plywood
+Contrachapado de chopo {} mm|{} mm lite plywood (poplar)
+Contrachapado de abedul {} mm|{} mm birch plywood
+Corta primero la prueba|Cut the test piece first
+Corta un trozo pequeño de cada madera.|Cut a small piece of each wood.
+Descargar la prueba|Download the test piece
+¿Qué madera probaste?|Which wood did you test?
+Junta los 10 cuadros y mide la fila. ¿Cuánto mide?|Push the 10 squares together and measure the row. How long is it?
+¿Cuánto mide?|How long is it?
+Junta los 10 cuadros y mide la fila.|Push the 10 squares together and measure the row.
+Tiene que salir entre 95 y 100 mm. Mídela otra vez.|It should be between 95 and 100 mm. Measure it again.
+¿Qué ranura entra justa, sin forzar?|Which slot fits snugly, without forcing?
+Listo: ajustamos todas las piezas a tu máquina.|Done: every part now matches your machine.
+Borrar esta respuesta|Clear this answer
+Puedes saltarte esto: usamos los valores normales de tu máquina.|You can skip this: we'll use the usual values for your machine.
+Aparece cuando estén las planchas.|It shows up when the sheets are ready.
+El taller ajusta el corte. Diles que las medidas van sin compensar y que no cambien la escala.|The shop adjusts the cut. Tell them the sizes are not compensated, and not to change the scale.
+Los programas de láser son de computador.|Laser software runs on a computer.
+Nunca cortes foamboard, PVC ni vinilo con láser.|Never laser-cut foam board, PVC or vinyl.
+Pega las plantillas en la madera y corta por la línea. Cuchilla nueva y varias pasadas suaves.|Stick the templates to the wood and cut along the line. Use a new blade and several light passes.
+Archivos para la láser (ZIP)|Laser files (ZIP)
+Plantillas para cúter (PDF)|Knife templates (PDF)
+Plantillas (PDF)|Templates (PDF)
+Plano a escala real (PDF)|Full-size plan (PDF)
+Arma sobre el plano|Build on top of the plan
+Imprímelo, pégalo a una mesa plana y arma encima.|Print it, tape it to a flat table and build on top of it.
+Leer los {} pasos|Read the {} steps
+Ocultar los pasos|Hide the steps
+La batería va a {} mm del cortafuegos, la pieza del morro donde se atornilla el motor.|The battery goes {} mm behind the firewall, the nose part the motor is screwed to.
+Hacen falta unos {} g de plomo en el morro.|You need about {} g of lead in the nose.
+Hacen falta unos {} g de plomo en la cola.|You need about {} g of lead in the tail.
+# (se queda lo que ya había) Armar paso a paso|Build it step by step
+Cómo va construido|How it is built
+El programa elige las medidas de la madera para tu avión. Aquí ves cuáles y por qué.|The program picks the wood sizes for your plane. Here you can see which ones and why.
+Lo que eligió el programa|What the program chose
+Chapa del ala|Wing sheeting
+Cierra el borde de delante del ala. Así no se tuerce.|It closes the front edge of the wing, so it doesn't twist.
+Costillas|Ribs
+{} por lado, una cada {} mm|{} per side, one every {} mm
+Dan la forma del ala. Más juntas pesan más; más separadas, la lámina se hunde.|They give the wing its shape. Closer together they weigh more; farther apart the film sags.
+Alma del larguero|Spar web
+La tira con ranuras donde entran las costillas.|The slotted strip the ribs fit into.
+Tapas del larguero|Spar caps
+Pino de {} × {} mm|{} × {} mm pine
+Aguantan la fuerza de las alas al volar. Es la medida más pequeña que alcanza.|They carry the wing load in flight. This is the smallest size that is enough.
+Varillas de unión|Joining rods
+{} de carbono, Ø{} × {} mm|{} carbon rods, Ø{} × {} mm
+Unen las dos mitades del ala.|They join the two wing halves.
+Lados del cuerpo|Body sides
+Dos tablas con las cuadernas en medio.|Two boards with the formers in between.
+Tabla plana: ligera, para no cargar peso atrás.|A flat board: light, to keep weight out of the tail.
+Planchas|Sheets
+Planchas y archivos|Sheets and files
+Di con qué cortas y baja los archivos.|Say what you cut with, then download the files.
+Ajuste fino|Fine tuning
+Estructura en 3D|Frame in 3D
+# (se queda lo que ya había) Papel del PDF|PDF paper
+«Kerf» es lo que se come la láser al cortar. Si hiciste la prueba, sale de ahí y manda sobre lo que escribas aquí.|“Kerf” is the width the laser burns away. If you cut the test piece, that value is used instead of what you type here.
+{}: lo que mide de verdad|{}: its real thickness
+Dejar puentes para que las piezas no se caigan|Leave small bridges so the parts don't fall out
+Son trocitos sin cortar en el contorno. Los sueltas con el cúter.|They are tiny uncut bits along the outline. Cut them free with the knife.
+Toca una pieza para verla en su plancha.|Tap a part to see it on its sheet.
+Planchas para cortar|Sheets to cut
+Ver la estructura en 3D|See the frame in 3D
+Descargar los archivos para cortar|Download the files for cutting
+Archivos|Files
+Orden de la láser: marcar, cortar por dentro, cortar por fuera.|Laser order: engrave, cut inside, cut outside.
+La láser sólo dibuja: no corta.|The laser only draws here: it doesn't cut.
+Ranuras y agujeros. Se cortan antes que el contorno.|Slots and holes. Cut before the outline.
+El contorno de la pieza. Se corta al final.|The outline of the part. Cut last.
+{#} marca|{} mark
+{#} marcas|{} marks
+{#} corte por dentro|{} inside cut
+{#} cortes por dentro|{} inside cuts
+{#} corte por fuera|{} outside cut
+{#} cortes por fuera|{} outside cuts
+Archivos láser|Laser files
+Plantillas PDF|Templates PDF
+Descarga las planchas para la láser (ZIP)|Download the sheets for the laser (ZIP)
+Descarga las plantillas para el cúter (PDF)|Download the templates for the craft knife (PDF)
+Madera ligera, cortada con láser o cúter|Light wood, cut with a laser or a craft knife
+Peso de la madera (estimado)|Wood weight (estimated)
+Peso de la madera|Wood weight
+Con lámina, pegamento y herrajes. Sin motor, batería ni servos.|With covering film, glue and hardware. Without motor, battery or servos.
+Fabricación: balsa (láser o cúter).|Building method: balsa (laser or craft knife).
+Preparando los archivos para la láser…|Preparing the laser files…
+Preparando la prueba…|Preparing the test piece…
+Preparando el plano…|Preparing the plan…
+Preparando las plantillas…|Preparing the templates…
+Descargado. Corta primero la prueba.|Downloaded. Cut the test piece first.
+Descargado. Imprímelo al 100 % y mide el cuadro de 100 mm.|Downloaded. Print it at 100% and measure the 100 mm square.
+Descargado.|Downloaded.
+Error al descargar|Download error
+tramo {} de {}|piece {} of {}
+trozo {} de {}|piece {} of {}
+Beta: nadie ha cortado todavía estos planos. Empieza por la prueba.|Beta: nobody has cut these plans yet. Start with the test piece.
+Beta: nadie ha cortado todavía estos planos.|Beta: nobody has cut these plans yet.
+Empieza por la prueba.|Start with the test piece.
+Sin tren: aterriza en hierba.|No landing gear: land on grass.
+Descargar|Download
+xTool S1|=
+xTool P2|=
+Glowforge Pro / Plus|=
+Glowforge Aura|=
+!Balsa {}″|{}″ balsa
+!Contrachapado de chopo {}″|{}″ lite plywood (poplar)
+!Contrachapado de abedul {}″|{}″ birch plywood

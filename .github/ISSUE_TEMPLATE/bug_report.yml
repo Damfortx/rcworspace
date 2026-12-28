@@ -1,0 +1,45 @@
+name: Bug Report
+description: Report a geometry, aerodynamic, plan-generation, UI, or flight simulator issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Workshop 3D Editor (UI / Simple / Advanced)
+        - 3D Printing (STL / 3MF / Bed splitting / Servos)
+        - Foamboard (PDF plans / Score & Fold / Trace / Laser)
+        - Balsa Wood (Laser SVG/DXF / Knife templates)
+        - CNC Hot-Wire (Wirepath / STL / DXF)
+        - Flight Simulator (Physics / USB RC Controller / Mobile Touch)
+        - Multiplayer Rooms & FPV Dogfight
+        - Aerodynamics / CG / Parts & Motor Sizing
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe the issue clearly, including aircraft type, wingspan, and build method if applicable.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. Open /workshop and pick 'Biplane' at 1000 mm...
+        2. Switch to Foamboard...
+        3. Export PDF...
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Device, OS & Browser
+      placeholder: "e.g., Android Chrome 390x844, Linux Firefox, macOS Safari + Radiomaster TX16S"

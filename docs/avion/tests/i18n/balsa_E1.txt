@@ -1,0 +1,153 @@
+Es un ala volante.|It's a flying wing.
+Su ala tiene una forma que todavía no sabemos hacer en balsa.|We can't build this wing shape in balsa yet.
+Su ala cambia de ángulo a medio camino.|Its wing changes angle partway out.
+Sus alas suben o bajan demasiado hacia las puntas.|Its wings rise or drop too much toward the tips.
+Su ala va demasiado inclinada.|Its wing is swept too much.
+Su motor no va en el morro.|Its motor isn't in the nose.
+Su cuerpo tiene otra forma.|Its body has a different shape.
+Lleva flotadores o casco para el agua.|It has floats or a boat hull.
+Así de pequeño, la madera queda demasiado fina.|At this size the wood gets too thin.
+Así de grande, la estructura no aguanta.|At this size the frame isn't strong enough.
+Con estas medidas, la estructura de madera no aguanta.|With these measurements the wooden frame isn't strong enough.
+Listón de pino|Pine strip
+Varilla de carbono|Carbon rod
+# (se queda lo que ya había en el diccionario) Marcar|Engrave
+Cortar por dentro|Cut inside
+Cortar por fuera|Cut outside
+Otra medida|Another size
+Láser de diodo, 40 × 40 cm (Ortur, Sculpfun…)|Diode laser, 40 × 40 cm (Ortur, Sculpfun…)
+Este archivo todavía no está listo.|This file isn't ready yet.
+{} tabla de balsa de {} mm ({} × {} mm)|{} balsa board, {} mm ({} × {} mm)
+{} tablas de balsa de {} mm ({} × {} mm)|{} balsa boards, {} mm ({} × {} mm)
+{} plancha de contrachapado de chopo de {} mm ({} × {} mm)|{} sheet of lite plywood (poplar), {} mm ({} × {} mm)
+{} planchas de contrachapado de chopo de {} mm ({} × {} mm)|{} sheets of lite plywood (poplar), {} mm ({} × {} mm)
+{} plancha de contrachapado de abedul de {} mm ({} × {} mm)|{} sheet of birch plywood, {} mm ({} × {} mm)
+{} planchas de contrachapado de abedul de {} mm ({} × {} mm)|{} sheets of birch plywood, {} mm ({} × {} mm)
+{} listón de pino de {} × {} mm, de {} mm|{} pine strip, {} × {} mm, {} mm long
+{} listones de pino de {} × {} mm, de {} mm|{} pine strips, {} × {} mm, {} mm long
+{} listón de balsa de {} × {} mm, de {} mm|{} balsa strip, {} × {} mm, {} mm long
+{} listones de balsa de {} × {} mm, de {} mm|{} balsa strips, {} × {} mm, {} mm long
+{} varilla de carbono de Ø{} mm, de {} mm|{} carbon rod, Ø{} mm, {} mm long
+{} varillas de carbono de Ø{} mm, de {} mm|{} carbon rods, Ø{} mm, {} mm long
+Separa las piezas por su número.|Sort the parts by number.
+Las que llevan letra (a, b…) son trozos de una misma pieza: pégalos primero, de canto, sobre una mesa plana.|Numbers with a letter (a, b…) are pieces of the same part: glue those first, edge to edge, on a flat table.
+Semiala derecha: pon el alma de pie sobre el plano y mete las costillas desde arriba, sin pegamento.|Right wing half: stand the spar web on the plan and push the ribs in from above, without glue.
+Comprueba la escuadra y pega.|Check that everything is square, then glue.
+Pega la tapa de arriba del larguero, el listón del borde de ataque y el larguero de atrás.|Glue the top spar cap, the leading edge strip and the rear spar.
+Pega las chapas de arriba.|Glue the top sheets.
+Déjala secar en la mesa, sin levantarla.|Let it dry on the table without lifting it.
+Dale la vuelta sobre las cunas, corta los pies y pega la tapa de abajo y la chapa de abajo.|Turn it over onto the cradles, cut off the feet, and glue the bottom spar cap and the bottom sheet.
+Déjala secar en las cunas: aquí queda fija la forma del ala.|Let it dry on the cradles: this is what sets the wing's shape.
+Semiala izquierda: igual, en espejo.|Left wing half: the same, mirrored.
+Une las dos semialas: varillas de carbono con epoxi, raíz contra raíz, y una punta levantada a su altura.|Join the two wing halves: carbon rods with epoxy, root against root, with one tip raised to its height.
+Cierra el centro del ala, refuerza la unión con una tira de fibra de vidrio y lija con las plantillas.|Close the center of the wing, reinforce the joint with a strip of fiberglass, and sand using the templates.
+Alerones: pega las capas, líjalos y ponlos con cinta de tela.|Ailerons: glue the layers, sand them, and attach them with cloth tape.
+Cuerpo: un lateral sobre la mesa, las cuadernas y bandejas, y el otro lateral, sin pegamento.|Body: lay one side on the table, add the formers and trays, then the other side, without glue.
+Pega los listones de las esquinas y el cortafuegos (con epoxi).|Glue the corner strips and the firewall (with epoxy).
+Pega el piso y el techo, y prueba la tapa.|Glue the floor and the roof, and try the hatch.
+Cola: el estabilizador a escuadra con el ala, la deriva a 90°, y los mandos.|Tail: the stabilizer square to the wing, the fin at 90°, and the control surfaces.
+Forra el avión con lámina.|Cover the airplane with film.
+Pon los servos, el motor y la batería.|Install the servos, the motor and the battery.
+Equilibra: apoya el ala en dos dedos en la línea del centro de gravedad.|Balance it: rest the wing on two fingers at the center of gravity line.
+Si cae de morro o de cola, mueve la batería.|If the nose or the tail drops, move the battery.
+A tope contra las costillas cortadas.|Butt it against the cut-off ribs.
+Ala, a {} cm del centro, por debajo, entre dos costillas.|Wing, {} cm from the center, on the bottom, between two ribs.
+Ala, a {} cm del centro.|Wing, {} cm from the center.
+Alerón, capa {}|Aileron, layer {}
+Alma del larguero|Spar web
+Cartabón de la punta {}|Tip gusset {}
+Chapa de abajo, atrás {}|Bottom sheet, rear {}
+Chapa de abajo, delante|Bottom sheet, front
+Chapa de abajo, delante, centro|Bottom sheet, front, center
+Chapa de arriba, atrás {}|Top sheet, rear {}
+Chapa de arriba, delante|Top sheet, front
+Chapa del centro, abajo|Center sheet, bottom
+Chapa del centro, arriba|Center sheet, top
+Cinta de tela para las bisagras|Cloth tape for the hinges
+Con epoxi a lo largo del refuerzo; rellena el hueco con una tira de balsa.|Epoxy it along the web reinforcement; fill the gap with a strip of balsa.
+Con epoxi: lleva la fuerza de la varilla al larguero.|Use epoxy: it carries the load from the rod to the spar.
+Costilla del centro|Center rib
+Costilla {}|Rib {}
+Cuna {}|Cradle {}
+De pie sobre la mesa, sujeta con dos tacos.|Stand it on the table, held by two blocks.
+De pie sobre la punta, contra la última costilla.|Standing on the tip plate, against the last rib.
+De pie, a lo largo de la semiala.|Standing up, along the wing half.
+De pie, detrás de las costillas, delante del alerón.|Standing up, behind the ribs, in front of the aileron.
+Debajo de la costilla {}, con el ala boca abajo.|Under rib {}, with the wing upside down.
+Delante de las costillas.|In front of the ribs.
+Delante del alerón, sobre el larguero trasero.|In front of the aileron, over the rear spar.
+Delante del alma: une las dos mitades del ala.|In front of the web: it joins the two wing halves.
+Detrás del ala, en la punta.|Behind the wing, near the tip.
+Detrás del alma: une las dos mitades del ala.|Behind the web: it joins the two wing halves.
+El ala es delgada: para los alerones usa servos planos de ala, de 8 mm.|The wing is thin: for the ailerons use flat wing servos, 8 mm thick.
+El ala es muy delgada: los servos de los alerones tienen que ser de 8 mm o menos, y van muy justos.|The wing is very thin: the aileron servos must be 8 mm thick or less, and they are a very tight fit.
+El ala es delgada: el cable del servo pasa por fuera de algunas costillas.|The wing is thin: the servo wire runs outside some of the ribs.
+Hazle una muesca pequeña con el cúter.|Cut a small notch for it with the craft knife.
+El ala es muy delgada por detrás: no cabe la placa de los tornillos.|The wing is very thin at the back: the bolt plate doesn't fit.
+En el ala no queda sitio para el servo del alerón: usa el más plano que encuentres y comprueba que cabe antes de cortar.|There is no room in the wing for the aileron servo: use the flattest one you can find and check that it fits before cutting.
+El cuerno va por debajo, frente al brazo del servo, a {} cm del extremo de dentro.|The control horn goes underneath, facing the servo arm, {} cm from the inner end.
+El servo va tumbado, con el brazo hacia la punta.|The servo lies on its side, with the arm toward the wing tip.
+En el borde de salida.|At the trailing edge.
+En el centro del ala, atrás, entre dos costillas.|At the center of the wing, at the back, between two ribs.
+En el centro del ala, pegada a la otra mitad.|At the center of the wing, glued to the other half.
+En las muescas de las costillas, tocando el alma.|In the rib notches, touching the web.
+Encima de la capa {}.|On top of layer {}.
+Entra desde abajo cuando ya cortaste los pies.|It goes in from below once the feet are cut off.
+Es la de junto al cuerpo.|This is the one for next to the body.
+Es la de la punta.|This is the one for the tip.
+Es la del extremo de dentro.|This is the one for the inner end.
+Es la del extremo de fuera.|This is the one for the outer end.
+Humedece la cara de fuera para que se curve.|Dampen the outer face so it bends.
+La lengüeta de delante entra en la cuaderna del cuerpo.|The front tab goes into the body former.
+La línea marcada dice por dónde se cortan después los pies.|The engraved line shows where to cut the feet off later.
+Larguero trasero|Rear spar
+Las costillas entran desde arriba en sus ranuras.|The ribs go into its slots from above.
+Lija el alerón hasta que la plantilla entre desde atrás.|Sand the aileron until the template slides on from behind.
+Lija el borde redondo.|Sand the edge round.
+Lija el listón de delante hasta que la plantilla entre.|Sand the front strip until the template fits over it.
+Listón del borde de ataque|Leading edge strip
+Llega hasta el borde de salida: líjala en cuña por dentro.|It reaches the trailing edge: sand the inside to a wedge.
+Los pies se cortan después, por la línea marcada.|The feet are cut off later, along the engraved line.
+Líjala redonda por fuera.|Sand the outside round.
+Marco del servo|Servo frame
+No es opcional.|Don't leave it out.
+# (se queda lo que ya había en el diccionario) No va en el avión.|It is not part of the airplane.
+No va en el avión: es para lijar.|It is not part of the airplane: it's a sanding guide.
+Para la otra mitad del ala, dale la vuelta.|For the other wing half, turn it around.
+Pega las capas con peso encima, sobre una mesa plana, y lija hasta que pase la plantilla.|Glue the layers on a flat table with weight on top, then sand until the template fits.
+Pega {}, uno encima de otro.|Glue {}, one on top of the other.
+Pegada por fuera a la última costilla.|Glued to the outside of the last rib.
+Pegado al alma cerca del centro, uno por cada cara.|Glued to the web near the center, one on each face.
+Placa de los tornillos del ala|Wing bolt plate
+Plantilla del alerón {}|Aileron template {}
+Plantilla del borde de ataque {}|Leading edge template {}
+Por abajo, cerca del centro.|On the bottom, near the center.
+Por abajo, del borde de ataque al larguero.|On the bottom, from the leading edge to the spar.
+Por abajo, en el centro del ala, detrás del larguero.|On the bottom, at the center of the wing, behind the spar.
+Por arriba, del borde de ataque al larguero.|On top, from the leading edge to the spar.
+Por arriba, en el centro del ala, detrás del larguero.|On top, at the center of the wing, behind the spar.
+# (se queda lo que ya había en el diccionario) Punta del ala|Wing tip
+Pégala con epoxi.|Glue it with epoxy.
+Pégala después de unir las dos mitades.|Glue it after joining the two halves.
+Pégala después de unir las dos mitades: tapa las varillas.|Glue it after joining the two halves: it covers the rods.
+Pégala encima de la de abajo y lija el borde de salida.|Glue it on top of the bottom one and sand the trailing edge.
+Pégala hasta la línea marcada.|Glue it up to the engraved line.
+Refuerzo del alma {}|Web reinforcement {}
+Se lija redondo con las plantillas.|It is sanded round using the templates.
+Se pega a tope contra el extremo del alma.|It is butt-glued to the end of the web.
+Se pega con el ala boca abajo sobre las cunas.|It is glued with the wing upside down on the cradles.
+Taladra el agujero a través de las chapas cuando el ala esté cerrada.|Drill the hole through the sheets once the wing is closed.
+Tapa de abajo del larguero|Bottom spar cap
+Tapa de arriba del larguero|Top spar cap
+Tapa de la punta|Tip cap
+Tapa los cantos de las chapas.|It covers the edges of the sheets.
+Tira de fibra de vidrio de 40 mm para la unión del ala|40 mm fiberglass strip for the wing joint
+Tumbada, pegada a la última costilla.|Lying flat, glued to the last rib.
+Va con cinta de tela por arriba.|It is hinged with cloth tape on top.
+Varilla de unión {}|Joining rod {}
+balsa de {} mm|{} mm balsa
+contrachapado de chopo de {} mm|{} mm lite plywood
+contrachapado de abedul de {} mm|{} mm birch plywood
+listón de pino de {} × {} mm|{} × {} mm pine strip
+varilla de carbono de {} mm|{} mm carbon rod
+balsa de {} × {} mm|{} × {} mm balsa

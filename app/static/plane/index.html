@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<script src="/static/plane/i18n.js?v=1"></script>
+<title>RC Plane Workshop</title>
+<link rel="stylesheet" href="/static/plane/plane.css?v=7">
+<link rel="stylesheet" href="/static/plane/assembly.css">
+<link rel="stylesheet" href="/static/plane/lab.css?v=3">
+<link rel="stylesheet" href="/static/plane/viewer.css?v=2">
+<link rel="stylesheet" href="/static/plane/assist.css?v=4">
+<link rel="stylesheet" href="/static/plane/foam.css?v=3">
+<link rel="stylesheet" href="/static/plane/v3.css?v=2">
+<link rel="stylesheet" href="/static/plane/foldlab.css?v=1">
+<link rel="stylesheet" href="/static/plane/tracelab.css?v=1">
+<link rel="stylesheet" href="/static/plane/foamwings.css?v=1">
+<link rel="stylesheet" href="/static/plane/radio.css?v=1">
+<link rel="stylesheet" href="/static/modes.css?v=3">
+<link rel="stylesheet" href="/static/plane/balsa.css?v=1">
+<link rel="stylesheet" href="/static/plane/simple.css?v=7">
+<link rel="stylesheet" href="/static/plane/home/tokens.css?v=1">
+<link rel="stylesheet" href="/static/plane/home/taller.css?v=1">
+<link rel="stylesheet" href="/static/plane/look.css?v=3">
+<link rel="stylesheet" href="/static/plane/adv.css?v=1">
+<script>/* modo (simple.js): Avanzado, salvo que en esta visita ya eligiera el simple; se decide antes de pintar; si un módulo no carga, queda la página completa */try{var L=localStorage,B='mech3d.plane.',m=new URLSearchParams(location.search).get('ui')||L.getItem(B+'ui')||'';if(L.getItem(B+'link_try')){var q=L.getItem(B+'before_link');if(q)L.setItem(B+'current',q);else L.removeItem(B+'current');L.removeItem(B+'before_link');L.removeItem(B+'link_try')}var V='';try{V=sessionStorage.getItem('mech3d.ui.visit')||''}catch(e){}document.documentElement.classList.toggle('simple',/simple/.test(new URLSearchParams(location.search).get('ui')||V))}catch(e){}addEventListener('error',function(e){if(e.target&&e.target.tagName==='SCRIPT'&&/\/plane\/(?!inapp)|three/.test(e.target.src||''))document.documentElement.classList.remove('simple')},true)</script>
+<script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+</head><body>
+<div id="s-boot" role="status" data-no-i18n translate="no">Loading the workshop…</div>
+<script>if(document.documentElement.lang==='es')document.getElementById('s-boot').textContent='Cargando el taller…'</script>
+<noscript><div data-no-i18n translate="no" style="position:fixed;inset:0;z-index:99;padding:18vh 24px;background:#0f1a27;color:#f4f3ee;font:18px/1.5 sans-serif;text-align:center"><p>The workshop needs JavaScript. Turn it on in your browser and reload the page.</p><p lang="es">El taller necesita JavaScript. Actívalo en tu navegador y vuelve a cargar la página.</p></div></noscript>
+<h1 class="vh" data-no-i18n translate="no">RC Plane Workshop</h1>
+<header id="bar">
+  <a class="logo" data-home href="/avion" aria-label="RC Plane Workshop" data-no-i18n translate="no">RC Plane <br>Workshop</a>
+  <span class="u-vr"></span>
+  <!-- el menú del avión: en el computador, al tocar el nombre; en el teléfono, ☰ y sube desde abajo (bar.js, look.css). Cada .m-g es un grupo; otros módulos ponen lo suyo en su grupo -->
+  <div class="menu">
+    <button type="button" class="mbtn u-b" aria-expanded="false" aria-controls="m-panel" data-tip="Guardar, abrir, cambiar o crear un avión"><i data-ic="menu"></i><span class="vh">Menú: </span><span id="m-nom" data-no-i18n translate="no"></span><i data-ic="abajo" data-k="s"></i></button>
+    <div class="mpanel" id="m-panel">
+      <div class="m-top"><label class="m-nom"><i data-ic="lapiz" data-k="s"></i><span class="vh">Nombre del avión</span><input id="d-name" type="text" maxlength="60" placeholder="Nombre del avión" spellcheck="false" autocomplete="off" enterkeyhint="done"></label><button type="button" class="u-ib m-x" data-cierra aria-label="Cerrar"><i data-ic="cerrar"></i></button></div>
+      <div class="m-g" id="m-busca"><button type="button" class="u-mi" id="m-ind"><i data-ic="buscar"></i><span>Buscar</span></button><a class="u-mi" id="m-ay" href="/help" hidden><i data-ic="ayuda"></i><span>Ayuda</span></a></div>
+      <div class="m-g" id="m-modo"></div>
+      <div class="m-g" id="m-av">
+        <button type="button" class="u-mi" id="b-gallery" data-tip="Biplanos, cazas, reactores, veleros, hidroaviones…"><i data-ic="avion"></i><span>Cambiar avión</span></button>
+        <button type="button" class="u-mi" id="f-new"><i data-ic="nuevo"></i><span>Crear avión</span></button>
+        <button type="button" class="u-mi" id="b-parts" data-tip="Alas, cuerpo, cola, motor, tren, cabina y colores"><i data-ic="partes"></i><span>Cambiar partes</span></button>
+        <button type="button" class="u-mi" id="f-tipo"><i data-ic="volante"></i><span>Convertir en ala volante</span></button>
+      </div>
+      <div class="m-g" id="m-arch">
+        <button type="button" class="u-mi" id="f-save" data-tip="En este navegador"><i data-ic="guardar"></i><span>Guardar avión</span><kbd>Ctrl+S</kbd></button>
+        <details class="m-mios"><summary class="u-mi"><i data-ic="piezas"></i><span>Mis aviones</span><small id="m-n"></small><i data-ic="abajo" data-k="s"></i></summary><div id="saved-list" class="mlist"></div></details>
+        <button type="button" class="u-mi" id="f-download" data-tip="Una copia para guardarla o llevarla a otro equipo"><i data-ic="bajar"></i><span>Descargar diseño</span><small>.json</small></button>
+        <button type="button" class="u-mi" id="f-upload"><i data-ic="abrir"></i><span>Abrir diseño</span><small>.json</small></button>
+      </div>
+      <div class="m-g" id="m-mas"></div>
+      <div class="m-g"><details class="tplbox"><summary class="u-mi"><i data-ic="solido"></i><span>Plantillas sencillas</span><i data-ic="abajo" data-k="s"></i></summary><div class="tpl" id="tpl-list"></div></details></div>
+      <div class="m-g" id="m-sitio"></div>
+    </div>
+  </div>
+  <!-- «¿Qué quieres hacer?» (indice.js pone aquí el campo, o la lupa si no cabe) y la ayuda -->
+  <span class="grow"><a id="n-ay" class="u-b u-t" href="/help" aria-label="Ayuda" hidden><i data-ic="ayuda"></i><span>Ayuda</span></a></span>
+  <button type="button" id="b-don" class="u-ib" hidden><i data-ic="donar"></i><span class="n">Donar</span></button>
+  <button type="button" id="b-undo" class="u-ib" aria-label="Deshacer" data-tn="Deshacer" data-key="Ctrl+Z"><i data-ic="deshacer"></i></button>
+  <button type="button" id="b-redo" class="u-ib" aria-label="Rehacer" data-tn="Rehacer" data-key="Ctrl+Y"><i data-ic="rehacer"></i><span class="tx">Rehacer</span></button>
+  <button type="button" id="b-share" class="u-ib" hidden aria-label="Compartir" data-tn="Compartir" data-tip="En la comunidad, con un enlace o en Reddit."><i data-ic="compartir"></i></button>
+  <span class="u-vr" id="p-ui"></span>
+  <button type="button" id="b-export-top" class="u-b u-cta" data-tip="Descarga todas las piezas para imprimir (ZIP)"><i data-ic="bajar"></i><span>Piezas</span></button>
+</header>
+
+<aside id="left" data-side="right">
+  <!-- la columna de pasos (rail.js le añade Servos, Comprar, Sugerir y Donar; en el teléfono se muda a #m-tabs, debajo del avión) -->
+  <div id="rail"><nav id="steps" aria-label="Pasos"></nav></div>
+  <div id="step-body"></div>
+  <div id="step-nav"><button type="button" id="s-prev" class="u-b u-t"></button><button type="button" id="s-next" class="u-b u-t"></button><button type="button" id="s-down" class="u-b u-cta" hidden></button></div>
+</aside>
+
+<main id="view">
+  <!-- arriba: desde dónde se mira y cómo se ve (viewmodes.js añade #vmodes). A la izquierda: lo que se enciende y se apaga. En el teléfono, todo dentro de «Vista» -->
+  <div id="vtop" class="u-flota">
+    <div id="vbar" role="group" aria-label="Vistas">
+      <button type="button" class="u-ib" data-view="iso" aria-pressed="true" aria-label="Perspectiva" data-tn="Perspectiva"><i data-ic="iso"></i></button><button type="button" class="u-ib" data-view="top" aria-pressed="false" aria-label="Arriba" data-tn="Arriba"><i data-ic="avion"></i></button><button type="button" class="u-ib" data-view="side" aria-pressed="false" aria-label="Lado" data-tn="Lado"><i data-ic="lado"></i></button><button type="button" class="u-ib" data-view="front" aria-pressed="false" aria-label="Frente" data-tn="Frente"><i data-ic="frente"></i></button><button type="button" class="u-ib" data-view="fit" aria-label="Ver el avión entero" data-tn="Ver el avión entero" data-key="F"><i data-ic="encuadrar"></i></button>
+    </div>
+  </div>
+  <div id="vside" class="u-flota v" role="group" aria-label="Herramientas" data-side="right">
+    <button type="button" class="u-ib u-tg on" id="v-marks" aria-pressed="true" aria-label="Equilibrio" data-tn="Equilibrio" data-tip="El CG y la cuerda media del ala"><i data-ic="equilibrio"></i></button>
+    <button type="button" class="u-ib u-tg" id="v-explode" aria-pressed="false" aria-label="Despiece" data-tn="Despiece"><i data-ic="separar"></i></button>
+    <button type="button" class="u-ib u-tg" id="v-cut" aria-pressed="false" aria-label="Corte manual" data-tn="Corte manual" data-tip="Toca el avión donde quieras partirlo" data-key="C"><i data-ic="cortar"></i></button>
+    <button type="button" class="u-ib u-tg" id="v-legend" aria-pressed="false" aria-haspopup="dialog" aria-label="Leyenda" data-tn="Leyenda"><i data-ic="leyenda"></i></button>
+    <button type="button" class="u-ib" id="v-how" aria-haspopup="dialog" aria-label="Controles" data-tn="Controles" data-tip="Girar, acercar y mover"><i data-ic="info"></i></button>
+  </div>
+  <button type="button" id="v-tel" class="u-ib" aria-haspopup="dialog" data-tip="Vistas, rayos X, refuerzos, despiece…"><i data-ic="ver"></i><span class="n">Vista</span></button>
+  <div id="vtel" class="u-flota v"><button type="button" class="u-ib" data-view="fit" aria-label="Ver el avión entero" data-tn="Ver el avión entero"><i data-ic="encuadrar"></i></button></div>
+  <div id="af-chip" class="chip" hidden></div>
+  <div id="cut-banner" class="banner" hidden><i data-ic="cortar" data-k="s"></i><span>Toca el avión donde quieras partirlo. El ala y la cola, igual en los dos lados.</span><button type="button" id="cut-exit" class="u-b u-l" data-tip="Dejar de cortar" data-key="Esc">Salir</button></div>
+  <div id="labels"></div>
+  <div id="tip" class="tip" hidden></div>
+  <div id="legend" class="legend"></div>
+  <div id="busy" hidden><div class="bcard"><span class="spin"></span><div><b id="busy-t">Generando piezas…</b><div id="busy-s" class="muted"></div><div class="muted small">Tiempo: <span id="busy-e">0 s</span></div></div><button type="button" id="busy-cancel">Cancelar</button></div></div>
+</main>
+
+<aside id="right" data-side="left">
+  <div class="rhead">Piezas</div>
+  <div class="rbody">
+    <div id="mass-box"></div>
+    <div id="stats"></div>
+  </div>
+</aside>
+
+<footer id="foot"><span id="status" role="status">Cargando…</span><span class="grow"></span></footer>
+
+<dialog id="af-dlg" aria-label="Elegir perfil"></dialog>
+<div id="toasts" aria-live="polite"></div>
+<input type="file" id="file-in" accept=".json,application/json" hidden>
+<script type="module" src="/static/plane/bar.js?v=1"></script>
+<script type="module" src="/static/plane/importstart.js?v=1"></script>
+<script type="module" src="/static/plane/tengostart.js?v=1"></script>
+<script type="module" src="/static/plane/engine.js?v=1"></script>
+<script type="module" src="/static/plane/plane.js?v=30"></script>
+<script type="module" src="/static/plane/picasim.js?v=1"></script>
+<script type="module" src="/static/plane/inapp.js?v=1"></script>
+<script type="module" src="/static/plane/simple.js?v=15"></script>
+<script type="module" src="/static/plane/indice.js?v=2"></script>
+<script type="module" src="/static/plane/fuerza.js?v=1"></script>
+<script type="module" src="/static/plane/sim.js?v=1"></script>
+<script type="module" src="/static/plane/hilo.js?v=1"></script>
+</body></html>

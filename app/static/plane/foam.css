@@ -1,0 +1,112 @@
+/* ---- común a todas las ventanas (galería, compras, Trazar, Armar, Servos, comunidad…): un botón con icono (icons.js) se alinea solo */
+:where(.gal,.fold,.fold-open,.fold-open2,.trace-open,.tr,.howbox,.how,#radio-panel,#radio-cams,#radio-dock,#cm,#cm-ask,#shop,.sh,#sh-page,.sh-dlg,.plans,.bal-no,#bal-no,.bal-adv,.s-sec,#step-body,#wg-dock,.pica,#inapp) button:where(:has(>.ic):not([hidden])),:where(.fold-open,.fold-open2,.trace-open,.wg-pill,.cm-b):where(:not([hidden])){display:inline-flex;align-items:center;justify-content:center;gap:8px}
+:where(.gal) #gal-model{justify-content:flex-start}
+.ic.in{display:inline-block;vertical-align:-.25em}
+.fa{display:inline-grid;transition:transform .15s}[aria-expanded=true]>.fa,details[open]>summary>.fa{transform:rotate(180deg)}
+
+/* Taller de aviones RC — modo foamboard: selector de fabricación, pasos «Método» / «Planos», visor de planos 2D y leyenda del avión de placas */
+
+/* selector «🖨 Impresora 3D / 📐 Foamboard» en la barra de arriba */
+
+/* en foamboard no hay vistas de impresión 3D (capas, cama, separar, cortar) ni estructura impresa */
+body.foam #vmodes,body.foam #vspin,body.foam #vlegend,body.foam #vpanel,body.foam #v-cut,body.foam #v-explode,body.foam .vexk,body.foam #cut-banner{display:none!important}
+body.foam details[data-sec="w-str"],body.foam details[data-sec="t-str"]{display:none}
+
+/* leyenda del avión de placas */
+.foamleg{position:absolute;left:10px;bottom:10px;z-index:5;display:flex;flex-wrap:wrap;gap:3px 12px;max-width:min(560px,calc(100% - 20px));background:#0f1a27e8;border:1px solid var(--line);border-radius:9px;padding:5px 10px;font-size:13px;color:var(--t);pointer-events:none}
+.foamleg[hidden]{display:none}
+body.foam #view:not(.parts-on) .foamleg{bottom:112px}   /* por encima del selector de acabado */
+.foamleg .spin.sm{width:10px;height:10px;border-width:2px;vertical-align:-1px}
+.foamleg .flh{width:100%;font-size:12.5px;color:var(--m);font-weight:600}
+.foamleg span{display:inline-flex;align-items:center;gap:5px}.foamleg i{width:11px;height:11px;border-radius:3px;display:inline-block;box-shadow:0 0 0 1px #ffffff45}
+.ftip{position:absolute;z-index:7;pointer-events:none;background:#0f1a27ee;border:1px solid var(--line);border-radius:8px;padding:4px 9px;font-size:13px;white-space:nowrap;box-shadow:0 6px 18px #0008}
+.ftip[hidden]{display:none}.ftip small{display:block;color:var(--m);font-size:12.5px}
+
+/* paso «Método» */
+.fdiag{background:#15181d;border:1px solid var(--line);border-radius:8px;padding:6px 8px;margin:2px 0 6px}
+.fsvg{width:100%;height:auto;display:block}
+.fsvg text{fill:var(--m);font:9px system-ui}
+.fsvg .sheet-o{fill:none;stroke:#0b0d10;stroke-width:6.5;stroke-linejoin:round}
+.fsvg .sheet{fill:none;stroke:#f3efe5;stroke-width:4.5;stroke-linejoin:round}
+.fsvg .plate{fill:#f3efe5;stroke:#0b0d10;stroke-width:1}.fsvg .plate.step{fill:#e9dfc9}
+.fsvg .spar{fill:#86cf8e;stroke:#0b0d10;stroke-width:1}
+.fsvg .frm{stroke:#d8bd88;stroke-width:3}
+#step-body .big:not(.primary),.wg-up button{border:1px solid var(--edge2);background:none;color:var(--say);font-weight:600}#step-body .big:not(.primary):hover:not(:disabled),.wg-up button:hover{background:var(--mat2)}.fpres{display:flex;flex-wrap:wrap;gap:4px}.fpres button{font-size:13px;padding:3px 8px}
+
+/* paso «Planos» */
+.fpsum .sum{font-weight:500}.fpsum .sum b{font-weight:700}
+.fpkv{margin:4px 2px 6px}
+.fpsrc{font-size:13px;color:var(--claro);background:#4f9cf01a;border-radius:7px;padding:5px 8px;margin:4px 0 6px;line-height:1.4}
+.fpview{margin:2px 0 4px}.fpview button{padding:6px}
+.fpdl button{font-size:12.5px}
+.fplist .fpi{display:grid;grid-template-columns:minmax(0,1fr) auto auto auto;gap:7px;align-items:center;padding:4px 6px;border-radius:6px;font-size:13px;cursor:pointer}
+.fplist .fpi:hover,.fplist .fpi.hi{background:var(--p3)}
+.fplist .fpi.sel{background:var(--mat3);box-shadow:inset 3px 0 0 var(--a)}
+.fplist .pn{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fplist .pq{color:var(--t);font-size:13px;white-space:nowrap}.fplist .pq small{color:var(--m)}
+.fplist .pd,.fplist .ps{color:var(--m);font-size:12.5px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.fphow>div{font-size:13px;line-height:1.45;margin:3px 0;color:var(--t)}.fphow .fpl{display:inline-block;vertical-align:middle;margin-right:5px}
+.fpsources{margin-top:6px;font-size:13px}.fpsources summary{cursor:pointer;color:var(--m)}.fpsources div{margin:3px 0;line-height:1.35}.fpsources a{color:var(--claro)}
+
+/* visor de planos 2D (encima de la vista 3D) */
+.plans{position:absolute;inset:0;z-index:9;display:flex;flex-direction:column;background:var(--mat)}
+.plans[hidden]{display:none}
+.pl-bar{display:flex;align-items:center;gap:6px;padding:7px 10px;background:var(--p);border-bottom:1px solid var(--line);flex:none;min-width:0}
+.pl-bar .pl-t{font:900 17px/1.1 var(--d);white-space:nowrap}.pl-bar .pl-sum{color:var(--m);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
+.pl-bar button{min-height:36px;padding:3px 10px;font-size:14px;white-space:nowrap}.pl-bar button.u-ib{padding:0 6px}
+#plans .pl-bar .pl-pdf{border-color:var(--edge2);color:var(--say)}@media(max-width:1700px){.pl-bar :is(.pl-sum,.pl-zoom){display:none}}
+.pl-zoom{color:var(--m);font-size:13px;font-variant-numeric:tabular-nums;min-width:44px;text-align:right}
+.pl-stage{position:relative;flex:1;min-height:0;overflow:hidden;cursor:default;touch-action:none}
+.pl-stage.grab{cursor:grabbing}
+.pl-stage svg{position:absolute;inset:0;width:100%;height:100%;display:block;user-select:none}
+.pl-empty{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;gap:10px;color:var(--m);font-size:13px}
+.pl-empty[hidden]{display:none}
+/* planchas y líneas (grosor fijo en pantalla) */
+#pl-svg .sh{fill:#fbfaf5;stroke:#b9bdc4;stroke-width:1;vector-effect:non-scaling-stroke}
+#pl-svg .sheet.over .sh{stroke:#e5534b;stroke-width:2.5}
+#pl-svg .shl{fill:#c8ced8;font-family:system-ui,sans-serif;font-weight:600}
+#pl-svg .sheet.over .shl{fill:#ff9b94}
+#pl-svg .ln{fill:none;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round;pointer-events:none}
+#pl-svg .ln.cut{stroke:#15171a;stroke-width:1.5}
+#pl-svg .ln.score{stroke:#1f6fe0;stroke-width:1.3;stroke-dasharray:6 4}
+#pl-svg .ln.bevel{stroke:#d6332b;stroke-width:1.4;stroke-dasharray:10 3 2 3}
+#pl-svg .ln.bevel.arw{stroke-dasharray:none;stroke-width:1.3}
+#pl-svg .ln.ref{stroke:#8a9099;stroke-width:1}
+#pl-svg .tx{fill:#4a4f57;font-family:system-ui,sans-serif;pointer-events:none}
+#pl-svg .tx.nm{fill:#2b2f36;font-weight:600}
+#pl-svg .hit{fill:#4f9cf0;fill-opacity:0;stroke:none;pointer-events:all;cursor:pointer}
+#pl-svg .pp.paper .hit{fill:#f2c94c;fill-opacity:.08}
+#pl-svg .pp.hi .hit{fill-opacity:.13}
+#pl-svg .pp.hi .ln.cut{stroke:#1d6fd6;stroke-width:2.3}
+#pl-svg .pp.sel .hit{fill-opacity:.22}
+#pl-svg .pp.sel .ln.cut{stroke:#0f5cc0;stroke-width:2.6}
+#pl-svg .ln.bfold{stroke:#8c1abf;stroke-width:1.3;stroke-dasharray:2.5 2}
+#pl-svg .ln.remove{fill:url(#pl-hatch);stroke:none}
+#pl-svg .ln.remove.paper{fill:url(#pl-hatch2)}
+#pl-svg .tx.nb circle{fill:#fff;stroke:#2b2f36;stroke-width:.3}
+#pl-svg .tx.nb text{fill:#1b1e23;font-weight:700}
+#pl-svg.no-cut .ln.cut,#pl-svg.no-score .ln.score,#pl-svg.no-bfold .ln.bfold,#pl-svg.no-bevel .ln.bevel,#pl-svg.no-remove .ln.remove,#pl-svg.no-ref .ln.ref,#pl-svg.no-ref .tx.rf,#pl-svg.no-text .tx,#pl-svg.no-num .tx.nb{display:none}
+.pnum{display:inline-grid;place-items:center;min-width:17px;height:17px;padding:0 3px;box-sizing:border-box;border-radius:9px;background:#fff;color:var(--ink);font:700 10.5px/1 system-ui,sans-serif;font-style:normal;vertical-align:1px}
+/* leyenda de líneas, globo, tarjeta y aviso */
+.pl-legend{position:absolute;left:10px;bottom:10px;z-index:2;background:#0f1a27ef;border-radius:10px;padding:7px 12px 9px;font-size:13px;box-shadow:0 6px 20px #0006;max-width:calc(100% - 20px)}
+.pl-legend .pl-lh{all:unset;box-sizing:border-box;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;font-size:14px;color:var(--say);font-weight:600;margin-bottom:2px}
+.pl-legend .pl-lh:focus-visible{outline:2px solid var(--a)}.pl-legend.closed{padding-bottom:5px}.pl-legend.closed .pl-lh{margin:0}
+.pl-li{display:flex;align-items:center;gap:6px;padding:1px 0;cursor:pointer;user-select:none;white-space:nowrap}
+.pl-li input{width:13px;height:13px;margin:0;padding:0;accent-color:var(--a);cursor:pointer}
+.pl-li svg{background:#fbfaf5;border-radius:3px;flex:none}
+.pl-lnote{margin-top:4px;color:var(--m);font-size:12.5px;max-width:200px;line-height:1.35}
+.pl-tip{position:absolute;z-index:4;pointer-events:none;background:#0f1a27ee;border:1px solid var(--line);border-radius:8px;padding:4px 9px;font-size:13px;white-space:nowrap;box-shadow:0 6px 18px #0008}
+.pl-tip[hidden]{display:none}.pl-tip small{display:block;color:var(--m);font-size:12.5px}
+.pl-card{position:absolute;top:60px;right:10px;z-index:3;width:290px;max-height:calc(100% - 64px);overflow:auto;background:#0f1a27f7;border-radius:12px;padding:10px 12px 12px;font-size:13px;box-shadow:0 12px 32px #0008}
+.pl-card[hidden]{display:none}
+.pl-ch{display:flex;align-items:center;gap:6px;margin-bottom:6px}.pl-ch b{flex:1;min-width:0;font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pl-sub{margin:11px 0 3px;font-size:13px;color:var(--m)}
+.pl-where{font-size:13px;line-height:1.45}.pl-card .kv2+.pl-where{margin-top:6px}
+.pl-chips{display:flex;flex-wrap:wrap;gap:4px}.pl-chip{display:inline-flex;align-items:center;gap:5px;background:var(--p2);border-radius:10px;padding:1px 8px;font-size:12.5px}
+.pl-chip i{width:10px;height:3px;border-radius:2px;display:inline-block}
+.pl-btns{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}.pl-btns button{padding:4px 6px;font-size:13px}
+.pl-note{position:absolute;right:10px;bottom:10px;z-index:2;max-width:min(430px,calc(100% - 260px));background:#0f1a27f2;border:1px solid #4f9cf055;border-radius:9px;padding:6px 10px;font-size:13px;line-height:1.4;color:var(--claro)}
+.pl-note:is([hidden],:empty){display:none}.pl-note button{margin-left:6px;padding:1px 8px;font-size:13px}
+.plans .spin.sm,.fpsrc .spin.sm,.fpdl .spin.sm{width:12px;height:12px;border-width:2px;vertical-align:-2px}
+#view.plans-on .ftip,#view.plans-on .foamleg{display:none}
+.fpsteps{margin:0;padding-left:20px;font-size:13px;line-height:1.45}.fpsteps li{margin:0 0 5px}.fpsteps b{color:var(--claro);font-weight:600}

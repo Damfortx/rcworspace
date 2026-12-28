@@ -1,0 +1,10 @@
+// Lo que sale de verdad (medir → avión → parecido) con los aviones del taller, los ajenos y los del azar:  node parecido.mjs <salida.json> [i/n]   ·   node parecido.mjs --compara antes.json después.json
+import { readFileSync, writeFileSync } from 'node:fs'; if (process.argv[2] === '--compara') {
+  const [a, b] = [3, 4].map((k) => Object.fromEntries(process.argv[k].split(',').flatMap((f) => JSON.parse(readFileSync(f, 'utf8'))))); let n = 0; const S = [0, 0, 0], W = [];
+  for (const id of Object.keys(a)) { const p = a[id], q = b[id]; if (!q) continue; n++; for (let j = 0; j < 3; j++) S[j] += q.like[j] - p.like[j]; if (p.eng !== q.eng || p.like.some((v, j) => Math.abs(v - q.like[j]) > 0.01)) W.push(`${id.padEnd(26)} motor ${p.eng}${p.eng === q.eng ? '' : ' → ' + q.eng} (verdad ${q.real})  ${p.like.map((v, j) => `${(100 * v).toFixed(0)}→${(100 * q.like[j]).toFixed(0)}`).join('  ')}`); }
+  console.log(n, 'aviones; cambio medio arriba/lado/frente (%):', S.map((v) => (100 * v / n).toFixed(2)).join(' ')); console.log(W.join('\n') || 'nada cambia'); process.exit();
+}
+const Gn = await import('./gen.mjs'), { mod, ctx, getAf, IDS } = await import('./lib.mjs'), M = await mod('importmeasure.js?v=1'), F = await mod('importfit.js?v=1'), [i, n] = (process.argv[3] || '0/1').split('/').map(Number), out = [];
+const J = [...IDS.flatMap((id) => ['min', 'def', 'max'].map((s) => () => Gn.workshop(id, s, { extras: s !== 'min' }))), ...Gn.FOREIGN.map((f) => () => Gn.foreign(f)), ...Array.from({ length: 60 }, (_, q) => () => Gn.random(q))];
+for (let j = i; j < J.length; j += n) { const m = J[j](); if (!m) continue; const X = M.measure(m.pos); if (!X.ok) { out.push([m.id, { eng: 'NO', like: [0, 0, 0], real: m.truth && m.truth.engine }]); continue; } const r = F.toDesign(X, { span: 1000 }, { getAf }); out.push([m.id, { eng: X.engine, sure: X.engineSure, real: m.truth && m.truth.engine, like: F.likeness(F.place(m.pos, X, 1000, r.frame), F.soup(r.design, getAf)).map((v) => +v.toFixed(3)) }]); }
+writeFileSync(process.argv[2], JSON.stringify(out)); console.log(out.length);

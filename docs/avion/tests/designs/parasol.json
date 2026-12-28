@@ -1,0 +1,969 @@
+{
+ "type": "parasol",
+ "name": "Parasol sobre montantes",
+ "spans": {
+  "min": 800,
+  "def": 1100,
+  "max": 1600
+ },
+ "designs": {
+  "min": {
+   "version": 1,
+   "type": "classic",
+   "name": "Parasol 0,8 m",
+   "wing": {
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 800,
+    "root_chord": 129,
+    "tip_chord": 129,
+    "sweep": 0,
+    "dihedral": 2,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 142,
+    "z": 86,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.75,
+     "start": 0.45,
+     "end": 0.886,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 300,
+    "root_chord": 85,
+    "tip_chord": 61,
+    "sweep": 19,
+    "dihedral": 0,
+    "x": 470,
+    "z": 11,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 3
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 123,
+    "root_chord": 109,
+    "tip_chord": 61,
+    "sweep": 64,
+    "x": 447,
+    "z": 16,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 560,
+    "width": 74,
+    "height": 90,
+    "nose": 142,
+    "tail_w": 19,
+    "tail_h": 27,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 19,
+     "len": 128,
+     "side": "top"
+    },
+    "kind": "barnstormer",
+    "canopy": {
+     "on": true,
+     "kind": "open",
+     "hatch": false,
+     "x0": 261,
+     "len": 64,
+     "w": 49,
+     "h": 20
+    },
+    "cowl": {
+     "kind": "radial"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     200
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     187,
+     373
+    ],
+    "pod": [],
+    "wing2": []
+   },
+   "mass": {
+    "target_g": 800,
+    "battery_g": 157,
+    "battery_len": 102,
+    "motor_g": 51,
+    "servo_g": 11.5,
+    "rx_esc_g": 26
+   },
+   "assist": {
+    "type": "parasol",
+    "v": 2,
+    "span": 800,
+    "pos": "parasol",
+    "form": "round",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "nose",
+    "prop_d": 203,
+    "motor_d": 28,
+    "motor_len": 26
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "wing2": {
+    "on": true,
+    "role": "lower",
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 288,
+    "root_chord": 80,
+    "tip_chord": 80,
+    "sweep": 0,
+    "dihedral": 0,
+    "twist": -1.5,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 4
+     }
+    ],
+    "shape": "trap",
+    "ell_ref": 0.3,
+    "tip": "round",
+    "ailerons": {
+     "on": false,
+     "hinge": 0.75,
+     "start": 0.45,
+     "end": 0.95,
+     "gap": 0.8
+    },
+    "incidence": 0,
+    "x": 155,
+    "z": -37
+   },
+   "struts": {
+    "on": true,
+    "kind": "N",
+    "y": [
+     0.78
+    ],
+    "chord": 14,
+    "t": 4,
+    "cabane": true
+   },
+   "gear": {
+    "kind": "taildragger",
+    "spats": false,
+    "wheel_d": 45,
+    "wire_d": 3,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "bands",
+    "c1": "#2f5d8a",
+    "c2": "#f2c230",
+    "c3": "#f7f5ec"
+   }
+  },
+  "def": {
+   "version": 1,
+   "type": "classic",
+   "name": "Parasol 1,1 m",
+   "wing": {
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 1100,
+    "root_chord": 177,
+    "tip_chord": 177,
+    "sweep": 0,
+    "dihedral": 2,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 208,
+    "z": 118,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.75,
+     "start": 0.45,
+     "end": 0.886,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 412,
+    "root_chord": 117,
+    "tip_chord": 84,
+    "sweep": 26,
+    "dihedral": 0,
+    "x": 658,
+    "z": 15,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 3
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 169,
+    "root_chord": 150,
+    "tip_chord": 84,
+    "sweep": 88,
+    "x": 626,
+    "z": 22,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 780,
+    "width": 101,
+    "height": 123,
+    "nose": 208,
+    "tail_w": 26,
+    "tail_h": 37,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 24,
+     "len": 162,
+     "side": "top"
+    },
+    "kind": "barnstormer",
+    "canopy": {
+     "on": true,
+     "kind": "open",
+     "hatch": false,
+     "x0": 371,
+     "len": 89,
+     "w": 67,
+     "h": 27
+    },
+    "cowl": {
+     "kind": "radial"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     183,
+     367
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     195,
+     390,
+     585
+    ],
+    "pod": [],
+    "wing2": []
+   },
+   "mass": {
+    "target_g": 1320,
+    "battery_g": 233,
+    "battery_len": 136,
+    "motor_g": 81,
+    "servo_g": 11.5,
+    "rx_esc_g": 33
+   },
+   "assist": {
+    "type": "parasol",
+    "v": 2,
+    "span": 1100,
+    "pos": "parasol",
+    "form": "round",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "nose",
+    "prop_d": 292,
+    "motor_d": 28,
+    "motor_len": 30
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "wing2": {
+    "on": true,
+    "role": "lower",
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 396,
+    "root_chord": 110,
+    "tip_chord": 110,
+    "sweep": 0,
+    "dihedral": 0,
+    "twist": -1.5,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 4
+     }
+    ],
+    "shape": "trap",
+    "ell_ref": 0.3,
+    "tip": "round",
+    "ailerons": {
+     "on": false,
+     "hinge": 0.75,
+     "start": 0.45,
+     "end": 0.95,
+     "gap": 0.8
+    },
+    "incidence": 0,
+    "x": 226,
+    "z": -50
+   },
+   "struts": {
+    "on": true,
+    "kind": "N",
+    "y": [
+     0.78
+    ],
+    "chord": 14,
+    "t": 4,
+    "cabane": true
+   },
+   "gear": {
+    "kind": "taildragger",
+    "spats": false,
+    "wheel_d": 62,
+    "wire_d": 3,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "bands",
+    "c1": "#2f5d8a",
+    "c2": "#f2c230",
+    "c3": "#f7f5ec"
+   }
+  },
+  "max": {
+   "version": 1,
+   "type": "classic",
+   "name": "Parasol 1,6 m",
+   "wing": {
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 1600,
+    "root_chord": 258,
+    "tip_chord": 258,
+    "sweep": 0,
+    "dihedral": 2,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 316,
+    "z": 172,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 80,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.75,
+     "start": 0.45,
+     "end": 0.886,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 600,
+    "root_chord": 170,
+    "tip_chord": 122,
+    "sweep": 38,
+    "dihedral": 0,
+    "x": 970,
+    "z": 21,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 4
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 246,
+    "root_chord": 218,
+    "tip_chord": 122,
+    "sweep": 128,
+    "x": 923,
+    "z": 33,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.6,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1145,
+    "width": 147,
+    "height": 179,
+    "nose": 316,
+    "tail_w": 38,
+    "tail_h": 54,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "19x25",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": true,
+     "x0": 33,
+     "len": 226,
+     "side": "top"
+    },
+    "kind": "barnstormer",
+    "canopy": {
+     "on": true,
+     "kind": "open",
+     "hatch": false,
+     "x0": 553,
+     "len": 131,
+     "w": 97,
+     "h": 39
+    },
+    "cowl": {
+     "kind": "radial"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     200,
+     400,
+     600
+    ],
+    "htail": [
+     150
+    ],
+    "vtail": [],
+    "fuselage": [
+     229,
+     458,
+     687,
+     916
+    ],
+    "pod": [],
+    "wing2": [
+     144
+    ]
+   },
+   "mass": {
+    "target_g": 2740,
+    "battery_g": 510,
+    "battery_len": 200,
+    "motor_g": 156,
+    "servo_g": 15.5,
+    "rx_esc_g": 54
+   },
+   "assist": {
+    "type": "parasol",
+    "v": 2,
+    "span": 1600,
+    "pos": "parasol",
+    "form": "round",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "nose",
+    "prop_d": 419,
+    "motor_d": 42,
+    "motor_len": 38
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "wing2": {
+    "on": true,
+    "role": "lower",
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 576,
+    "root_chord": 160,
+    "tip_chord": 160,
+    "sweep": 0,
+    "dihedral": 0,
+    "twist": -1.5,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 80,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 4
+     }
+    ],
+    "shape": "trap",
+    "ell_ref": 0.3,
+    "tip": "round",
+    "ailerons": {
+     "on": false,
+     "hinge": 0.75,
+     "start": 0.45,
+     "end": 0.95,
+     "gap": 0.8
+    },
+    "incidence": 0,
+    "x": 342,
+    "z": -73
+   },
+   "struts": {
+    "on": true,
+    "kind": "N",
+    "y": [
+     0.78
+    ],
+    "chord": 14,
+    "t": 4,
+    "cabane": true
+   },
+   "gear": {
+    "kind": "taildragger",
+    "spats": false,
+    "wheel_d": 90,
+    "wire_d": 4,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "bands",
+    "c1": "#2f5d8a",
+    "c2": "#f2c230",
+    "c3": "#f7f5ec"
+   }
+  }
+ }
+}

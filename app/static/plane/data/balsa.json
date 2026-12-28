@@ -1,0 +1,111 @@
+{
+  "_doc": "Balsa (láser o cúter): lo que leen a la vez mech3d/balsa*.py y la página (balsaui.js). Contrato: docs/avion/specs/balsa_spec.md §1, §2 y §4.1. Medidas en mm. «rules»: las que se pueden mirar sin calcular el larguero; las demás (código en «size_codes») las confirma POST /api/plane/balsa.",
+  "version": 1,
+  "beta": "Beta: son planos nuevos y faltan pruebas de corte. Empieza por la prueba y cuéntanos cómo te fue.",
+  "types_ok": ["trainer", "trainer_low", "easy_pusher", "stol", "bush", "biplane", "bipe_aero", "triplane", "parasol", "gull", "golden_racer", "glider", "motoglider", "sailplane_v", "sailplane_t", "sport", "warbird", "warbird_gull", "pylon", "aero3d", "profile3d", "jet_edf", "delta_edf", "jet_twin_tail", "canard", "tandem", "twin_boom", "delta_prop", "fw_zagi", "fw_glider", "twin", "cargo", "airliner", "amphibian", "seaplane", "floatplane", "survey"],
+  "rules": {
+    "no_types": ["flying_wing"],
+    "shapes": ["trap", "panels"],
+    "dihedral": [0, 7],
+    "sweep_max": 12,
+    "spar_at": 0.30,
+    "spar_band": [0.25, 0.35],
+    "gap_max": 0.16,
+    "tails": ["conventional"],
+    "engines": ["nose", "none"],
+    "bodies_no": ["profile", "twin_boom", "pod_boom", "flying_boat", "amphibian", "observer", "whale", "barrel", "old_glider", "duster", "tube_jet"],
+    "gears_no": ["floats", "hull"],
+    "span": [800, 1600],
+    "span_step": 50,
+    "web_min": 7,
+    "web_reach": 0.35,
+    "side_min": 25,
+    "servo_min": 8.5
+  },
+  "familias": [
+    {"id": "peine", "de": "wing", "clasica": true, "mod": "balsa_wing", "da": ["asiento"], "span": [800, 1600], "pide": {"body": ["asiento"]},
+     "if": {"fw": false, "role": ["main"], "shape": ["trap", "panels"], "breaks": [0, 0], "dih": [0, 7], "theta": [0, 11.999], "band": true, "seat": ["alta", "baja"]}},
+    {"id": "caja", "de": "body", "clasica": true, "mod": "balsa_body", "morro": true, "da": ["asiento", "rebaje", "nariz", "tren"], "pide": {"tail": ["rebaje"], "power": ["nariz"], "gear": ["tren"]},
+     "if": {"fw": false, "wings": [1, 1], "booms": false, "twin": false, "body": {"no": ["none", "profile", "twin_boom", "pod_boom", "flying_boat", "amphibian", "tube_jet"]}}},
+    {"id": "nariz", "de": "power", "clasica": true, "mod": null, "da": ["nariz"], "if": {"engine": ["nose", "none"], "fw": false}},
+    {"id": "alambre", "de": "gear", "clasica": true, "mod": null, "da": ["tren"], "if": {"gear": ["none", "skid", "tricycle", "taildragger"]}},
+    {"id": "chapa", "de": "tail", "clasica": true, "mod": "balsa_tail", "da": ["rebaje"], "if": {"tail": ["conventional"]}},
+    {"id": "sola", "de": "link", "clasica": true, "mod": null, "if": {"wings": [1, 1]}}
+  ],
+  "acro": ["sport", "aero3d", "pylon", "bipe_aero", "profile3d"],
+  "load_n": {"jet_edf": 8, "delta_edf": 8, "jet_twin_tail": 8, "delta_prop": 8, "golden_racer": 8, "warbird": 8, "warbird_gull": 8},
+  "size_codes": ["encaje", "span", "spar", "web", "rod", "joint", "servo", "side", "cabane"],
+  "msgs": {
+    "no": "Este avión todavía no sale en balsa",
+    "yes_list": "Así sí sale en balsa",
+    "near": "Lo más parecido que sí sale",
+    "all": "Todos los aviones de la lista, menos el de dos cuerpos, salen en balsa tal como vienen. Lo que falta son algunas mezclas.",
+    "fix_span": "Hacerlo de {} cm",
+    "family": "Esta ala volante todavía no sale en balsa.",
+    "wings": "Esta combinación de alas y cuerpo todavía no sale en balsa.",
+    "stack": "Sus dos alas están demasiado juntas, demasiado separadas o muy corridas una de otra.",
+    "encaje": "Con estas medidas, alguna pieza no casa bien. Prueba con otro tamaño o cambia una parte.",
+    "bajo": "Con un ala en alto, la otra tiene que ir por abajo: en el techo del cuerpo se apoyan las placas que sujetan la de arriba.",
+    "tilt": "Sus alas van demasiado giradas: más de 3 grados de incidencia.",
+    "cabane": "Los montantes que sujetan el ala de arriba no aguantan.",
+    "shape": "Su ala tiene una forma que todavía no sabemos hacer en balsa.",
+    "breaks": "Su ala cambia de ángulo a medio camino.",
+    "dihedral": "Sus alas suben o bajan demasiado hacia las puntas.",
+    "sweep": "Su ala va demasiado inclinada.",
+    "height": "Esta ala, a esa altura del cuerpo, todavía no sale en balsa.",
+    "tail": "Esta cola, con este cuerpo, todavía no sale en balsa.",
+    "engine": "Su motor va donde todavía no sabemos ponerlo en balsa.",
+    "body": "Este cuerpo, así combinado, todavía no sale en balsa.",
+    "twin": "Lleva dos cuerpos. En balsa sólo sale con uno.",
+    "gear": "Ese tren todavía no sale en balsa.",
+    "small": "Así de pequeño, la madera queda demasiado fina.",
+    "small_fix": "Así de pequeño, la madera queda demasiado fina. Desde {} cm sí.",
+    "big": "Así de grande, la estructura no aguanta.",
+    "big_fix": "Así de grande, la estructura no aguanta. Hasta {} cm sí.",
+    "size": "Con estas medidas, la estructura de madera no aguanta.",
+    "mezcla": "Sus partes, una a una, salen en balsa, pero todavía no sabemos unirlas entre sí."
+  },
+  "mats": {
+    "balsa": {"name": "Balsa", "rho": 130, "hol": 0, "sizes": [1, 1.5, 2, 3, 4, 5]},
+    "ply": {"name": "Contrachapado de chopo", "rho": 400, "hol": 0.05, "sizes": [3]},
+    "birch": {"name": "Contrachapado de abedul", "rho": 680, "hol": 0.05, "sizes": [3]},
+    "pine": {"name": "Listón de pino", "rho": 480},
+    "carbon": {"name": "Varilla de carbono", "rho": 1500},
+    "tube": {"name": "Tubo de carbono", "rho": 1500},
+    "steel": {"name": "Alambre de acero", "rho": 7850},
+    "block": {"name": "Bloque de balsa", "rho": 130}
+  },
+  "sizes": {
+    "mm": [1, 1.5, 2, 3, 4, 5],
+    "in": [0.8, 1.6, 2.4, 3.2, 4.0, 4.8],
+    "in_names": ["1/32", "1/16", "3/32", "1/8", "5/32", "3/16"]
+  },
+  "caps": {
+    "mm": [[2, 5], [2, 8], [2, 10], [3, 3], [3, 5], [3, 8], [3, 10], [4, 10], [5, 10], [6, 12]],
+    "in": [[1.6, 6.4], [1.6, 9.5], [1.6, 12.7], [3.2, 3.2], [3.2, 6.4], [3.2, 9.5], [4.8, 9.5], [6.4, 12.7]]
+  },
+  "rods": [3, 4, 5, 6, 8],
+  "tubes": [[6, 4], [8, 6], [10, 8], [12, 10], [14, 12], [16, 14], [20, 18]],
+  "strips": {"mm": [6, 8, 10, 12, 15], "in": [6.4, 9.5, 12.7, 15.9]},
+  "machines": [
+    {"id": "diode40", "bed": [380, 380], "kerf": 0.15, "name": "Láser de diodo, 40 × 40 cm (Ortur, Sculpfun…)"},
+    {"id": "xs1", "bed": [498, 319], "kerf": 0.15, "name": "xTool S1"},
+    {"id": "xp2", "bed": [600, 308], "kerf": 0.18, "name": "xTool P2"},
+    {"id": "gfpro", "bed": [495, 279], "kerf": 0.20, "name": "Glowforge Pro / Plus"},
+    {"id": "gfaura", "bed": [305, 305], "kerf": 0.15, "name": "Glowforge Aura"},
+    {"id": "k40", "bed": [300, 200], "kerf": 0.18, "name": "K40"},
+    {"id": "service", "bed": [600, 300], "kerf": 0, "name": "Un taller o servicio de corte (ellos ajustan)"},
+    {"id": "own", "bed": null, "kerf": 0.15, "name": "Otra medida"}
+  ],
+  "defaults": {
+    "cut": "laser", "machine": "diode40", "bed": [380, 380], "units": "mm", "table": [1000, 100], "ply": [600, 300], "tabs": false, "page": "A4",
+    "in": {"units": "in", "table": [915, 100], "page": "Letter"}
+  },
+  "limits": {"bed": [200, 1500], "table": [[500, 1300], [60, 150]], "ply": [[200, 1300], [150, 900]], "kerf": [0, 0.5], "real": 0.2},
+  "coupon": {"letters": "ABCDEFG", "step": 0.1, "row": 100, "count": 10},
+  "lines": {
+    "engrave": {"name": "Marcar", "color": "#000000"},
+    "hole": {"name": "Cortar por dentro", "color": "#0000FF"},
+    "cut": {"name": "Cortar por fuera", "color": "#FF0000"}
+  }
+}

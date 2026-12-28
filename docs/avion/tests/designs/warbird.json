@@ -1,0 +1,820 @@
+{
+ "type": "warbird",
+ "name": "Caza de hélice",
+ "spans": {
+  "min": 800,
+  "def": 1100,
+  "max": 1600
+ },
+ "designs": {
+  "min": {
+   "version": 1,
+   "type": "classic",
+   "name": "Caza de hélice 0,8 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 800,
+    "root_chord": 179,
+    "tip_chord": 125,
+    "sweep": 0,
+    "dihedral": 5,
+    "twist": -2,
+    "twist_auto": false,
+    "x": 174,
+    "z": -32,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.76,
+     "start": 0.5,
+     "end": 0.92,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 298,
+    "root_chord": 92,
+    "tip_chord": 20,
+    "sweep": 0,
+    "dihedral": 0,
+    "x": 588,
+    "z": 11,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 104,
+    "root_chord": 95,
+    "tip_chord": 48,
+    "sweep": 61,
+    "x": 586,
+    "z": 17,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 685,
+    "width": 72,
+    "height": 90,
+    "nose": 174,
+    "tail_w": 19,
+    "tail_h": 27,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "warbird",
+    "canopy": {
+     "on": true,
+     "kind": "razorback",
+     "hatch": true,
+     "x0": 212,
+     "len": 205,
+     "w": 45,
+     "h": 22
+    },
+    "cowl": {
+     "kind": "scoop"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     200
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     228,
+     457
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 730,
+    "battery_g": 132,
+    "battery_len": 87,
+    "motor_g": 59,
+    "servo_g": 11.5,
+    "rx_esc_g": 33
+   },
+   "assist": {
+    "type": "warbird",
+    "v": 2,
+    "span": 800,
+    "pos": "low",
+    "form": "elliptic",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "nose",
+    "prop_d": 203,
+    "motor_d": 28,
+    "motor_len": 30
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "taildragger",
+    "spats": false,
+    "wheel_d": 45,
+    "wire_d": 3,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "camo_simple",
+    "c1": "#66774f",
+    "c2": "#8d7348",
+    "c3": "#b9c4cc"
+   }
+  },
+  "def": {
+   "version": 1,
+   "type": "classic",
+   "name": "Caza de hélice 1,1 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1100,
+    "root_chord": 246,
+    "tip_chord": 172,
+    "sweep": 0,
+    "dihedral": 5,
+    "twist": -2,
+    "twist_auto": false,
+    "x": 239,
+    "z": -43,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.76,
+     "start": 0.5,
+     "end": 0.92,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 410,
+    "root_chord": 126,
+    "tip_chord": 28,
+    "sweep": 0,
+    "dihedral": 0,
+    "x": 809,
+    "z": 15,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 3
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 143,
+    "root_chord": 131,
+    "tip_chord": 66,
+    "sweep": 84,
+    "x": 805,
+    "z": 24,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 940,
+    "width": 99,
+    "height": 123,
+    "nose": 239,
+    "tail_w": 26,
+    "tail_h": 37,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "warbird",
+    "canopy": {
+     "on": true,
+     "kind": "razorback",
+     "hatch": true,
+     "x0": 291,
+     "len": 250,
+     "w": 61,
+     "h": 31
+    },
+    "cowl": {
+     "kind": "scoop"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     183,
+     367
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     235,
+     470,
+     705
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 1270,
+    "battery_g": 233,
+    "battery_len": 136,
+    "motor_g": 95,
+    "servo_g": 11.5,
+    "rx_esc_g": 40
+   },
+   "assist": {
+    "type": "warbird",
+    "v": 2,
+    "span": 1100,
+    "pos": "low",
+    "form": "elliptic",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "nose",
+    "prop_d": 279,
+    "motor_d": 35,
+    "motor_len": 38
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "taildragger",
+    "spats": false,
+    "wheel_d": 62,
+    "wire_d": 3,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "camo_simple",
+    "c1": "#66774f",
+    "c2": "#8d7348",
+    "c3": "#b9c4cc"
+   }
+  },
+  "max": {
+   "version": 1,
+   "type": "classic",
+   "name": "Caza de hélice 1,6 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1600,
+    "root_chord": 357,
+    "tip_chord": 250,
+    "sweep": 0,
+    "dihedral": 5,
+    "twist": -2,
+    "twist_auto": false,
+    "x": 347,
+    "z": -63,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 80,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     },
+     {
+      "pos": 0.55,
+      "d": 5
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.76,
+     "start": 0.5,
+     "end": 0.92,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 594,
+    "root_chord": 183,
+    "tip_chord": 40,
+    "sweep": 0,
+    "dihedral": 0,
+    "x": 1177,
+    "z": 21,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 4
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "elliptic",
+    "tip": "square"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 207,
+    "root_chord": 190,
+    "tip_chord": 95,
+    "sweep": 122,
+    "x": 1171,
+    "z": 35,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.6,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1365,
+    "width": 144,
+    "height": 179,
+    "nose": 347,
+    "tail_w": 37,
+    "tail_h": 54,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "19x25",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "warbird",
+    "canopy": {
+     "on": true,
+     "kind": "razorback",
+     "hatch": true,
+     "x0": 423,
+     "len": 249,
+     "w": 89,
+     "h": 45
+    },
+    "cowl": {
+     "kind": "scoop"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     200,
+     400,
+     600
+    ],
+    "htail": [
+     149
+    ],
+    "vtail": [],
+    "fuselage": [
+     228,
+     455,
+     683,
+     910,
+     1138
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 2790,
+    "battery_g": 566,
+    "battery_len": 200,
+    "motor_g": 186,
+    "servo_g": 15.5,
+    "rx_esc_g": 54
+   },
+   "assist": {
+    "type": "warbird",
+    "v": 2,
+    "span": 1600,
+    "pos": "low",
+    "form": "elliptic",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "nose",
+    "prop_d": 394,
+    "motor_d": 42,
+    "motor_len": 38
+   },
+   "tail": {
+    "type": "conventional",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "taildragger",
+    "spats": false,
+    "wheel_d": 90,
+    "wire_d": 4,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "camo_simple",
+    "c1": "#66774f",
+    "c2": "#8d7348",
+    "c3": "#b9c4cc"
+   }
+  }
+ }
+}

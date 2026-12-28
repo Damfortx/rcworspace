@@ -1,0 +1,18 @@
+/* Capa sobre el taller en Simple: color, letra y donar. No mueve nada de sitio. Va DESPUÉS de simple.css. */
+button.primary,html.simple .s-foot .primary{background:var(--cta)!important;border-color:var(--cta)!important;color:var(--ctaink)!important}
+button.primary:hover{background:var(--cta2)!important}
+html.simple .s-foot .primary,html.simple dialog .primary{font:900 22px/1.1 var(--d)!important;border-radius:var(--r1)}
+html.simple :is(#simple,#bar){background:var(--mat);color:var(--say)}
+html.simple :is(.s-sec h3,.s-plane b,.s-tabs button,.s-big b,.s-two b,.s-list b,#s-start h2,#s-start h3,.logo){font-family:var(--d);font-weight:900;letter-spacing:0}
+html.simple .s-sec h3{font-size:20px}html.simple .s-plane b{font-size:23px}html.simple .s-tabs button{font-size:18px!important}
+/* elegido = papel claro */
+html.simple :is(.s-two,.s-list,.s-seg,.s-three) [aria-pressed=true]{background:var(--foam)!important;border-color:var(--foam)!important;color:var(--ink)!important}
+html.simple :is(.s-two,.s-list,.s-seg,.s-three) [aria-pressed=true] *{color:inherit!important}
+html.simple .s-tabs [aria-selected=true]{background:none!important;color:var(--say)!important;box-shadow:inset 0 -4px var(--cta)!important}
+html.simple .s-tabs i{background:none!important;border:2px solid var(--soft);color:var(--soft)!important}html.simple .s-tabs [aria-selected=true] i{background:var(--cta)!important;border-color:var(--cta);color:var(--ctaink)!important}
+html.simple .s-warn{border-color:var(--warn)!important}
+/* donar: texto, sin relleno */
+html.simple :is(.s-don,#cm-don,#cm-bar [data-c=donate]){background:none!important;border:0!important;color:var(--give)!important;text-decoration:underline;text-underline-offset:4px}
+/* Simple/Avanzado y las pestañas de Comunidad: lo elegido, en papel claro; sin verde ni azul de relleno */
+
+html.simple .s-link{color:var(--say)!important}

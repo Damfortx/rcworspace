@@ -1,0 +1,116 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  verify:
+    name: verify
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Secret & personal-path hygiene check
+        run: |
+          set -euo pipefail
+          if git ls-files | grep -E '(^|/)\.env($|\.)' | grep -v '\.env\.example$'; then
+            echo "::error::Tracked .env file detected"
+            exit 1
+          fi
+          if grep -rnI --exclude-dir=.git --exclude=freeze.sh --exclude=test_impresion.py -E '((^|[^A-Za-z0-9_./-])/home/[a-zA-Z0-9_-]+/|BEGIN [A-Z ]*PRIVATE KEY|\bsk-[A-Za-z0-9]{20,}|\bghp_[A-Za-z0-9]{20,}|\bAKIA[0-9A-Z]{16})' app mech3d deploy docs README.md run.sh; then
+            echo "::error::Personal path or secret pattern detected"
+            exit 1
+          fi
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Python syntax & .dockerignore module allowlist check
+        run: |
+          python - <<'PY'
+          import ast, fnmatch, os, py_compile, sys
+
+          allow = [
+              l[1:].strip()
+              for l in open(".dockerignore", encoding="utf-8")
+              if l.startswith("!")
+          ]
+
+          def allowed(rel):
+              return any(
+                  fnmatch.fnmatch(rel, pat) or (pat.endswith("/**") and rel.startswith(pat[:-2]))
+                  for pat in allow
+              )
+
+          bad = []
+          for pkg in ("app", "mech3d", "deploy"):
+              for fn in sorted(os.listdir(pkg)):
+                  if not fn.endswith(".py"):
+                      continue
+                  rel = f"{pkg}/{fn}"
+                  py_compile.compile(rel, doraise=True)
+                  if pkg in ("app", "mech3d") and rel != "app/server.py":
+                      if not allowed(rel):
+                          bad.append(f"{rel} missing from .dockerignore allowlist")
+                      tree = ast.parse(open(rel, encoding="utf-8").read())
+                      for n in ast.walk(tree):
+                          names = []
+                          if isinstance(n, ast.Import):
+                              names = [a.name for a in n.names]
+                          elif isinstance(n, ast.ImportFrom):
+                              base = pkg + ("." + n.module if n.module else "") if n.level else n.module or ""
+                              names = [base + "." + a.name for a in n.names] if base in ("app", "mech3d") else [base]
+                          for m in names:
+                              if m.split(".")[0] not in ("app", "mech3d"):
+                                  continue
+                              p = os.path.join(*m.split("."))
+                              there = os.path.isfile(p + ".py") or os.path.isdir(p)
+                              attr = m.count(".") == 1 and isinstance(n, ast.ImportFrom) and not there and not m[len(pkg)+1:].islower()
+                              if not there and not attr:
+                                  bad.append(f"{rel} imports missing module {m}")
+          if bad:
+              sys.exit("\n".join(bad))
+          print("Python syntax & allowlist OK")
+          PY
+
+      - name: Validate frontend ES modules & run Node.js physics/network tests
+        run: |
+          set -euo pipefail
+          for f in app/static/plane/*.js; do
+            node --check "$f"
+          done
+          node docs/avion/tests/test_sim_red.mjs
+          node docs/avion/tests/test_fuerza_ecuaciones.mjs
+
+      - name: Install OpenCASCADE runtime libraries & Python dependencies
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends libgl1 libx11-6
+          python -m venv .venv
+          .venv/bin/pip install --require-hashes --only-binary :all: -r deploy/requirements.txt -r deploy/requirements-web.txt
+
+      - name: Run server, privacy & multiplayer WebSocket tests
+        run: |
+          set -euo pipefail
+          .venv/bin/python docs/avion/tests/test_stats.py
+          .venv/bin/python docs/avion/tests/test_rooms.py

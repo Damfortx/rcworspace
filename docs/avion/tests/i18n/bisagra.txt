@@ -1,0 +1,77 @@
+Timones en V: cuélgalos {}, con un servo a cada uno; en la emisora activa la mezcla V-TAIL (los dos suben = morro arriba; uno sube y otro baja = giro)|V-tail surfaces: hang them {}, with one servo each; turn on V-TAIL mixing on the transmitter (both up = nose up; one up and one down = turn)
+Flaps: cuélgalos detrás del ala {}; sólo bajan (10–40°) para despegar y aterrizar|Flaps: hang them behind the wing {}; they only go down (10–40°) for takeoff and landing
+el perfil es muy fino|the airfoil is very thin there
+es muy fino|it is very thin
+{}: es muy fino: lleva bisagras de lámina|{}: it is very thin: it gets CA hinges
+{}: es muy fino: se queda con cinta|{}: it is very thin: it stays with tape
+{}: {}: lleva bisagras de lámina|{}: {}: it gets CA hinges
+{}: {}: se queda con cinta|{}: {}: it stays with tape
+por la punta|from the tip
+por la raíz|from the root
+Entre el mando y el canal del ala quedan {} mm de aire|There are {} mm of clearance between the control surface and the wing's channel
+Frente redondo: gira sobre una varilla de {} mm que se mete {} y pasa por las orejas del ala|Rounded front: it turns on a {} mm rod that slides in {} and passes through the wing lugs
+Frente redondo, con ranuras para {} bisagras de lámina de {} mm de ancho, a {} mm de hondo|Rounded front, with slots for {} CA hinges {} mm wide, {} mm deep
+No lleva varilla porque {}|It has no rod because {}
+Se cuelga con cinta por arriba: por abajo lleva el bisel para girar|Hang it with tape along the top: the bevel that lets it turn is on the bottom
+Se cuelga con cinta por el lado derecho: por el izquierdo lleva el bisel para girar|Hang it with tape along the right side: the bevel that lets it turn is on the left
+Bisagra de «{}»: {} × varilla recta de Ø{} mm (carbono; si es de acero pesa más) de {} mm de largo|“{}” hinge: {} × straight Ø{} mm rod (carbon; steel is heavier), {} mm long
+Bisagra de «{}»: {} × tira de cinta de {} mm (de fibra o de bisagra)|“{}” hinge: {} × {} mm strip of tape (fiber or hinge tape)
+Bisagras de varilla: pon el mando en su sitio, con las orejas del ala dentro de sus huecos, y mete la varilla {}: el mando gira sobre ella|Rod hinges: put the control surface in place, with the wing lugs inside their pockets, and slide the rod in {}: the control surface turns on it
+Bisagras de lámina ({}): mete media bisagra en cada ranura de la parte fija y la otra media en el mando, comprueba que gira sin rozar y echa unas gotas de cianoacrilato fluido por los dos lados|CA hinges ({}): push half of each hinge into its slot in the fixed part and the other half into the control surface, check that it turns without rubbing and add a few drops of thin CA on both sides
+Bisagras de cinta ({}): junta el mando a la parte fija y pega una tira de cinta a todo lo largo por arriba (en un timón, por el lado derecho)|Tape hinges ({}): butt the control surface against the fixed part and run a strip of tape along the whole top (on a rudder, along the right side)
+El bisel queda por el otro lado: ahí no pongas cinta|The bevel is on the other side: do not put tape there
+con su varilla (ver «Bisagras de varilla»)|on a hinge rod (see “Rod hinges”)
+Timones de dirección: cuélgalos detrás de cada deriva {}|Rudders: hang them behind each fin {}
+Automática|Automatic
+Donde no cabe, salen ranuras para bisagras de lámina|Where it does not fit, you get slots for CA hinges
+Lo normal: el alerón, redondo por delante, gira sobre una varilla que lo recorre entero|The usual choice: the aileron has a rounded front and turns on a rod that runs through its whole length
+Redondo por delante y con ranuras de 20 mm para bisagras finas de lámina|Rounded front, with 20 mm slots for thin CA hinges
+Frentes planos, con un bisel por abajo para que gire|Flat fronts, with a bevel along the bottom so it can turn
+Se cuelga con cinta por arriba|It hangs from tape along the top
+la bisagra mide {} mm de grueso y la varilla más fina pide {}|the hinge line is {} mm thick and the thinnest rod needs {}
+no hay por dónde meter la varilla|there is no way to slide the rod in
+es demasiado corto para una varilla|it is too short for a rod
+{}: lleva bisagras de lámina|{}: it gets CA hinges
+Es muy fino: se queda con cinta|It is very thin: it stays with tape
+{}: se queda con cinta|{}: it stays with tape
+El mando gira sobre ella|The control surface turns on it
+{}: {} mm de largo, de carbono (de acero pesa más)|{}: {} mm long, carbon (steel is heavier)
+Grosor de la varilla|Rod thickness
+al juntar los dos trozos|when you join the two sections
+Bisagras de varilla|Rod hinges
+En {}, la varilla entra por el corte; métela en el trozo de fuera antes de pegar los dos trozos y desliza el otro por ella al juntarlos|On the {}, the rod goes in at the cut; slide it into the outer section before gluing the two sections, then slide the inner one over it as you join them
+Se mete por el corte, antes de pegar los dos trozos|It goes in at the cut, before you glue the two sections
+Grosor de la varilla|Rod thickness
+La bisagra mide {} mm de grueso y la varilla más fina pide {}: lleva bisagras de lámina|The hinge line is {} mm thick and the thinnest rod needs {}: it gets CA hinges
+No hay por dónde meter la varilla: lleva bisagras de lámina|There is no way to slide the rod in: it gets CA hinges
+Es demasiado corto para una varilla: lleva bisagras de lámina|It is too short for a rod: it gets CA hinges
+Las ranuras salen hechas|The slots are already in the parts
+{}: le pides {}° y la bisagra impresa llega a {}°|{}: you are asking for {}° and the printed hinge goes up to {}°
+Baja su recorrido|Lower its throw
+{} llega hasta {} mm de la raíz, para dejar sitio a la bisagra|{} stops {} mm from the root, to leave room for the hinge
+{}: el larguero de Ø{} mm llega hasta {} mm de la raíz, para dejar sitio a la bisagra|{}: the Ø{} mm spar stops {} mm from the root, to leave room for the hinge
+Menos los trozos de ala o de cola donde acaba un mando antes de la punta: por detrás les queda un saliente en el aire|Except the wing and tail sections where a control surface ends before the tip: they have a ledge hanging in the air at the back
+Ponle un soporte sólo ahí (en árbol, desde la cama)|Add a support only there (a tree support, from the bed)
+con un soporte sólo bajo el saliente que queda donde acaba el mando|with a support only under the ledge where the control surface ends
+Piezas del ala de pie sobre su cara de corte interior; elevones de pie sobre su extremo interior; derivas tumbadas sobre su cara plana; cápsula sobre su fondo|Wing parts standing on their inner cut face; elevons standing on their inner end; fins lying on their flat face; pod on its bottom
+En el trozo donde acaba el elevón queda por detrás un saliente en el aire: ponle un soporte sólo ahí (en árbol, desde la cama)|The section where the elevon ends has a ledge hanging in the air at the back: add a support only there (a tree support, from the bed)
+Hazlo antes de pegar lo que tape ese extremo (una deriva o el estabilizador de una cola en T)|Do it before you glue anything that covers that end (a fin, or the stabilizer of a T-tail)
+En las puntas que se afilan, el final del agujero sale abierto, como una ranura: es normal|On tapered tips the end of the hole comes out open, like a slot: that is normal
+Antes de pegar los trozos del corte que queda a {} mm de la raíz, pon cada {} con su varilla, que entra por ahí|Before you glue the sections at the cut {} mm from the root, fit each {} with its rod, which goes in there
+Antes de pegarla, pon cada {} con su varilla, que entra por abajo|Before you glue it, fit each {} with its rod, which goes in from below
+Antes de unir las dos mitades, pon cada {} con su varilla, que entra por la raíz|Before you join the two halves, fit each {} with its rod, which goes in from the root
+Antes va el alambre en U que une las dos: está explicado en «SERVOS Y MANDOS», al final|First comes the U-shaped wire that joins them: it is explained under “SERVOS AND CONTROLS”, at the end
+Para moverlas con un solo servo, ponlo primero en «Servos y mandos»: las piezas salen preparadas para el alambre en U que une las dos|To move both with one servo, add it first in “Servos and controls”: the parts then come ready for the U-shaped wire that joins them
+Se mete por la punta|It goes in from the tip
+Se mete por la raíz, antes de pegarla|It goes in from the root, before you glue it
+la varilla no se puede meter por la punta y por el centro estorba al alambre que une las dos mitades|the rod cannot go in from the tip, and at the center it would get in the way of the wire that joins the two halves
+La varilla no se puede meter por la punta y por el centro estorba al alambre que une las dos mitades: lleva bisagras de lámina|The rod cannot go in from the tip, and at the center it would get in the way of the wire that joins the two halves: it gets CA hinges
+Acerca cada mitad desde atrás: el alambre entra en la ranura de su frente redondo y la pata en su agujero, con epoxi|Bring each half in from behind: the wire goes into the slot in its rounded front and the leg into its hole, with epoxy
+Con las dos mitades en su sitio, mete por la punta la varilla de cada una|With both halves in place, slide each one's rod in from the tip
+Pon las bisagras de lámina a la vez|Fit the CA hinges at the same time
+Casi todas entran por la punta; la guía dice cuál va antes de pegar|Almost all of them go in from the tip; the guide says which ones go in before gluing
+Los alerones, el elevador y el timón giran sobre una varilla|The ailerons, elevator and rudder turn on a rod
+Elevador del canard: cuélgalo detrás del plano delantero {}|Canard elevator: hang it behind the front surface {}
+Una gota de pegamento sólo en el extremo por donde entra: así no se sale y el mando sigue girando|One drop of glue only at the end where it goes in: that way it stays put and the control surface still turns
+Si no entra o el mando va duro, repasa los agujeros con una broca del grosor de la varilla|If it does not go in or the control surface feels stiff, run a drill bit the size of the rod through the holes
+El elevador déjalo para su paso: antes va el alambre que une sus dos mitades|Leave the elevator for its own step: first comes the wire that joins its two halves

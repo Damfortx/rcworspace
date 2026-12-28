@@ -1,0 +1,6 @@
+# hueco impreso del servo acostado (mech3d/aircraft_ctx.py, surfprev.js, ctrlpanel.js)
+Automático: donde queda más hondo, cerca de la bisagra|Automatic: where it is deepest, near the hinge
+El servo va acostado|The servo lies flat
+El servo va acostado: entra por abajo, con el brazo ya puesto, y se sujeta con cinta de doble cara o cola caliente|The servo lies flat: it goes in from below, with its arm already on, and is held with double-sided tape or hot glue
+Servos acostados ({}): ponles el brazo, pasa el cable por su canal de Ø6 hasta la raíz y mételos por debajo, en su hueco. Sujétalos con cinta de doble cara o cola caliente, y hazlo antes de pegar las piezas. Si el servo sobresale, tápalo con un carenado|Servos lying flat ({}): put their arm on, run the wire through its Ø6 channel to the root and push them into their pocket from below. Hold them with double-sided tape or hot glue, and do it before gluing the parts. If the servo sticks out, cover it with a fairing
+No se hace su hueco|Its pocket is not made

@@ -1,0 +1,7 @@
+servo {}, de pie|{} servo, upright
+No cabe: falta {#} mm de alto|It doesn't fit: {} mm short in height
+No cabe: falta {#} mm entre el larguero y la bisagra|It doesn't fit: {} mm short between the spar and the hinge
+no cabe acostado: falta {#} mm entre el larguero y la bisagra|it doesn't fit lying flat: {} mm short between the spar and the hinge
+Servos del ala|Wing servos
+Servos del ala de arriba|Top wing servos
+Servos del ala de abajo|Bottom wing servos

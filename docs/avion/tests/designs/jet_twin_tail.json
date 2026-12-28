@@ -1,0 +1,840 @@
+{
+ "type": "jet_twin_tail",
+ "name": "Caza de dos derivas",
+ "spans": {
+  "min": 700,
+  "def": 900,
+  "max": 1200
+ },
+ "designs": {
+  "min": {
+   "version": 1,
+   "type": "classic",
+   "name": "Caza de dos derivas 0,7 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 700,
+    "root_chord": 361,
+    "tip_chord": 90,
+    "sweep": 273,
+    "dihedral": 0,
+    "twist": -1,
+    "twist_auto": false,
+    "x": 328,
+    "z": -7,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 4
+     },
+     {
+      "pos": 0.55,
+      "d": 4
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.78,
+     "start": 0.45,
+     "end": 0.93,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "delta",
+    "tip": "square",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 366,
+    "root_chord": 146,
+    "tip_chord": 70,
+    "sweep": 108,
+    "dihedral": 0,
+    "x": 788,
+    "z": 9,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 4
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "square"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 122,
+    "root_chord": 107,
+    "tip_chord": 45,
+    "sweep": 101,
+    "x": 784,
+    "z": 10,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.6,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 975,
+    "width": 92,
+    "height": 92,
+    "nose": 292,
+    "tail_w": 24,
+    "tail_h": 28,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": false,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "jet",
+    "canopy": {
+     "on": true,
+     "kind": "bubble",
+     "hatch": true,
+     "x0": 99,
+     "len": 224,
+     "w": 61,
+     "h": 22
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     175
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     195,
+     390,
+     585,
+     780
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 1390,
+    "battery_g": 308,
+    "battery_len": 145,
+    "motor_g": 112,
+    "servo_g": 14.5,
+    "rx_esc_g": 68
+   },
+   "assist": {
+    "type": "jet_twin_tail",
+    "v": 2,
+    "span": 700,
+    "pos": "mid",
+    "form": "delta",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "edf",
+    "edf_d": 64,
+    "motor_d": 28,
+    "motor_len": 26,
+    "x": null
+   },
+   "tail": {
+    "type": "twin",
+    "vangle": 38,
+    "fins": 2,
+    "fin_y": 62,
+    "cant": 22,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "tricycle",
+    "spats": false,
+    "wheel_d": 34,
+    "wire_d": 3,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "camo_simple",
+    "c1": "#8f9ba6",
+    "c2": "#74818d",
+    "c3": "#d5dce1"
+   }
+  },
+  "def": {
+   "version": 1,
+   "type": "classic",
+   "name": "Caza de dos derivas 0,9 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 900,
+    "root_chord": 465,
+    "tip_chord": 116,
+    "sweep": 352,
+    "dihedral": 0,
+    "twist": -1,
+    "twist_auto": false,
+    "x": 389,
+    "z": -9,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     },
+     {
+      "pos": 0.55,
+      "d": 5
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.78,
+     "start": 0.45,
+     "end": 0.93,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "delta",
+    "tip": "square",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 452,
+    "root_chord": 180,
+    "tip_chord": 86,
+    "sweep": 133,
+    "dihedral": 0,
+    "x": 1028,
+    "z": 10,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 5
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "square"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 149,
+    "root_chord": 132,
+    "tip_chord": 55,
+    "sweep": 124,
+    "x": 1023,
+    "z": 11,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1255,
+    "width": 98,
+    "height": 99,
+    "nose": 377,
+    "tail_w": 25,
+    "tail_h": 30,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": false,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "jet",
+    "canopy": {
+     "on": true,
+     "kind": "bubble",
+     "hatch": true,
+     "x0": 127,
+     "len": 256,
+     "w": 65,
+     "h": 24
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     225
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     209,
+     418,
+     628,
+     837,
+     1046
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 2170,
+    "battery_g": 566,
+    "battery_len": 200,
+    "motor_g": 150,
+    "servo_g": 14.5,
+    "rx_esc_g": 96
+   },
+   "assist": {
+    "type": "jet_twin_tail",
+    "v": 2,
+    "span": 900,
+    "pos": "mid",
+    "form": "delta",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "edf",
+    "edf_d": 70,
+    "motor_d": 28,
+    "motor_len": 26,
+    "x": null
+   },
+   "tail": {
+    "type": "twin",
+    "vangle": 38,
+    "fins": 2,
+    "fin_y": 77,
+    "cant": 22,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "tricycle",
+    "spats": false,
+    "wheel_d": 43,
+    "wire_d": 4,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "camo_simple",
+    "c1": "#8f9ba6",
+    "c2": "#74818d",
+    "c3": "#d5dce1"
+   }
+  },
+  "max": {
+   "version": 1,
+   "type": "classic",
+   "name": "Caza de dos derivas 1,2 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1200,
+    "root_chord": 619,
+    "tip_chord": 155,
+    "sweep": 469,
+    "dihedral": 0,
+    "twist": -1,
+    "twist_auto": false,
+    "x": 563,
+    "z": -12,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     },
+     {
+      "pos": 0.55,
+      "d": 5
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.78,
+     "start": 0.45,
+     "end": 0.93,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "delta",
+    "tip": "square",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 624,
+    "root_chord": 248,
+    "tip_chord": 119,
+    "sweep": 184,
+    "dihedral": 0,
+    "x": 1362,
+    "z": 13,
+    "structure": {
+     "mode": "shell",
+     "wall": 1,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 6
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "square"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 207,
+    "root_chord": 182,
+    "tip_chord": 77,
+    "sweep": 172,
+    "x": 1354,
+    "z": 14,
+    "structure": {
+     "mode": "shell",
+     "wall": 1,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1670,
+    "width": 129,
+    "height": 132,
+    "nose": 501,
+    "tail_w": 34,
+    "tail_h": 40,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": false,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "jet",
+    "canopy": {
+     "on": true,
+     "kind": "bubble",
+     "hatch": true,
+     "x0": 259,
+     "len": 248,
+     "w": 85,
+     "h": 32
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     200,
+     400
+    ],
+    "htail": [
+     156
+    ],
+    "vtail": [],
+    "fuselage": [
+     209,
+     418,
+     626,
+     835,
+     1044,
+     1253,
+     1461
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 4030,
+    "battery_g": 1014,
+    "battery_len": 200,
+    "motor_g": 330,
+    "servo_g": 19.5,
+    "rx_esc_g": 96
+   },
+   "assist": {
+    "type": "jet_twin_tail",
+    "v": 2,
+    "span": 1200,
+    "pos": "mid",
+    "form": "delta",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "edf",
+    "edf_d": 90,
+    "motor_d": 28,
+    "motor_len": 26,
+    "x": null
+   },
+   "tail": {
+    "type": "twin",
+    "vangle": 38,
+    "fins": 2,
+    "fin_y": 106,
+    "cant": 22,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "tricycle",
+    "spats": false,
+    "wheel_d": 58,
+    "wire_d": 5,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "camo_simple",
+    "c1": "#8f9ba6",
+    "c2": "#74818d",
+    "c3": "#d5dce1"
+   }
+  }
+ }
+}

@@ -1,0 +1,843 @@
+{
+ "type": "amphibian",
+ "name": "Hidroavión anfibio deportivo",
+ "spans": {
+  "min": 1000,
+  "def": 1250,
+  "max": 1450
+ },
+ "designs": {
+  "min": {
+   "version": 1,
+   "type": "classic",
+   "name": "Anfibio 1 m",
+   "wing": {
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 1000,
+    "root_chord": 199,
+    "tip_chord": 123,
+    "sweep": 23,
+    "dihedral": 3,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 319,
+    "z": 44,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.75,
+     "start": 0.5,
+     "end": 0.912,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 390,
+    "root_chord": 103,
+    "tip_chord": 74,
+    "sweep": 24,
+    "dihedral": 0,
+    "x": 753,
+    "z": 201,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 3
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 161,
+    "root_chord": 134,
+    "tip_chord": 104,
+    "sweep": 66,
+    "x": 684,
+    "z": 40,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.6,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 825,
+    "width": 120,
+    "height": 132,
+    "nose": 248,
+    "tail_w": 31,
+    "tail_h": 40,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": false,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "amphibian",
+    "canopy": {
+     "on": true,
+     "kind": "bubble",
+     "hatch": true,
+     "x0": 74,
+     "len": 239,
+     "w": 110,
+     "h": 32
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     167,
+     333
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     206,
+     413,
+     619
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 1150,
+    "battery_g": 233,
+    "battery_len": 136,
+    "motor_g": 70,
+    "servo_g": 11.5,
+    "rx_esc_g": 33
+   },
+   "assist": {
+    "type": "amphibian",
+    "v": 2,
+    "span": 1000,
+    "pos": "high",
+    "form": "taper",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "pylon",
+    "on": "wing",
+    "push": true,
+    "prop_d": 178,
+    "motor_d": 28,
+    "motor_len": 30,
+    "x": null,
+    "h": null,
+    "pattern": "16x19"
+   },
+   "tail": {
+    "type": "t",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "hull",
+    "spats": false,
+    "wheel_d": 56,
+    "wire_d": 3,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "stripe",
+    "c1": "#f6f7f8",
+    "c2": "#0e7c86",
+    "c3": "#ff8a3d"
+   }
+  },
+  "def": {
+   "version": 1,
+   "type": "classic",
+   "name": "Anfibio 1,25 m",
+   "wing": {
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 1250,
+    "root_chord": 249,
+    "tip_chord": 154,
+    "sweep": 28,
+    "dihedral": 3,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 399,
+    "z": 56,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.75,
+     "start": 0.5,
+     "end": 0.912,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 488,
+    "root_chord": 129,
+    "tip_chord": 93,
+    "sweep": 30,
+    "dihedral": 0,
+    "x": 941,
+    "z": 252,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 4
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 201,
+    "root_chord": 167,
+    "tip_chord": 130,
+    "sweep": 82,
+    "x": 856,
+    "z": 51,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.6,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1030,
+    "width": 150,
+    "height": 165,
+    "nose": 310,
+    "tail_w": 39,
+    "tail_h": 50,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": false,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "amphibian",
+    "canopy": {
+     "on": true,
+     "kind": "bubble",
+     "hatch": true,
+     "x0": 98,
+     "len": 249,
+     "w": 138,
+     "h": 40
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     208,
+     417
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     206,
+     412,
+     618,
+     824
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 1750,
+    "battery_g": 342,
+    "battery_len": 171,
+    "motor_g": 101,
+    "servo_g": 11.5,
+    "rx_esc_g": 47
+   },
+   "assist": {
+    "type": "amphibian",
+    "v": 2,
+    "span": 1250,
+    "pos": "high",
+    "form": "taper",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "pylon",
+    "on": "wing",
+    "push": true,
+    "prop_d": 229,
+    "motor_d": 35,
+    "motor_len": 38,
+    "x": null,
+    "h": null,
+    "pattern": "19x25"
+   },
+   "tail": {
+    "type": "t",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "hull",
+    "spats": false,
+    "wheel_d": 70,
+    "wire_d": 4,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "stripe",
+    "c1": "#f6f7f8",
+    "c2": "#0e7c86",
+    "c3": "#ff8a3d"
+   }
+  },
+  "max": {
+   "version": 1,
+   "type": "classic",
+   "name": "Anfibio 1,45 m",
+   "wing": {
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 1450,
+    "root_chord": 289,
+    "tip_chord": 179,
+    "sweep": 33,
+    "dihedral": 3,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 463,
+    "z": 64,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     },
+     {
+      "pos": 0.55,
+      "d": 5
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.75,
+     "start": 0.5,
+     "end": 0.912,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "span": 566,
+    "root_chord": 150,
+    "tip_chord": 108,
+    "sweep": 34,
+    "dihedral": 0,
+    "x": 1093,
+    "z": 293,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.45,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.25,
+      "d": 4
+     }
+    ],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 233,
+    "root_chord": 194,
+    "tip_chord": 151,
+    "sweep": 95,
+    "x": 994,
+    "z": 60,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 45,
+     "rib_t": 0.6,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1195,
+    "width": 174,
+    "height": 191,
+    "nose": 359,
+    "tail_w": 45,
+    "tail_h": 57,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": false,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "amphibian",
+    "canopy": {
+     "on": true,
+     "kind": "bubble",
+     "hatch": true,
+     "x0": 114,
+     "len": 246,
+     "w": 160,
+     "h": 46
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     181,
+     363,
+     544
+    ],
+    "htail": [
+     142
+    ],
+    "vtail": [],
+    "fuselage": [
+     199,
+     398,
+     598,
+     797,
+     996
+    ],
+    "pod": []
+   },
+   "mass": {
+    "target_g": 2420,
+    "battery_g": 454,
+    "battery_len": 185,
+    "motor_g": 138,
+    "servo_g": 15.5,
+    "rx_esc_g": 47
+   },
+   "assist": {
+    "type": "amphibian",
+    "v": 2,
+    "span": 1450,
+    "pos": "high",
+    "form": "taper",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "pylon",
+    "on": "wing",
+    "push": true,
+    "prop_d": 267,
+    "motor_d": 42,
+    "motor_len": 38,
+    "x": null,
+    "h": null,
+    "pattern": "19x25"
+   },
+   "tail": {
+    "type": "t",
+    "vangle": 38,
+    "fins": 1,
+    "fin_y": 0,
+    "cant": 0,
+    "ventral": 0
+   },
+   "gear": {
+    "kind": "hull",
+    "spats": false,
+    "wheel_d": 81,
+    "wire_d": 4,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "stripe",
+    "c1": "#f6f7f8",
+    "c2": "#0e7c86",
+    "c3": "#ff8a3d"
+   }
+  }
+ }
+}

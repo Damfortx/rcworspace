@@ -1,0 +1,25 @@
+name: Feature / Real-Flight Feedback
+description: Share real-world build/flight test results or propose an improvement
+title: "[Feedback]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Type
+      options:
+        - Real-world Build / Maiden Flight Report
+        - Aerodynamic / Structural Tuning
+        - New Aircraft Type or Part Option
+        - Flight Simulator / Multiplayer Improvement
+        - UI / Mobile Usability
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: Share measurements, weights, CG, motor/prop/battery setup, photos, or clear proposal details.
+    validations:
+      required: true

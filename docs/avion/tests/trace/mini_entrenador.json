@@ -1,0 +1,1348 @@
+{
+ "version": 1,
+ "hash": "muestra",
+ "provisional": true,
+ "name": "Entrenador (muestra)",
+ "type": "trainer",
+ "round": "easy",
+ "grid": 1,
+ "board": "white",
+ "thickness": 5,
+ "slot": 5,
+ "sheet": {
+  "w": 500,
+  "h": 700,
+  "name": "50×70 cm"
+ },
+ "count": 1,
+ "sheets_over": 0,
+ "buy": [
+  "1 plancha de foamboard de 50×70 cm y 5 mm",
+  "Cola caliente (barras de 7 mm)",
+  "Cinta de embalar"
+ ],
+ "tools": [
+  {
+   "id": "regla",
+   "text": "Regla metálica de 50 cm o más",
+   "why": "para medir y guiar el cúter"
+  },
+  {
+   "id": "escuadra",
+   "text": "Escuadra",
+   "why": "para las líneas rectas desde el borde"
+  },
+  {
+   "id": "lapiz",
+   "text": "Lápiz",
+   "why": "para marcar"
+  },
+  {
+   "id": "cuter",
+   "text": "Cúter con hoja nueva",
+   "why": "la hoja gastada rompe la espuma"
+  }
+ ],
+ "notes": [],
+ "warnings": [],
+ "stats": {
+  "pieces": 4,
+  "copies": 5,
+  "masters": 4,
+  "templates": 1,
+  "points": 28,
+  "measures": 30,
+  "points_all": 33,
+  "measures_all": 50,
+  "saved": 10,
+  "saved_pct": 25,
+  "steps": 20,
+  "points_print": 600
+ },
+ "pieces": [
+  {
+   "id": "htail",
+   "num": 7,
+   "name": "Estabilizador horizontal",
+   "name_mirror": "Estabilizador horizontal",
+   "qty": 1,
+   "group": "fuselage",
+   "how": "trace",
+   "template_of": null,
+   "mirror": false,
+   "dims": [
+    386,
+    114
+   ],
+   "points": 7,
+   "sheets": [
+    1
+   ],
+   "items": [
+    "htail.1"
+   ],
+   "mates": [],
+   "where": "",
+   "note": ""
+  },
+  {
+   "id": "vtail",
+   "num": 8,
+   "name": "Deriva (timón de dirección)",
+   "name_mirror": "Deriva (timón de dirección)",
+   "qty": 1,
+   "group": "fuselage",
+   "how": "trace",
+   "template_of": null,
+   "mirror": false,
+   "dims": [
+    146,
+    164
+   ],
+   "points": 6,
+   "sheets": [
+    1
+   ],
+   "items": [
+    "vtail.1"
+   ],
+   "mates": [],
+   "where": "",
+   "note": ""
+  },
+  {
+   "id": "floor_1",
+   "num": 11,
+   "name": "Piso 1",
+   "name_mirror": "Piso 1",
+   "qty": 1,
+   "group": "fuselage",
+   "how": "trace",
+   "template_of": null,
+   "mirror": false,
+   "dims": [
+    320,
+    60
+   ],
+   "points": 6,
+   "sheets": [
+    1
+   ],
+   "items": [
+    "floor_1.1"
+   ],
+   "mates": [],
+   "where": "",
+   "note": ""
+  },
+  {
+   "id": "former_1",
+   "num": 17,
+   "name": "Cortafuegos (2 capas)",
+   "name_mirror": "Cortafuegos (2 capas)",
+   "qty": 2,
+   "group": "fuselage",
+   "how": "trace",
+   "template_of": null,
+   "mirror": false,
+   "dims": [
+    39,
+    46
+   ],
+   "points": 9,
+   "sheets": [
+    1
+   ],
+   "items": [
+    "former_1.1",
+    "former_1.2"
+   ],
+   "mates": [],
+   "where": "",
+   "note": ""
+  }
+ ],
+ "sheets": [
+  {
+   "n": 1,
+   "w": 500,
+   "h": 700,
+   "over": false,
+   "items": [
+    {
+     "id": "htail.1",
+     "piece": "htail",
+     "num": 7,
+     "name": "Estabilizador horizontal",
+     "copy": 1,
+     "how": "trace",
+     "from": null,
+     "flip": false,
+     "turn": 0,
+     "bbox": [
+      0,
+      0,
+      386,
+      114
+     ],
+     "label": {
+      "x": 193.0,
+      "y": 48.857142857142854,
+      "r": 12
+     },
+     "points": [
+      {
+       "id": "A",
+       "x": 0,
+       "y": 0
+      },
+      {
+       "id": "B",
+       "x": 386,
+       "y": 0
+      },
+      {
+       "id": "C",
+       "x": 386,
+       "y": 84
+      },
+      {
+       "id": "D",
+       "x": 193,
+       "y": 114
+      },
+      {
+       "id": "E",
+       "x": 0,
+       "y": 84
+      },
+      {
+       "id": "F",
+       "x": 0,
+       "y": 30
+      },
+      {
+       "id": "G",
+       "x": 386,
+       "y": 30
+      }
+     ],
+     "lines": [
+      {
+       "id": "l1",
+       "type": "cut",
+       "from": "A",
+       "to": "B",
+       "len": 386.0,
+       "side": "front",
+       "loop": "out",
+       "edge": true
+      },
+      {
+       "id": "l2",
+       "type": "cut",
+       "from": "B",
+       "to": "C",
+       "len": 84.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l3",
+       "type": "cut",
+       "from": "C",
+       "to": "D",
+       "len": 195.3,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l4",
+       "type": "cut",
+       "from": "D",
+       "to": "E",
+       "len": 195.3,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l5",
+       "type": "cut",
+       "from": "E",
+       "to": "A",
+       "len": 84.0,
+       "side": "front",
+       "loop": "out",
+       "edge": true
+      },
+      {
+       "id": "l6",
+       "type": "bevel",
+       "from": "F",
+       "to": "G",
+       "len": 386.0,
+       "side": "front",
+       "name": "bisagra"
+      }
+     ],
+     "curves": [],
+     "loops": [
+      {
+       "id": "out",
+       "role": "outline",
+       "seq": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5"
+       ]
+      }
+     ],
+     "strips": [],
+     "checks": [
+      {
+       "a": "A",
+       "b": "C",
+       "len": 395.0
+      }
+     ]
+    },
+    {
+     "id": "vtail.1",
+     "piece": "vtail",
+     "num": 8,
+     "name": "Deriva (timón de dirección)",
+     "copy": 1,
+     "how": "trace",
+     "from": null,
+     "flip": false,
+     "turn": 0,
+     "bbox": [
+      0,
+      120,
+      146,
+      284
+     ],
+     "label": {
+      "x": 91.83333333333333,
+      "y": 202.0,
+      "r": 12
+     },
+     "points": [
+      {
+       "id": "A",
+       "x": 0,
+       "y": 120
+      },
+      {
+       "id": "B",
+       "x": 120,
+       "y": 120
+      },
+      {
+       "id": "C",
+       "x": 146,
+       "y": 284
+      },
+      {
+       "id": "D",
+       "x": 76,
+       "y": 284
+      },
+      {
+       "id": "E",
+       "x": 84,
+       "y": 120
+      },
+      {
+       "id": "F",
+       "x": 125,
+       "y": 284
+      }
+     ],
+     "lines": [
+      {
+       "id": "l1",
+       "type": "cut",
+       "from": "A",
+       "to": "B",
+       "len": 120.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l2",
+       "type": "cut",
+       "from": "B",
+       "to": "C",
+       "len": 166.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l3",
+       "type": "cut",
+       "from": "C",
+       "to": "D",
+       "len": 70.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l4",
+       "type": "cut",
+       "from": "D",
+       "to": "A",
+       "len": 180.8,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l5",
+       "type": "bevel",
+       "from": "E",
+       "to": "F",
+       "len": 169.0,
+       "side": "front",
+       "name": "bisagra"
+      }
+     ],
+     "curves": [],
+     "loops": [
+      {
+       "id": "out",
+       "role": "outline",
+       "seq": [
+        "l1",
+        "l2",
+        "l3",
+        "l4"
+       ]
+      }
+     ],
+     "strips": [],
+     "checks": [
+      {
+       "a": "A",
+       "b": "C",
+       "len": 219.6
+      }
+     ]
+    },
+    {
+     "id": "floor_1.1",
+     "piece": "floor_1",
+     "num": 11,
+     "name": "Piso 1",
+     "copy": 1,
+     "how": "trace",
+     "from": null,
+     "flip": false,
+     "turn": 0,
+     "bbox": [
+      160,
+      120,
+      480,
+      180
+     ],
+     "label": {
+      "x": 306.6666666666667,
+      "y": 150.0,
+      "r": 12
+     },
+     "points": [
+      {
+       "id": "A",
+       "x": 160,
+       "y": 130
+      },
+      {
+       "id": "B",
+       "x": 280,
+       "y": 120
+      },
+      {
+       "id": "C",
+       "x": 480,
+       "y": 120
+      },
+      {
+       "id": "D",
+       "x": 480,
+       "y": 180
+      },
+      {
+       "id": "E",
+       "x": 280,
+       "y": 180
+      },
+      {
+       "id": "F",
+       "x": 160,
+       "y": 170
+      }
+     ],
+     "lines": [
+      {
+       "id": "l1",
+       "type": "cut",
+       "from": "A",
+       "to": "B",
+       "len": 120.4,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l2",
+       "type": "cut",
+       "from": "B",
+       "to": "C",
+       "len": 200.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l3",
+       "type": "cut",
+       "from": "C",
+       "to": "D",
+       "len": 60.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l4",
+       "type": "cut",
+       "from": "D",
+       "to": "E",
+       "len": 200.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l5",
+       "type": "cut",
+       "from": "E",
+       "to": "F",
+       "len": 120.4,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l6",
+       "type": "cut",
+       "from": "F",
+       "to": "A",
+       "len": 40.0,
+       "side": "front",
+       "loop": "out"
+      }
+     ],
+     "curves": [],
+     "loops": [
+      {
+       "id": "out",
+       "role": "outline",
+       "seq": [
+        "l1",
+        "l2",
+        "l3",
+        "l4",
+        "l5",
+        "l6"
+       ]
+      }
+     ],
+     "strips": [],
+     "checks": [
+      {
+       "a": "A",
+       "b": "C",
+       "len": 320.2
+      }
+     ]
+    },
+    {
+     "id": "former_1.1",
+     "piece": "former_1",
+     "num": 17,
+     "name": "Cortafuegos (2 capas)",
+     "copy": 1,
+     "how": "trace",
+     "from": null,
+     "flip": false,
+     "turn": 0,
+     "bbox": [
+      160,
+      190,
+      199,
+      236
+     ],
+     "label": {
+      "x": 179.28571428571428,
+      "y": 213.0,
+      "r": 12
+     },
+     "points": [
+      {
+       "id": "A",
+       "x": 160,
+       "y": 190
+      },
+      {
+       "id": "B",
+       "x": 199,
+       "y": 190
+      },
+      {
+       "id": "C",
+       "x": 199,
+       "y": 236
+      },
+      {
+       "id": "D",
+       "x": 160,
+       "y": 236
+      },
+      {
+       "id": "E",
+       "x": 179,
+       "y": 213
+      },
+      {
+       "id": "F",
+       "x": 171,
+       "y": 213
+      },
+      {
+       "id": "G",
+       "x": 187,
+       "y": 213
+      }
+     ],
+     "lines": [
+      {
+       "id": "l1",
+       "type": "cut",
+       "from": "A",
+       "to": "B",
+       "len": 39.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l2",
+       "type": "cut",
+       "from": "B",
+       "to": "C",
+       "len": 46.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l3",
+       "type": "cut",
+       "from": "C",
+       "to": "D",
+       "len": 39.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l4",
+       "type": "cut",
+       "from": "D",
+       "to": "A",
+       "len": 46.0,
+       "side": "front",
+       "loop": "out"
+      }
+     ],
+     "curves": [
+      {
+       "id": "c1",
+       "kind": "arc",
+       "type": "cut",
+       "loop": "h1",
+       "full": true,
+       "center": "E",
+       "r": 4.5,
+       "d": 9.0,
+       "side": "front",
+       "drill": false
+      },
+      {
+       "id": "c2",
+       "kind": "arc",
+       "type": "cut",
+       "loop": "h2",
+       "full": true,
+       "center": "F",
+       "r": 1.6,
+       "d": 3.2,
+       "side": "front",
+       "drill": true
+      },
+      {
+       "id": "c3",
+       "kind": "arc",
+       "type": "cut",
+       "loop": "h3",
+       "full": true,
+       "center": "G",
+       "r": 1.6,
+       "d": 3.2,
+       "side": "front",
+       "drill": true
+      }
+     ],
+     "loops": [
+      {
+       "id": "out",
+       "role": "outline",
+       "seq": [
+        "l1",
+        "l2",
+        "l3",
+        "l4"
+       ]
+      },
+      {
+       "id": "h1",
+       "role": "hole",
+       "seq": [
+        "c1"
+       ]
+      },
+      {
+       "id": "h2",
+       "role": "hole",
+       "seq": [
+        "c2"
+       ]
+      },
+      {
+       "id": "h3",
+       "role": "hole",
+       "seq": [
+        "c3"
+       ]
+      }
+     ],
+     "strips": [],
+     "checks": [
+      {
+       "a": "A",
+       "b": "C",
+       "len": 60.3
+      }
+     ]
+    },
+    {
+     "id": "former_1.2",
+     "piece": "former_1",
+     "num": 17,
+     "name": "Cortafuegos (2 capas)",
+     "copy": 2,
+     "how": "template",
+     "from": "former_1.1",
+     "flip": false,
+     "turn": 0,
+     "bbox": [
+      205,
+      190,
+      244,
+      236
+     ],
+     "label": {
+      "x": 224.28571428571428,
+      "y": 213.0,
+      "r": 12
+     },
+     "points": [
+      {
+       "id": "A",
+       "x": 205,
+       "y": 190
+      },
+      {
+       "id": "B",
+       "x": 244,
+       "y": 190
+      },
+      {
+       "id": "C",
+       "x": 244,
+       "y": 236
+      },
+      {
+       "id": "D",
+       "x": 205,
+       "y": 236
+      },
+      {
+       "id": "E",
+       "x": 224,
+       "y": 213
+      },
+      {
+       "id": "F",
+       "x": 216,
+       "y": 213
+      },
+      {
+       "id": "G",
+       "x": 232,
+       "y": 213
+      }
+     ],
+     "lines": [
+      {
+       "id": "l1",
+       "type": "cut",
+       "from": "A",
+       "to": "B",
+       "len": 39.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l2",
+       "type": "cut",
+       "from": "B",
+       "to": "C",
+       "len": 46.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l3",
+       "type": "cut",
+       "from": "C",
+       "to": "D",
+       "len": 39.0,
+       "side": "front",
+       "loop": "out"
+      },
+      {
+       "id": "l4",
+       "type": "cut",
+       "from": "D",
+       "to": "A",
+       "len": 46.0,
+       "side": "front",
+       "loop": "out"
+      }
+     ],
+     "curves": [
+      {
+       "id": "c1",
+       "kind": "arc",
+       "type": "cut",
+       "loop": "h1",
+       "full": true,
+       "center": "E",
+       "r": 4.5,
+       "d": 9.0,
+       "side": "front",
+       "drill": false
+      },
+      {
+       "id": "c2",
+       "kind": "arc",
+       "type": "cut",
+       "loop": "h2",
+       "full": true,
+       "center": "F",
+       "r": 1.6,
+       "d": 3.2,
+       "side": "front",
+       "drill": true
+      },
+      {
+       "id": "c3",
+       "kind": "arc",
+       "type": "cut",
+       "loop": "h3",
+       "full": true,
+       "center": "G",
+       "r": 1.6,
+       "d": 3.2,
+       "side": "front",
+       "drill": true
+      }
+     ],
+     "loops": [
+      {
+       "id": "out",
+       "role": "outline",
+       "seq": [
+        "l1",
+        "l2",
+        "l3",
+        "l4"
+       ]
+      },
+      {
+       "id": "h1",
+       "role": "hole",
+       "seq": [
+        "c1"
+       ]
+      },
+      {
+       "id": "h2",
+       "role": "hole",
+       "seq": [
+        "c2"
+       ]
+      },
+      {
+       "id": "h3",
+       "role": "hole",
+       "seq": [
+        "c3"
+       ]
+      }
+     ],
+     "strips": [],
+     "checks": [
+      {
+       "a": "A",
+       "b": "C",
+       "len": 60.3
+      }
+     ],
+     "anchors": [
+      "A",
+      "C"
+     ]
+    }
+   ],
+   "steps": [
+    {
+     "n": 1,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "htail.1",
+     "piece": "htail",
+     "title": "Estabilizador horizontal",
+     "text": "Marca los puntos A a G.",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "lines": [],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 2,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "htail.1",
+     "piece": "htail",
+     "title": "Estabilizador horizontal",
+     "text": "Une los puntos con la regla.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 3,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "htail.1",
+     "piece": "htail",
+     "title": "Estabilizador horizontal",
+     "text": "Comprueba: de A a C deben salir 39,5 cm.",
+     "points": [],
+     "lines": [],
+     "curves": [],
+     "check": {
+      "a": "A",
+      "b": "C",
+      "len": 395.0
+     }
+    },
+    {
+     "n": 4,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "vtail.1",
+     "piece": "vtail",
+     "title": "Deriva (timón de dirección)",
+     "text": "Marca los puntos A a F.",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "lines": [],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 5,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "vtail.1",
+     "piece": "vtail",
+     "title": "Deriva (timón de dirección)",
+     "text": "Une los puntos con la regla.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 6,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "vtail.1",
+     "piece": "vtail",
+     "title": "Deriva (timón de dirección)",
+     "text": "Comprueba: de A a C deben salir 22,0 cm.",
+     "points": [],
+     "lines": [],
+     "curves": [],
+     "check": {
+      "a": "A",
+      "b": "C",
+      "len": 219.6
+     }
+    },
+    {
+     "n": 7,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "floor_1.1",
+     "piece": "floor_1",
+     "title": "Piso 1",
+     "text": "Marca los puntos A a F.",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F"
+     ],
+     "lines": [],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 8,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "floor_1.1",
+     "piece": "floor_1",
+     "title": "Piso 1",
+     "text": "Une los puntos con la regla.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 9,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "floor_1.1",
+     "piece": "floor_1",
+     "title": "Piso 1",
+     "text": "Comprueba: de A a C deben salir 32,0 cm.",
+     "points": [],
+     "lines": [],
+     "curves": [],
+     "check": {
+      "a": "A",
+      "b": "C",
+      "len": 320.2
+     }
+    },
+    {
+     "n": 10,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "former_1.1",
+     "piece": "former_1",
+     "title": "Cortafuegos (2 capas)",
+     "text": "Marca los puntos A a G.",
+     "points": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G"
+     ],
+     "lines": [],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 11,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "former_1.1",
+     "piece": "former_1",
+     "title": "Cortafuegos (2 capas)",
+     "text": "Une los puntos con la regla.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+     ],
+     "curves": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "check": null
+    },
+    {
+     "n": 12,
+     "phase": "marcar",
+     "pass": 1,
+     "item": "former_1.1",
+     "piece": "former_1",
+     "title": "Cortafuegos (2 capas)",
+     "text": "Comprueba: de A a C deben salir 6,0 cm.",
+     "points": [],
+     "lines": [],
+     "curves": [],
+     "check": {
+      "a": "A",
+      "b": "C",
+      "len": 60.3
+     }
+    },
+    {
+     "n": 13,
+     "phase": "bisel",
+     "pass": 1,
+     "item": "htail.1",
+     "piece": "htail",
+     "title": "Estabilizador horizontal",
+     "text": "Haz el bisel de 45° de la bisagra.",
+     "points": [],
+     "lines": [
+      "l6"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 14,
+     "phase": "bisel",
+     "pass": 1,
+     "item": "vtail.1",
+     "piece": "vtail",
+     "title": "Deriva (timón de dirección)",
+     "text": "Haz el bisel de 45° de la bisagra.",
+     "points": [],
+     "lines": [
+      "l5"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 15,
+     "phase": "cortar",
+     "pass": 1,
+     "item": "htail.1",
+     "piece": "htail",
+     "title": "Estabilizador horizontal",
+     "text": "Corta el contorno del todo.",
+     "points": [],
+     "lines": [
+      "l2",
+      "l3",
+      "l4"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 16,
+     "phase": "cortar",
+     "pass": 1,
+     "item": "vtail.1",
+     "piece": "vtail",
+     "title": "Deriva (timón de dirección)",
+     "text": "Corta el contorno del todo.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 17,
+     "phase": "cortar",
+     "pass": 1,
+     "item": "floor_1.1",
+     "piece": "floor_1",
+     "title": "Piso 1",
+     "text": "Corta el contorno del todo.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4",
+      "l5",
+      "l6"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 18,
+     "phase": "cortar",
+     "pass": 1,
+     "item": "former_1.1",
+     "piece": "former_1",
+     "title": "Cortafuegos (2 capas)",
+     "text": "Corta primero los agujeros.",
+     "points": [],
+     "lines": [],
+     "curves": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "check": null
+    },
+    {
+     "n": 19,
+     "phase": "cortar",
+     "pass": 1,
+     "item": "former_1.1",
+     "piece": "former_1",
+     "title": "Cortafuegos (2 capas)",
+     "text": "Corta el contorno del todo.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 20,
+     "phase": "marcar",
+     "pass": 2,
+     "item": "former_1.2",
+     "piece": "former_1",
+     "title": "Cortafuegos (2 capas)",
+     "text": "Marca A y C, apoya la plantilla y repasa el borde.",
+     "points": [
+      "A",
+      "C"
+     ],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+     ],
+     "curves": [],
+     "check": null
+    },
+    {
+     "n": 21,
+     "phase": "cortar",
+     "pass": 2,
+     "item": "former_1.2",
+     "piece": "former_1",
+     "title": "Cortafuegos (2 capas)",
+     "text": "Corta primero los agujeros.",
+     "points": [],
+     "lines": [],
+     "curves": [
+      "c1",
+      "c2",
+      "c3"
+     ],
+     "check": null
+    },
+    {
+     "n": 22,
+     "phase": "cortar",
+     "pass": 2,
+     "item": "former_1.2",
+     "piece": "former_1",
+     "title": "Cortafuegos (2 capas)",
+     "text": "Corta el contorno del todo.",
+     "points": [],
+     "lines": [
+      "l1",
+      "l2",
+      "l3",
+      "l4"
+     ],
+     "curves": [],
+     "check": null
+    }
+   ]
+  }
+ ],
+ "errors": {
+  "max_mm": 0.8,
+  "per_piece": {
+   "htail": 0.8,
+   "vtail": 0.8,
+   "floor_1": 0.8,
+   "former_1": 0.8
+  },
+  "fits": {
+   "tabs": 4,
+   "tab_min": 0,
+   "tab_max": 0.4
+  }
+ }
+}

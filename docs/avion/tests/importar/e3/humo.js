@@ -1,0 +1,9 @@
+const wait = async (f, s = 60) => { for (let k = 0; k < s * 10; k++) { const v = f(); if (v) return v; await new Promise((r) => setTimeout(r, 100)); } throw new Error('tarda: ' + f); };
+await wait(() => window.plane && window.plane.simple && window.planeImport && document.querySelector('#f-model')); window.plane.gallery.close(); window.plane.chooseType('trainer', 1000); await wait(() => window.plane.ready()); const out = [navigator.userAgent.slice(-34)];
+for (const n of ['caza_mm.stl', 'caza_pulgadas.3mf', 'biplano.obj']) {
+  const b = Uint8Array.from(atob(MUESTRAS[n]), (c) => c.charCodeAt(0)).buffer, t = performance.now(), st = () => window.planeImport.state(); await window.planeImport.open([new File([b], n)]); await wait(() => st().scr === 'A' || document.querySelector('#imp .ie')); const s = st(), ms = Math.round(performance.now() - t);
+  if (s.scr !== 'A') { out.push([n, document.querySelector('#imp').innerText]); document.querySelector('#imp').close(); continue; }
+  document.querySelector('#imp [data-v=turn]').click(); await wait(() => !st().measuring); for (let i = 0; i < 3; i++) { document.querySelector('#imp [data-v=turn]').click(); await wait(() => !st().measuring); }
+  const M = st().M; document.querySelector('#imp [data-a=like]').click(); await wait(() => st().res && st().res.like); out.push([n, ms, s.span, s.M.ok, M && M.ok, st().res.type, st().res.like.map((v) => Math.round(100 * v)).join('/')]); if (n === 'biplano.obj') { document.querySelector('#imp [data-a=use]').click(); await wait(() => window.planeImport.guide() && window.planeImport.guide().saved && window.planeImport.guide().lines); document.querySelector('#imp-chip [data-c=eye]').click(); await wait(() => window.planeImport.guide().visible); const g = window.planeImport.guide(); out.push([window.plane.design().name, g.tris, g.lines, g.saved]); } else document.querySelector('#imp').close();
+}
+return out;

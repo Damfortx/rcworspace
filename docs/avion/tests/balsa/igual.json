@@ -1,0 +1,402 @@
+{
+"trainer min mm": {
+"no": [
+{
+"code": "span",
+"msg": "Así de pequeño, la madera queda demasiado fina. Desde 65 cm sí.",
+"fix": {
+"span": 650
+}
+}
+]
+},
+"trainer min in": {
+"no": [
+{
+"code": "span",
+"msg": "Así de pequeño, la madera queda demasiado fina. Desde 65 cm sí.",
+"fix": {
+"span": 650
+}
+}
+]
+},
+"trainer def mm": {
+"plans": "1b327a28d76bc0b7",
+"fold": "39391d44726966ac",
+"laser": "9339c311e108c082",
+"plano": "47874f77c11d2084"
+},
+"trainer def in": {
+"plans": "d279d9d41187acbd",
+"fold": "1e137743098b9945",
+"laser": "64e7c41c2dbc367f",
+"plano": "fa334079f8d07c4b"
+},
+"trainer max mm": {
+"plans": "0285678af9cec82a",
+"fold": "6b9754185727966e",
+"laser": "183b7b248bcf8564",
+"plano": "ae28ac27b54b5564"
+},
+"trainer max in": {
+"plans": "6e6bddd716dc4c12",
+"fold": "80b2e4b0ca8c8b5a",
+"laser": "16ed29eb08bee7da",
+"plano": "a5895495173ad4c6"
+},
+"trainer k40": {
+"plans": "44c4d142d50b0788",
+"fold": "ef40d0c9fbc89242",
+"laser": "527645fdded916d0",
+"plano": "9edcaa1c45d96a3e"
+},
+"trainer cúter": {
+"plans": "285bf256a9f18f2b",
+"fold": "a0933b54ed5683d4",
+"laser": "f6ec4545189e9759",
+"plano": "d8a3cd711451180b"
+},
+"trainer_low min mm": {
+"plans": "eb0426f5c7398b28",
+"fold": "6e1637e29bcc5e8b",
+"laser": "a78c00a83095529e",
+"plano": "184d6dcc7485187c"
+},
+"trainer_low min in": {
+"plans": "4761acf18b3a27d6",
+"fold": "a677ae6bd81d30ef",
+"laser": "4af0051d55d7a50a",
+"plano": "919dee90348bd29f"
+},
+"trainer_low def mm": {
+"plans": "2fa2cbda6a55fde6",
+"fold": "34989e114a53b821",
+"laser": "28edb03e4ba45d5c",
+"plano": "85fc795dc01361bf"
+},
+"trainer_low def in": {
+"plans": "220e4b8677275a27",
+"fold": "fb5a536e11035b1d",
+"laser": "bb7aba6f23f08eb7",
+"plano": "a9d3d6da3dcd8476"
+},
+"trainer_low max mm": {
+"plans": "6b3b68a9c4fc825c",
+"fold": "2bf0a4afa031c3dd",
+"laser": "fb67cc91664069a8",
+"plano": "17c577f217f035e4"
+},
+"trainer_low max in": {
+"plans": "2f75bc26a3439cfa",
+"fold": "a21e226d8bb413d6",
+"laser": "4ed13c12c68d1d81",
+"plano": "fc3011925fa15dad"
+},
+"sport min mm": {
+"plans": "390d35afc30b4802",
+"fold": "228753f3f5891add",
+"laser": "8e8b765851b31ff8",
+"plano": "8ab12ea1c0a24e79"
+},
+"sport min in": {
+"plans": "107cf55db8be6cbf",
+"fold": "3b8ce17b18c83c2c",
+"laser": "d5180bf5477cfbc5",
+"plano": "7ccabedc717685b0"
+},
+"sport def mm": {
+"plans": "41658a0d3a1264f7",
+"fold": "04635fd11d92d0e6",
+"laser": "60c57ab7801cc1b8",
+"plano": "300b24bb286a6401"
+},
+"sport def in": {
+"plans": "5daea8d2ac7a56f2",
+"fold": "6b5c37042c545a22",
+"laser": "e46c7e9545c1abfa",
+"plano": "0d94808c3614444b"
+},
+"sport max mm": {
+"plans": "4cb704785faaf32d",
+"fold": "c15523cde515bc08",
+"laser": "3cc8e118293202ea",
+"plano": "d7a5661426774f09"
+},
+"sport max in": {
+"plans": "68f24dc1063c879c",
+"fold": "f662a932cebbf988",
+"laser": "384f5d8ae396dda8",
+"plano": "25f4a1e815663149"
+},
+"stol min mm": {
+"no": [
+{
+"code": "span",
+"msg": "Así de pequeño, la madera queda demasiado fina. Desde 65 cm sí.",
+"fix": {
+"span": 650
+}
+}
+]
+},
+"stol min in": {
+"no": [
+{
+"code": "span",
+"msg": "Así de pequeño, la madera queda demasiado fina. Desde 65 cm sí.",
+"fix": {
+"span": 650
+}
+}
+]
+},
+"stol def mm": {
+"plans": "328e82a305cbecee",
+"fold": "3f352bbe5ed59fc6",
+"laser": "5f6bfc2cae5872e3",
+"plano": "f2c07017556af6dc"
+},
+"stol def in": {
+"plans": "b1469f1d609c240d",
+"fold": "cb3c9315382d4ead",
+"laser": "b50eb5d486485eb3",
+"plano": "7868395d2d9736f2"
+},
+"stol max mm": {
+"plans": "1c727384d66c64b3",
+"fold": "5c8e8c1cae8af7ab",
+"laser": "8b4a7e5ad7beaf3f",
+"plano": "35ae501cb877eeab"
+},
+"stol max in": {
+"plans": "ed7d3bce77714b90",
+"fold": "02648966ffccef97",
+"laser": "a9e1c1682d2916f6",
+"plano": "6952c6daa531df85"
+},
+"glider min mm": {
+"no": [
+{
+"code": "web",
+"msg": "Así de pequeño, la madera queda demasiado fina. Desde 145 cm sí.",
+"fix": {
+"span": 1450
+}
+}
+]
+},
+"glider min in": {
+"no": [
+{
+"code": "web",
+"msg": "Así de pequeño, la madera queda demasiado fina. Desde 140 cm sí.",
+"fix": {
+"span": 1400
+}
+}
+]
+},
+"glider def mm": {
+"plans": "4e7beee18e75f665",
+"fold": "9f880b01829fd09f",
+"laser": "49554eb448c9e093",
+"plano": "0076aa6ae39c5e64"
+},
+"glider def in": {
+"plans": "4de5e050735374e5",
+"fold": "d7bc9d13668b615f",
+"laser": "b39eb5b5b5ba3235",
+"plano": "2cd92cd4c2c3f7d1"
+},
+"glider max mm": {
+"plans": "31795833ad742edf",
+"fold": "7dc08a57c91f2b7f",
+"laser": "468ce1c85c221a33",
+"plano": "38033b3bbfffddb0"
+},
+"glider max in": {
+"plans": "53cea21ae97bb78b",
+"fold": "cdeb4d8d7df703f1",
+"laser": "58911d689069f767",
+"plano": "788d80336ae33cf2"
+},
+"motoglider min mm": {
+"no": [
+{
+"code": "web",
+"msg": "Así de pequeño, la madera queda demasiado fina. Desde 115 cm sí.",
+"fix": {
+"span": 1150
+}
+}
+]
+},
+"motoglider min in": {
+"no": [
+{
+"code": "web",
+"msg": "Así de pequeño, la madera queda demasiado fina. Desde 110 cm sí.",
+"fix": {
+"span": 1100
+}
+}
+]
+},
+"motoglider def mm": {
+"plans": "abea60162b77bf3c",
+"fold": "993f83ef0fcb5ba2",
+"laser": "73a70c5cfd6f29ee",
+"plano": "e1585bab256f7226"
+},
+"motoglider def in": {
+"plans": "fe22f61cd0ee2384",
+"fold": "dad6455d68585175",
+"laser": "d0dc6de51c04a84b",
+"plano": "2484bbeb656804af"
+},
+"motoglider max mm": {
+"plans": "1ab1047a68eadd87",
+"fold": "2e535e39c96704a0",
+"laser": "f591843cde418a41",
+"plano": "68e809870b90f65a"
+},
+"motoglider max in": {
+"plans": "60de7a8eafc49e07",
+"fold": "f0c378645c740cea",
+"laser": "57bc15d2f8e08e74",
+"plano": "c70a6f85a3716fe6"
+},
+"bush min mm": {
+"plans": "c057efee86b88ba0",
+"fold": "57a17119ec9b238b",
+"laser": "9b5994a653444f5b",
+"plano": "70e2a79ef1133f3f"
+},
+"bush min in": {
+"plans": "4d313f2290ea287f",
+"fold": "75e526a41103d6dd",
+"laser": "2b2ef619f4206078",
+"plano": "63719c6e3acb2696"
+},
+"bush def mm": {
+"plans": "70af5bbaaf7d7eb4",
+"fold": "22eb4bcc39c0a8bd",
+"laser": "efdd78f9df8b7a49",
+"plano": "a04430bb7416be61"
+},
+"bush def in": {
+"plans": "0fb9d32642fae063",
+"fold": "0e1e6d6e08733cc5",
+"laser": "02119ac4768607eb",
+"plano": "49f5a6862b9fcf51"
+},
+"bush max mm": {
+"plans": "7687122978964d27",
+"fold": "a4a86eb875657ec0",
+"laser": "e60743e4be4dcaa4",
+"plano": "aa00ae00d7626391"
+},
+"bush max in": {
+"plans": "2f17cf7bad4be882",
+"fold": "544a6cdca5cdc484",
+"laser": "ce8f2115c88ef0ba",
+"plano": "9c169c1bf2584a93"
+},
+"bush k40": {
+"plans": "af923f1102683ee4",
+"fold": "83e2069420b3c09e",
+"laser": "32e8ebe1c5186c2b",
+"plano": "bf009fb90394d799"
+},
+"bush cúter": {
+"plans": "dbead55034d5a45b",
+"fold": "ec6130b36453365e",
+"laser": "9f2ef12e5963ea13",
+"plano": "8cd352d21ec368f5"
+},
+"biplane min mm": {
+"plans": "3e20a42f25925680",
+"fold": "d2a86749b7b31e89",
+"laser": "eff143518e7c0753",
+"plano": "e98bce004cf1f71d"
+},
+"biplane min in": {
+"plans": "449a35593d1b7877",
+"fold": "c2f7a0963812ca59",
+"laser": "4d7d2e6e30f59a9a",
+"plano": "caee79de3522459d"
+},
+"biplane def mm": {
+"plans": "7e8bec6a097d226a",
+"fold": "58ffd0875fb447f1",
+"laser": "79817d116dd5f599",
+"plano": "b3cc76bb5b6d3f1a"
+},
+"biplane def in": {
+"plans": "e6a0016dbc4fce1a",
+"fold": "525344153624b20d",
+"laser": "f6e215c18e18294a",
+"plano": "ff2bab3c52d58c3d"
+},
+"biplane max mm": {
+"plans": "ada2865ffb964e1a",
+"fold": "859cb47c421aa51f",
+"laser": "5d0dbfe845c6fb31",
+"plano": "942b6fccfa15c256"
+},
+"biplane max in": {
+"plans": "5f6594345dd23320",
+"fold": "7954e84519ff2492",
+"laser": "26446831e59a725e",
+"plano": "ae271d519ed73167"
+},
+"biplane k40": {
+"plans": "384f40dc0ff27444",
+"fold": "f70ddc8ff387b723",
+"laser": "6ab7271ad0203474",
+"plano": "794a8aeb87ce7f37"
+},
+"biplane cúter": {
+"plans": "51655ea5c09c274f",
+"fold": "a81413468124afb9",
+"laser": "e190570c8f932fdc",
+"plano": "504ad7bb2974699c"
+},
+"bipe_aero min mm": {
+"plans": "b210553ce472faf0",
+"fold": "f52bc8fb152a2ac2",
+"laser": "f73fa5d3c2e7d054",
+"plano": "35685de67b4bec92"
+},
+"bipe_aero min in": {
+"plans": "2a570257d7fa7a1f",
+"fold": "9341eb5a99076c79",
+"laser": "4035729e88bd3af3",
+"plano": "e159eb49a36dcfd0"
+},
+"bipe_aero def mm": {
+"plans": "33dbb9d3c13840b7",
+"fold": "e17be99a0bff14d3",
+"laser": "8d37656ad61ef5cb",
+"plano": "b2dbb10072b435a6"
+},
+"bipe_aero def in": {
+"plans": "9562f9a0b57a99b8",
+"fold": "636e98239489b928",
+"laser": "f04a46f26aa30a00",
+"plano": "68c7bf3043808267"
+},
+"bipe_aero max mm": {
+"plans": "96897fff290171fc",
+"fold": "6b564c6737776123",
+"laser": "9361819fe978454e",
+"plano": "ce99d7a5ad01e65a"
+},
+"bipe_aero max in": {
+"plans": "54b22e14b5222505",
+"fold": "1eb8d520f82530d5",
+"laser": "ba44f2fe72f03833",
+"plano": "10b8e2a01a20b008"
+}
+}

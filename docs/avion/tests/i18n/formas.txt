@@ -1,0 +1,3 @@
+Trae {} tiritas finas que cruzan el hueco donde encaja el ala o la cola: sujetan la piel mientras se imprime, sin soportes|It has {} thin strips across the opening where the wing or the tail fits: they hold the skin while it prints, with no supports
+Córtalas con un cúter antes de armar|Cut them off with a craft knife before assembly
+Traen tiritas finas que cruzan el hueco del ala o de la cola: {}. Córtalas con un cúter antes de armar|These have thin strips across the wing or tail opening: {}. Cut them off with a craft knife before assembly

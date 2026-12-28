@@ -1,0 +1,21 @@
+[project]
+name = "rc-plane-workshop"
+version = "0.12.0"
+description = "Parametric RC airplane designer, 3D-print / foamboard / balsa / hot-wire CAD generator, and multiplayer WebGL flight simulator."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [{ name = "Damfortx" }]
+keywords = ["rc-airplane", "aerodynamics", "cad", "build123d", "foamboard", "balsa", "3d-printing", "flight-simulator", "threejs", "fastapi"]
+
+[project.urls]
+Homepage = "https://rcplaneworkshop.com"
+Repository = "https://github.com/Damfortx/rcworspace"
+Issues = "https://github.com/Damfortx/rcworspace/issues"
+
+[tool.ruff]
+target-version = "py311"
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E9", "F63", "F7", "F82"]

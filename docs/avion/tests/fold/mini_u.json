@@ -1,0 +1,406 @@
+{
+ "version": 1,
+ "t": 5.0,
+ "hash": "mini_u",
+ "sheets": [
+  {
+   "w": 508,
+   "h": 762
+  }
+ ],
+ "parts": [
+  {
+   "id": "wing_1",
+   "num": 1,
+   "name": "Placa",
+   "name_mirror": "Placa",
+   "group": "wing",
+   "foam": true,
+   "root": "f0",
+   "facets": [
+    {
+     "id": "f0",
+     "outline": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       200,
+       80
+      ],
+      [
+       0,
+       80
+      ]
+     ],
+     "holes": [],
+     "w": [
+      0,
+      5.0
+     ]
+    }
+   ],
+   "hinges": [],
+   "strips": [],
+   "copies": [
+    {
+     "id": "wing_1",
+     "side": "",
+     "M": [
+      0.0,
+      -1.0,
+      0.0,
+      80.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "sheet": {
+      "i": 0,
+      "M": [
+       1.0,
+       0.0,
+       0.0,
+       20.0,
+       0.0,
+       1.0,
+       0.0,
+       20.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     },
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "step": 1
+    }
+   ]
+  },
+  {
+   "id": "spar_1",
+   "num": 2,
+   "name": "Larguero en U",
+   "name_mirror": "Larguero en U",
+   "group": "spar",
+   "foam": true,
+   "root": "f0",
+   "facets": [
+    {
+     "id": "f0",
+     "outline": [
+      [
+       0,
+       25
+      ],
+      [
+       200,
+       25
+      ],
+      [
+       200,
+       65
+      ],
+      [
+       0,
+       65
+      ]
+     ],
+     "holes": [],
+     "w": [
+      0,
+      5.0
+     ]
+    },
+    {
+     "id": "f1",
+     "outline": [
+      [
+       0,
+       65
+      ],
+      [
+       200,
+       65
+      ],
+      [
+       200,
+       90
+      ],
+      [
+       0,
+       90
+      ]
+     ],
+     "holes": [],
+     "w": [
+      0,
+      5.0
+     ]
+    },
+    {
+     "id": "f2",
+     "outline": [
+      [
+       0,
+       0
+      ],
+      [
+       200,
+       0
+      ],
+      [
+       200,
+       25
+      ],
+      [
+       0,
+       25
+      ]
+     ],
+     "holes": [],
+     "w": [
+      0,
+      5.0
+     ]
+    }
+   ],
+   "hinges": [
+    {
+     "id": "h1",
+     "a": "f0",
+     "b": "f1",
+     "p": [
+      0,
+      65
+     ],
+     "q": [
+      200,
+      65
+     ],
+     "w": 0,
+     "angle": -90,
+     "kind": "score",
+     "gap": 0,
+     "order": 1,
+     "how": "Corta hasta el papel de abajo y dobla 90° hacia abajo: el corte se abre por fuera."
+    },
+    {
+     "id": "h2",
+     "a": "f0",
+     "b": "f2",
+     "p": [
+      0,
+      25
+     ],
+     "q": [
+      200,
+      25
+     ],
+     "w": 0,
+     "angle": 90,
+     "kind": "score",
+     "gap": 0,
+     "order": 2,
+     "how": "Corta hasta el papel de abajo y dobla 90° hacia abajo: el corte se abre por fuera."
+    }
+   ],
+   "strips": [],
+   "copies": [
+    {
+     "id": "spar_1",
+     "side": "",
+     "M": [
+      0.0,
+      -1.0,
+      0.0,
+      85.0,
+      1.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0,
+      30.0,
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "sheet": {
+      "i": 0,
+      "M": [
+       1.0,
+       0.0,
+       0.0,
+       20.0,
+       0.0,
+       1.0,
+       0.0,
+       120.0,
+       0.0,
+       0.0,
+       1.0,
+       0.0,
+       0.0,
+       0.0,
+       0.0,
+       1.0
+      ]
+     },
+     "explode": [
+      0,
+      0,
+      60
+     ],
+     "step": 2
+    }
+   ]
+  }
+ ],
+ "joints": [
+  {
+   "id": "j1",
+   "letter": "A",
+   "kind": "caliente",
+   "len_mm": 200,
+   "step": 2,
+   "what": "la pared delantera del larguero con la placa",
+   "a": {
+    "copy": "spar_1",
+    "facet": "f1",
+    "pts": [
+     [
+      0,
+      90,
+      2.5
+     ],
+     [
+      200,
+      90,
+      2.5
+     ]
+    ]
+   },
+   "b": {
+    "copy": "wing_1",
+    "facet": "f0",
+    "pts": [
+     [
+      0,
+      62.5,
+      5
+     ],
+     [
+      200,
+      62.5,
+      5
+     ]
+    ]
+   }
+  },
+  {
+   "id": "j2",
+   "letter": "B",
+   "kind": "caliente",
+   "len_mm": 200,
+   "step": 2,
+   "what": "la pared trasera del larguero con la placa",
+   "a": {
+    "copy": "spar_1",
+    "facet": "f2",
+    "pts": [
+     [
+      0,
+      0,
+      2.5
+     ],
+     [
+      200,
+      0,
+      2.5
+     ]
+    ]
+   },
+   "b": {
+    "copy": "wing_1",
+    "facet": "f0",
+    "pts": [
+     [
+      0,
+      17.5,
+      5
+     ],
+     [
+      200,
+      17.5,
+      5
+     ]
+    ]
+   }
+  }
+ ],
+ "steps": [
+  {
+   "n": 1,
+   "title": "La placa",
+   "text": "Pon la placa sobre la mesa.",
+   "copies": [
+    "wing_1"
+   ],
+   "folds": [],
+   "joints": [],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "wait": ""
+  },
+  {
+   "n": 2,
+   "title": "Larguero en U",
+   "text": "Dobla las dos paredes y pega la U boca abajo.",
+   "copies": [
+    "spar_1"
+   ],
+   "folds": [
+    "spar_1"
+   ],
+   "joints": [
+    "j1",
+    "j2"
+   ],
+   "dir": [
+    0,
+    0,
+    1
+   ],
+   "wait": "Espera 1 minuto a que enfríe."
+  }
+ ],
+ "extras": []
+}

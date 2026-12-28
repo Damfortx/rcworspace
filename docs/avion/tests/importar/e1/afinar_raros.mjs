@@ -1,0 +1,5 @@
+// Mallas de menos de 800 000 triángulos hechas para atascar el afinado: node afinar_raros.mjs <carpeta>; luego leer.mjs <carpeta> cada
+import { writeFileSync, mkdirSync } from 'node:fs'; import path from 'node:path'; import { stlBin } from './hacer.mjs'; import * as Gn from '../gen.mjs'; const D = process.argv[2]; mkdirSync(D, { recursive: true }); const r = Gn.rng(9), w = (n, P) => writeFileSync(path.join(D, n), stlBin(P)), n = 7e5, P = new Float32Array(9 * n);
+for (let i = 0; i < P.length; i++) P[i] = r() * 1000; w('enjambre.stl', P); for (let t = 0; t < n; t++) { const c = [r() * 1000, r() * 1000, r() * 100]; for (let k = 0; k < 9; k++) P[9 * t + k] = c[k % 3] + r() * 3; } w('polvo.stl', P);
+for (let t = 0; t < n; t++) { const a = t / n * 6.28318, b = (t + 1) / n * 6.28318; P.set([0, 0, 0, 500 * Math.cos(a), 500 * Math.sin(a), 0, 500 * Math.cos(b), 500 * Math.sin(b), 30], 9 * t); } w('abanico.stl', P);
+const g = Array.from({ length: 60 }, () => [r() * 1000, r() * 1000, r() * 1000]); for (let t = 0; t < n; t++) for (let k = 0; k < 3; k++) P.set(g[Math.floor(r() * 60)], 9 * t + 3 * k); w('sesenta_puntos.stl', P);

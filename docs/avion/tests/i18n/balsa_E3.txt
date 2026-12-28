@@ -1,0 +1,117 @@
+Balsa para láser|Balsa for laser cutting
+trozo|piece
+veta|grain
+hoja|page
+hojas|pages
+en horizontal|landscape
+Piezas|Parts
+Trozos|Pieces
+Archivos|Files
+Número|Number
+Nº|No.
+Copias|Copies
+Madera|Wood
+Grosor (mm)|Thickness (mm)
+Largo (mm)|Length (mm)
+Ancho (mm)|Width (mm)
+Medidas (mm)|Size (mm)
+«{}» no cabe: pide una tabla de balsa de al menos {} × {} cm.|“{}” doesn't fit: it needs a balsa board of at least {} × {} cm.
+«{}» no cabe: pide una plancha de contrachapado de chopo de al menos {} × {} cm.|“{}” doesn't fit: it needs a lite plywood sheet of at least {} × {} cm.
+«{}» no cabe: pide una plancha de contrachapado de abedul de al menos {} × {} cm.|“{}” doesn't fit: it needs a birch plywood sheet of at least {} × {} cm.
+«{}» no cabe en tu máquina: pide una de al menos {} × {} cm.|“{}” doesn't fit your machine: it needs one of at least {} × {} cm.
+«{}»: con esta máquina la unión cae cerca de una cuaderna. Con una cama más larga queda mejor.|“{}”: with this machine the joint ends up close to a former. A longer bed works better.
+«{}»: con esta máquina la unión cae bajo el ala. Con una cama más larga queda mejor.|“{}”: with this machine the joint ends up under the wing. A longer bed works better.
+Balsa {} mm · tramo {} de {}|Balsa {} mm · piece {} of {}
+Contrachapado de chopo {} mm · tramo {} de {}|Lite plywood {} mm · piece {} of {}
+Contrachapado de abedul {} mm · tramo {} de {}|Birch plywood {} mm · piece {} of {}
+Tapajuntas de lateral {}|Side joint plate {}
+Tapajuntas de alma del larguero {}|Spar web joint plate {}
+Por dentro, sobre la unión de los trozos.|Inside, over the joint between the pieces.
+Sobre el corte, uno por cada cara.|Over the cut, one on each face.
+Pega primero los trozos, de canto, sobre una mesa plana.|First glue the pieces edge to edge on a flat table.
+Con epoxi, después de pegar los trozos de canto sobre una mesa plana.|With epoxy, after gluing the pieces edge to edge on a flat table.
+QUÉ HACER CON LA PRUEBA|WHAT TO DO WITH THE TEST PIECE
+1. Corta un archivo con cada madera, con la misma potencia y velocidad que usarás en las planchas.|1. Cut one file in each wood, with the same power and speed you will use for the sheets.
+2. Mide la raya grabada: tiene que dar 100 mm.|2. Measure the engraved line: it must be 100 mm.
+3. Junta los 10 cuadros sin apretar y mide la fila entera.|3. Push the 10 squares together gently and measure the whole row.
+4. Mete la lengüeta de canto en las ranuras A a G. Anota la que entra justa, sin forzar.|4. Push the small tab edge-on into slots A to G. Write down the one that fits snugly, without forcing.
+5. Escribe las dos respuestas en la página y descarga otra vez los archivos: todas las piezas se ajustan a tu máquina.|5. Type both answers on the page and download the files again: every part is adjusted to your machine.
+Estos archivos van sin compensar a propósito: así se mide lo que se come tu láser.|These files are not compensated on purpose: that is how you measure how much your laser burns away.
+ANTES DE NADA: corta la prueba (se baja aparte, en la misma página) y escribe lo que midas.|FIRST OF ALL: cut the test piece (a separate download, on the same page) and type in what you measure.
+QUÉ MADERA VA EN CADA ARCHIVO|WHICH WOOD GOES WITH EACH FILE
+Cada tabla de balsa se corta antes en {} trozos iguales.|Cut each balsa board into {} equal pieces first.
+Corta antes la madera a la medida que dice cada archivo.|Cut the wood first to the size shown for each file.
+La veta de la madera va siempre a lo largo del archivo, de izquierda a derecha.|The wood grain always runs along the file, from left to right.
+Tu máquina es más alta que ancha: gira el dibujo y la madera 90 grados al abrirlo.|Your machine is taller than it is wide: rotate the drawing and the wood 90 degrees when you open it.
+COLORES, EN ESTE ORDEN|COLORS, IN THIS ORDER
+1. Negro (MARK): marca, sin cortar.|1. Black (MARK): engrave, don't cut.
+2. Azul (CUT_IN): corta por dentro.|2. Blue (CUT_IN): cut inside.
+3. Rojo (CUT_OUT): corta por fuera.|3. Red (CUT_OUT): cut outside.
+En algunas máquinas de universidades o talleres el azul no corta: cambia el color en tu programa.|On some school or shop machines blue doesn't cut: change the color in your software.
+AJUSTES|SETTINGS
+- Deja «Kerf offset» en 0: ya está puesto en el dibujo.|- Leave “Kerf offset” at 0: it is already in the drawing.
+- SIN compensar: hay que añadir el kerf (lo que se come el láser). Díselo a quien corte.|- NOT compensated: the kerf (what the laser burns away) must be added. Tell whoever does the cutting.
+- Puentes: el borde rojo queda abierto en 2 a 4 sitios. Termina de cortar esos 0,6 mm con un cúter.|- Tabs: the red outline is left open in 2 to 4 places. Finish those 0.6 mm with a craft knife.
+- El archivo no lleva potencias ni velocidades: pruébalas en un recorte.|- The file has no power or speed settings: try them on a scrap.
+- Al importar el DXF elige milímetros. Si sale 25,4 veces más grande o más pequeño, es eso.|- Choose millimeters when you import the DXF. If it comes out 25.4 times too big or too small, that is why.
+- El dibujo tiene que medir lo mismo que dice el nombre del archivo.|- The drawing must be the size shown in the file name.
+- Si la raya de 100 mm de la prueba mide 133, dile a tu programa que importe a 96 puntos por pulgada. Si mide 75, a 72.|- If the 100 mm line on the test piece measures 133, tell your software to import at 96 dots per inch. If it measures 75, at 72.
+- El abedul puede no cortarse con un láser de diodo de 5 W. Son 2 o 3 piezas: usa la plantilla en papel y una segueta.|- A 5 W diode laser may not cut birch. It's only 2 or 3 parts: use the paper template and a fret saw.
+OJO: ESTAS PIEZAS NO CABEN Y NO ESTÁN EN LOS ARCHIVOS|WATCH OUT: THESE PARTS DON'T FIT AND ARE NOT IN THE FILES
+SEGURIDAD|SAFETY
+- Nunca cortes foamboard, PVC ni vinilo con láser: sueltan gases venenosos.|- Never laser-cut foam board, PVC or vinyl: they give off toxic fumes.
+- No dejes la máquina sola: la balsa se prende con facilidad. Ten un extintor a mano.|- Never leave the machine alone: balsa catches fire easily. Keep a fire extinguisher close by.
+- Saca el humo a la calle y usa las gafas de tu láser.|- Vent the smoke outside and wear your laser's safety glasses.
+Plano de montaje a escala real|Full-size building plan
+Plano de balsa|Balsa plan
+Plantillas de balsa|Balsa templates
+Plantillas|Templates
+Plantillas para cúter|Craft knife templates
+Cómo usar estas hojas|How to use these pages
+Beta: nadie ha construido todavía este avión con estos planos.|Beta: nobody has built this plane from these plans yet.
+Imprime al 100 %, sin ajustar a la página. La regla de arriba y la del lado izquierdo miden 100 mm.|Print at 100%, not “fit to page”. The rulers at the top and on the left side are 100 mm long.
+Imprime al 100 %, sin ajustar a la página, y mide el cuadro verde.|Print at 100%, not “fit to page”, and measure the green square.
+Une las hojas de cada dibujo por las cruces: la de la derecha y la de abajo van con 10 mm de solape.|Join the pages of each drawing at the crosses: they overlap 10 mm on the right and at the bottom.
+Pega el plano a una mesa plana y ponle encima película de cocina.|Tape the plan to a flat table and cover it with plastic wrap.
+Cada número es el de la pieza en las planchas y en la lista.|Each number is the part number on the sheets and in the list.
+Recorta cada plantilla con un poco de papel alrededor y pégala en la madera con pegamento de barra que se quite.|Cut out each template with a bit of paper around it and stick it to the wood with a removable glue stick.
+Pon la flecha a lo largo de la veta.|Point the arrow along the grain.
+Cuchilla nueva y varias pasadas suaves. Primero los huecos de dentro, luego el borde.|Use a new blade and several light passes. Cut the inner holes first, then the outline.
+Donde dice «con la hoja al revés», voltea la plantilla: es la pieza del otro lado.|Where it says “with the page flipped”, turn the template over: it's the part for the other side.
+Pega la hoja con pegamento de barra que se quite, pon la flecha a lo largo de la veta y corta con varias pasadas suaves.|Stick the page on with a removable glue stick, point the arrow along the grain and cut with several light passes.
+Une las hojas por las cruces y pega el solape antes de cortar.|Join the pages at the crosses and glue the overlap before you cut.
+1 pieza|1 part
+{} piezas iguales|{} identical parts
+{} piezas: {} así y {} con la hoja al revés|{} parts: {} as shown and {} with the page flipped
+piezas de madera|wooden parts
+listones|wood strips
+varillas de carbono|carbon rods
+chapas (van por encima)|sheeting (goes on top)
+marcas|marks
+de referencia|for reference
+cortar|cut
+marcar, sin cortar|mark, don't cut
+Los dibujos y sus hojas|The drawings and their pages
+Semiala derecha, vista desde arriba|Right wing half, seen from above
+Semiala izquierda, vista desde arriba|Left wing half, seen from above
+Cuerpo, visto de lado|Fuselage, seen from the side
+Cuerpo, visto desde arriba|Fuselage, seen from above
+Cuerpo, de lado y desde arriba|Fuselage, from the side and from above
+Cola, vista desde arriba|Tail, seen from above
+Deriva y timón, vistos de lado|Fin and rudder, seen from the side
+Tapa el plano con película de cocina o papel encerado para que no se pegue. Los pies van en los cuadros azules.|Cover the plan with plastic wrap or wax paper so nothing sticks to it. The feet go on the blue boxes.
+El morro va a la izquierda.|The nose is on the left.
+El morro va a la izquierda. En gris, el ala.|The nose is on the left. The wing is shown in gray.
+centro del avión|center of the plane
+morro|nose
+Para unir las dos mitades del ala|Joining the two wing halves
+Con una semiala plana en la mesa, la última costilla de la otra queda {} mm más alta que la del centro.|With one wing half flat on the table, the last rib of the other one sits {} mm higher than the center rib.
+Qué comprar|What to buy
+Pasos|Steps
+Lista de piezas|Parts list
+Listones y varillas|Wood strips and rods
+Mech3D — Taller de aviones RC · Beta|Mech3D — RC plane workshop · Beta
+escala 1:1|scale 1:1
+Fila {}/{} · columna {}/{} · escala 1:1 · solape {} mm|Row {}/{} · column {}/{} · scale 1:1 · overlap {} mm
+# (se queda lo que ya había) solape con {}|overlaps {}
+Página {} de {}|Page {} of {}

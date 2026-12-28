@@ -1,0 +1,33 @@
+# servos del ala en foamboard, acostados o de pie (mech3d/foam_servo.py)
+Su bandeja está dibujada en los planos: esta vista no la enseña|Their tray is drawn on the plans: this view does not show it
+Los cuernos y la bandeja de los servos están en los planos; esta vista no los enseña|The control horns and the servo tray are on the plans; this view does not show them
+servo {}, acostado|{} servo, on its side
+aquí se pega el servo|the servo glues here
+delante: lija en rampa|front: sand to a ramp
+Carenado del servo ({})|Servo fairing ({})
+Por debajo del ala, alrededor del servo del {}, que asoma {} mm|Under the wing, around the {} servo, which sticks out {} mm
+La boca, hacia atrás: por ahí sale la varilla|The opening faces back: the pushrod comes out there
+Para el ala izquierda, dale la vuelta|For the left wing, turn it over
+Pega {} capas una sobre otra para cada servo, y lija en rampa el borde de delante y los lados|Stack and glue {} layers for each servo, and sand the front edge and the sides to a ramp
+Pégalo al ala con el servo ya puesto, y lija en rampa el borde de delante y los lados|Glue it to the wing with the servo already in place, and sand the front edge and the sides to a ramp
+{}: servos|{}: servos
+{}, servos|{}, servos
+Servos del ala|Wing servos
+Con la emisora encendida y sin hélice, conecta cada servo, déjalo en el centro y ponle el brazo|With the transmitter on and no propeller, plug in each servo, leave it centered and put its arm on
+Pega en el fondo del hueco un calzo de espuma de {} mm (sirve el trozo que recortaste): así el servo queda a ras por abajo|Glue a {} mm foam shim to the bottom of the pocket (the piece you cut out will do): that way the servo sits flush underneath
+{}: Pega en el fondo del hueco un calzo de espuma de {} mm (sirve el trozo que recortaste): así el servo queda a ras por abajo|{}: Glue a {} mm foam shim to the bottom of the pocket (the piece you cut out will do): that way the servo sits flush underneath
+Los que tienen el hueco con orejas van acostados: mételos tumbados, con el eje hacia la punta y el brazo saliendo por la ranura|The ones whose pocket has ear notches lie on their side: slide them in flat, with the shaft toward the tip and the arm coming out through the slot
+Van acostados: con el ala boca abajo, mete cada uno tumbado por su hueco, con el eje hacia la punta y el brazo saliendo por la ranura|They lie on their side: with the wing upside down, lay each one into its pocket, with the shaft toward the tip and the arm coming out through the slot
+Déjalos a ras por arriba y pégalos a la placa por los lados con cola caliente|Leave them flush on top and glue them to the plate along the sides with hot glue
+Pega su cara grande a la cara de arriba del ala, por dentro, con cola caliente|Glue their large face to the inside of the wing's top surface with hot glue
+Asoma unos {} mm: pega alrededor su carenado (pieza {}), con la boca hacia atrás, y lija en rampa el borde de delante|It sticks out about {} mm: glue its fairing (part {}) around it, with the opening facing back, and sand the front edge to a ramp
+Asoma unos {} mm: pega alrededor su carenado (piezas {}), con la boca hacia atrás, y lija en rampa el borde de delante|It sticks out about {} mm: glue its fairing (parts {}) around it, with the opening facing back, and sand the front edge to a ramp
+Asoma unos {} mm: pega alrededor su carenado, con la boca hacia atrás, y lija en rampa el borde de delante|It sticks out about {} mm: glue its fairing around it, with the opening facing back, and sand the front edge to a ramp
+Tapa el hueco con cinta, sin tapar la ranura del brazo|Cover the pocket with tape, but leave the arm slot open
+Los demás van de pie: mételos por su hueco hasta que las orejas apoyen en el ala y pégalos con cola caliente; el brazo queda por debajo|The others stand upright: push them into their pocket until the ears rest on the wing and glue them with hot glue; the arm stays underneath
+Van de pie: mételos por su hueco hasta que las orejas apoyen en el ala y pégalos con cola caliente; el brazo queda por debajo|They stand upright: push them into their pocket until the ears rest on the wing and glue them with hot glue; the arm stays underneath
+Su cable va por debajo del ala, sujeto con cinta, hasta el centro|Their wire runs under the wing, held with tape, to the center
+Su cable va por dentro hacia el centro del ala: si no llega, únele una alargadera|Their wire runs inside toward the center of the wing: if it is too short, add an extension lead
+Mete los servos de la cola en sus huecos con cola caliente; el brazo queda por fuera y el cable va con cinta|Put the tail servos in their pockets with hot glue; the arm stays outside and the wire is taped down
+el servo de {} con la cara de arriba, por dentro|the {} servo to the inside of the top surface
+el servo de {} con la placa|the {} servo to the plate

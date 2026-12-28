@@ -1,0 +1,959 @@
+{
+ "type": "canard",
+ "name": "Canard (alita delante)",
+ "spans": {
+  "min": 750,
+  "def": 1000,
+  "max": 1400
+ },
+ "designs": {
+  "min": {
+   "version": 1,
+   "type": "classic",
+   "name": "Canard 0,75 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 750,
+    "root_chord": 170,
+    "tip_chord": 88,
+    "sweep": 152,
+    "dihedral": 0,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 412,
+    "z": 0,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.76,
+     "start": 0.6,
+     "end": 0.85,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "raked",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": false,
+    "airfoil": "naca:0009",
+    "span": 360,
+    "root_chord": 110,
+    "tip_chord": 80,
+    "sweep": 15,
+    "dihedral": 0,
+    "x": 640,
+    "z": 10,
+    "structure": {
+     "mode": "solid",
+     "wall": 0.8,
+     "rib_spacing": 60,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 161,
+    "root_chord": 120,
+    "tip_chord": 56,
+    "sweep": 125,
+    "x": 505,
+    "z": 2,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 60,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 630,
+    "width": 62,
+    "height": 71,
+    "nose": 189,
+    "tail_w": 16,
+    "tail_h": 21,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "sport",
+    "canopy": {
+     "on": true,
+     "kind": "bubble",
+     "hatch": true,
+     "x0": 170,
+     "len": 170,
+     "w": 46,
+     "h": 21
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     188
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     210,
+     420
+    ],
+    "pod": [],
+    "wing2": []
+   },
+   "mass": {
+    "target_g": 670,
+    "battery_g": 115,
+    "battery_len": 79,
+    "motor_g": 47,
+    "servo_g": 14.5,
+    "rx_esc_g": 26
+   },
+   "assist": {
+    "type": "canard",
+    "v": 2,
+    "span": 750,
+    "pos": "low",
+    "form": "swept",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "pusher",
+    "prop_d": 152,
+    "motor_d": 28,
+    "motor_len": 26
+   },
+   "tail": {
+    "type": "none",
+    "vangle": 38,
+    "fins": 2,
+    "fin_y": 217,
+    "cant": 0,
+    "ventral": 0
+   },
+   "wing2": {
+    "on": true,
+    "role": "canard",
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 254,
+    "root_chord": 53,
+    "tip_chord": 40,
+    "sweep": 18,
+    "dihedral": 0,
+    "twist": 0,
+    "structure": {
+     "mode": "solid",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 3
+     }
+    ],
+    "shape": "trap",
+    "ell_ref": 0.3,
+    "tip": "round",
+    "ailerons": {
+     "on": false,
+     "hinge": 0.76,
+     "start": 0.6,
+     "end": 0.85,
+     "gap": 0.8
+    },
+    "incidence": 2,
+    "x": 43,
+    "z": 3,
+    "panels": [],
+    "controls": [
+     {
+      "id": "e1",
+      "type": "elevator",
+      "start": 0.254,
+      "end": 0.888,
+      "hinge": 0.7,
+      "gap": 0.8
+     }
+    ]
+   },
+   "gear": {
+    "kind": "tricycle",
+    "spats": false,
+    "wheel_d": 36,
+    "wire_d": 2.5,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "sunburst",
+    "c1": "#f7f3e8",
+    "c2": "#1f8a70",
+    "c3": "#24324a"
+   }
+  },
+  "def": {
+   "version": 1,
+   "type": "classic",
+   "name": "Canard 1 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1000,
+    "root_chord": 227,
+    "tip_chord": 118,
+    "sweep": 202,
+    "dihedral": 0,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 550,
+    "z": -1,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 6
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.76,
+     "start": 0.6,
+     "end": 0.85,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "raked",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": false,
+    "airfoil": "naca:0009",
+    "span": 360,
+    "root_chord": 110,
+    "tip_chord": 80,
+    "sweep": 15,
+    "dihedral": 0,
+    "x": 640,
+    "z": 10,
+    "structure": {
+     "mode": "solid",
+     "wall": 0.8,
+     "rib_spacing": 60,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 215,
+    "root_chord": 161,
+    "tip_chord": 74,
+    "sweep": 167,
+    "x": 674,
+    "z": 1,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 60,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 840,
+    "width": 82,
+    "height": 95,
+    "nose": 252,
+    "tail_w": 21,
+    "tail_h": 29,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "16x19",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "sport",
+    "canopy": {
+     "on": true,
+     "kind": "bubble",
+     "hatch": true,
+     "x0": 227,
+     "len": 226,
+     "w": 61,
+     "h": 29
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     167,
+     333
+    ],
+    "htail": [],
+    "vtail": [],
+    "fuselage": [
+     210,
+     420,
+     630
+    ],
+    "pod": [],
+    "wing2": []
+   },
+   "mass": {
+    "target_g": 1090,
+    "battery_g": 191,
+    "battery_len": 119,
+    "motor_g": 71,
+    "servo_g": 14.5,
+    "rx_esc_g": 33
+   },
+   "assist": {
+    "type": "canard",
+    "v": 2,
+    "span": 1000,
+    "pos": "low",
+    "form": "swept",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "pusher",
+    "prop_d": 216,
+    "motor_d": 28,
+    "motor_len": 30
+   },
+   "tail": {
+    "type": "none",
+    "vangle": 38,
+    "fins": 2,
+    "fin_y": 290,
+    "cant": 0,
+    "ventral": 0
+   },
+   "wing2": {
+    "on": true,
+    "role": "canard",
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 338,
+    "root_chord": 70,
+    "tip_chord": 53,
+    "sweep": 24,
+    "dihedral": 0,
+    "twist": 0,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 3
+     }
+    ],
+    "shape": "trap",
+    "ell_ref": 0.3,
+    "tip": "round",
+    "ailerons": {
+     "on": false,
+     "hinge": 0.76,
+     "start": 0.6,
+     "end": 0.85,
+     "gap": 0.8
+    },
+    "incidence": 2,
+    "x": 54,
+    "z": 4,
+    "panels": [],
+    "controls": [
+     {
+      "id": "e1",
+      "type": "elevator",
+      "start": 0.251,
+      "end": 0.889,
+      "hinge": 0.7,
+      "gap": 0.8
+     }
+    ]
+   },
+   "gear": {
+    "kind": "tricycle",
+    "spats": false,
+    "wheel_d": 48,
+    "wire_d": 3,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "sunburst",
+    "c1": "#f7f3e8",
+    "c2": "#1f8a70",
+    "c3": "#24324a"
+   }
+  },
+  "max": {
+   "version": 1,
+   "type": "classic",
+   "name": "Canard 1,4 m",
+   "wing": {
+    "airfoil": "naca2412-il",
+    "tip_airfoil": null,
+    "span": 1400,
+    "root_chord": 318,
+    "tip_chord": 165,
+    "sweep": 283,
+    "dihedral": 0,
+    "twist": -1.5,
+    "twist_auto": false,
+    "x": 771,
+    "z": -2,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 8
+     },
+     {
+      "pos": 0.55,
+      "d": 5,
+      "end": 0.81
+     }
+    ],
+    "ailerons": {
+     "on": true,
+     "hinge": 0.76,
+     "start": 0.6,
+     "end": 0.85,
+     "gap": 0.8
+    },
+    "kink": {
+     "on": false,
+     "y": 90,
+     "chord": 205,
+     "sweep": 30
+    },
+    "joiner": {
+     "on": true,
+     "pos": 0.45,
+     "d": 6,
+     "len": 200
+    },
+    "elevons": {
+     "on": true,
+     "hinge": 0.78,
+     "chord_mm": null,
+     "start": 0.17,
+     "end": 0.96,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "raked",
+    "ell_ref": 0.3
+   },
+   "htail": {
+    "on": false,
+    "airfoil": "naca:0009",
+    "span": 360,
+    "root_chord": 110,
+    "tip_chord": 80,
+    "sweep": 15,
+    "dihedral": 0,
+    "x": 640,
+    "z": 10,
+    "structure": {
+     "mode": "solid",
+     "wall": 0.8,
+     "rib_spacing": 60,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [],
+    "elevator": {
+     "on": true,
+     "hinge": 0.7,
+     "gap": 0.8
+    },
+    "shape": "trap",
+    "tip": "round"
+   },
+   "vtail": {
+    "on": true,
+    "airfoil": "naca:0009",
+    "height": 302,
+    "root_chord": 225,
+    "tip_chord": 104,
+    "sweep": 234,
+    "x": 944,
+    "z": 1,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 60,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "rudder": {
+     "on": true,
+     "hinge": 0.68,
+     "gap": 0.8
+    }
+   },
+   "fuselage": {
+    "on": true,
+    "length": 1175,
+    "width": 115,
+    "height": 133,
+    "nose": 353,
+    "tail_w": 30,
+    "tail_h": 40,
+    "round": 0.6,
+    "wall": 0.8,
+    "firewall": {
+     "on": true,
+     "pattern": "19x25",
+     "shaft": 8
+    },
+    "hatch": {
+     "on": false,
+     "x0": 40,
+     "len": 120,
+     "side": "top"
+    },
+    "kind": "sport",
+    "canopy": {
+     "on": true,
+     "kind": "bubble",
+     "hatch": true,
+     "x0": 317,
+     "len": 249,
+     "w": 85,
+     "h": 40
+    },
+    "cowl": {
+     "kind": "none"
+    }
+   },
+   "winglets": {
+    "on": true,
+    "airfoil": "naca:0008",
+    "height": 90,
+    "root_chord": 110,
+    "tip_chord": 55,
+    "sweep": 40,
+    "cant": 0,
+    "x_off": null,
+    "structure": {
+     "mode": "solid"
+    }
+   },
+   "pod": {
+    "on": true,
+    "x": 10,
+    "length": 190,
+    "width": 60,
+    "height": 38,
+    "z": null,
+    "round": 0.7,
+    "wall": 1
+   },
+   "motor": {
+    "mount": "pusher",
+    "prop_d": 127,
+    "len": 32,
+    "x_frac": 0.75,
+    "pattern": "16x19",
+    "shaft": 8
+   },
+   "tailless": {
+    "static_margin": 0.1,
+    "cl_design": 0.2
+   },
+   "print": {
+    "bed": [
+     220,
+     220,
+     250
+    ],
+    "joint": "tenon",
+    "clear": 0.2,
+    "tenon_len": 12,
+    "pin_d": 3,
+    "material": "lwpla",
+    "fit_diagonal": true,
+    "cg_mark": true,
+    "fit": 2
+   },
+   "cuts": {
+    "wing": [
+     233,
+     467
+    ],
+    "htail": [],
+    "vtail": [
+     151
+    ],
+    "fuselage": [
+     235,
+     470,
+     705,
+     940
+    ],
+    "pod": [],
+    "wing2": []
+   },
+   "mass": {
+    "target_g": 2070,
+    "battery_g": 342,
+    "battery_len": 171,
+    "motor_g": 123,
+    "servo_g": 14.5,
+    "rx_esc_g": 54
+   },
+   "assist": {
+    "type": "canard",
+    "v": 2,
+    "span": 1400,
+    "pos": "low",
+    "form": "swept",
+    "auto": {
+     "wing": true,
+     "wing2": true,
+     "htail": true,
+     "vtail": true,
+     "fuselage": true,
+     "power": true,
+     "gear": true,
+     "cg": true,
+     "mass": true,
+     "cuts": true
+    }
+   },
+   "engines": {
+    "layout": "pusher",
+    "prop_d": 292,
+    "motor_d": 35,
+    "motor_len": 38
+   },
+   "tail": {
+    "type": "none",
+    "vangle": 38,
+    "fins": 2,
+    "fin_y": 406,
+    "cant": 0,
+    "ventral": 0
+   },
+   "wing2": {
+    "on": true,
+    "role": "canard",
+    "airfoil": "clarky-il",
+    "tip_airfoil": null,
+    "span": 472,
+    "root_chord": 98,
+    "tip_chord": 74,
+    "sweep": 34,
+    "dihedral": 0,
+    "twist": 0,
+    "structure": {
+     "mode": "shell",
+     "wall": 0.8,
+     "rib_spacing": 70,
+     "rib_t": 0.8,
+     "rib_stations": null
+    },
+    "spars": [
+     {
+      "pos": 0.28,
+      "d": 4
+     }
+    ],
+    "shape": "trap",
+    "ell_ref": 0.3,
+    "tip": "round",
+    "ailerons": {
+     "on": false,
+     "hinge": 0.76,
+     "start": 0.6,
+     "end": 0.85,
+     "gap": 0.8
+    },
+    "incidence": 2,
+    "x": 73,
+    "z": 5,
+    "panels": [],
+    "controls": [
+     {
+      "id": "e1",
+      "type": "elevator",
+      "start": 0.24,
+      "end": 0.889,
+      "hinge": 0.7,
+      "gap": 0.8
+     }
+    ]
+   },
+   "gear": {
+    "kind": "tricycle",
+    "spats": false,
+    "wheel_d": 67,
+    "wire_d": 4,
+    "track": 0.2,
+    "main_x": null,
+    "h": null
+   },
+   "paint": {
+    "scheme": "sunburst",
+    "c1": "#f7f3e8",
+    "c2": "#1f8a70",
+    "c3": "#24324a"
+   }
+  }
+ }
+}

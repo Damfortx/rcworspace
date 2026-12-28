@@ -1,0 +1,210 @@
+/* Taller de aviones RC — Avanzado (sin .simple): lo nuevo del rediseño. De E2. Va el último; las piezas comunes (.u-…) y la barra están en look.css.
+   1 columna de pasos y paneles · 2 secciones y campos · 3 editores y listas · 4 iconos sobre el avión · 5 piezas, equilibrio y datos · 6 menú y tarjetas de una pieza · 7 partes · 8 teléfono */
+
+html.simple :is(#vtop,#vside,#v-tel,#vtel,#v-amount,#rail,#m-partes){display:none!important}
+
+html:not(.simple) :is(.u-b,.u-ib,.u-mi)[hidden]{display:none!important}
+/* ================================================================ 1 · columna de pasos y paneles */
+html:not(.simple) :is(#left,#right){font:15px/1.4 system-ui,"Noto Sans","Segoe UI",Roboto,sans-serif;background:var(--mat)}
+html:not(.simple) #left:not(.pfloat){border-right:1px solid var(--linea)}html:not(.simple) #right:not(.pfloat){border-left:1px solid var(--linea)}
+@media(min-width:821px) and (min-height:501px),(min-width:1001px){
+ html:not(.simple) #left{padding-left:78px}
+ html:not(.simple) #left>#rail{position:absolute;left:0;top:0;bottom:0;width:78px;box-sizing:border-box;flex-direction:column;align-items:stretch;padding:8px 6px;border-right:1px solid var(--linea);overflow:hidden auto}
+ #rail .tel,html:not(.simple) #v-tel,html:not(.simple) #vtel{display:none!important}
+ html:not(.simple) .pnl.pfold:not(.pfloat)>#rail{display:flex!important;border-right:0}html:not(.simple) #left.pfold:not(.pfloat)>.ptab{display:none!important}
+ html:not(.simple) #left.pfold{padding-left:0}html:not(.simple) #left.pfold:not(.pfloat)>.pgrip{display:none!important}
+ body.radio-on{grid-template-columns:430px minmax(0,1fr) 0!important}html.simple body.radio-on{grid-template-columns:352px minmax(0,1fr) 0!important}
+}
+@media(max-width:1100px) and (min-width:821px){html:not(.simple) body.radio-on{grid-template-columns:396px minmax(0,1fr) 0!important}}
+#rail{display:flex;gap:2px;background:var(--mat);scrollbar-width:none}#rail::-webkit-scrollbar{display:none}
+#rail #steps{display:contents}
+#rail button{flex:none;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;box-sizing:border-box;min-width:0;min-height:52px;margin:0;padding:6px 2px 5px;border:0;border-radius:var(--r0);background:none;color:var(--soft);font:500 12.5px/1.1 system-ui,"Noto Sans","Segoe UI",Roboto,sans-serif}
+#rail button[hidden]{display:none}#rail button:hover{background:#ffffff14;color:var(--say)}#rail button .t{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#rail :is(#steps button,button).on{background:var(--foam);color:var(--ink)}#rail.off-step #steps button.on{background:none;color:var(--soft)}
+#rail .u-vr{width:auto;height:1px;margin:5px 8px}#rail>.grow{flex:1}#rail .don,#rail .don:hover{color:var(--give)}
+html:not(.simple) #m-tabs>button,html:not(.simple) #foot #cm-bar,html:not(.simple) :is(#shop-open,#step-nav #cm-step){display:none!important}      /* ya están en la columna */
+
+html:not(.simple) .phead{flex:none;min-height:0;padding:9px 8px 7px 14px!important;gap:2px;border:0;color:var(--say);font:inherit}
+html:not(.simple) .phead .pt{margin:0;color:var(--say);font:900 22px/1.15 var(--d);white-space:normal;overflow:visible}
+html:not(.simple) .phead .pbtn{min-width:32px;height:32px;padding:0 4px;border:0;background:none;color:var(--soft)}html:not(.simple) .phead .pbtn:hover{background:#ffffff1a;color:var(--say)}.phead .pbtn .ic{width:21px;height:21px}
+.pnl.pfloat>.phead{background:var(--mat2)}.pnl.pfloat{border-color:var(--edge2);border-radius:12px;box-shadow:0 16px 44px #000c}
+#right .pbtn[data-pact=fold] .ic,#right>.ptab .ic{transform:scaleX(-1)}
+.ptab.u-ib{display:none}.pnl.pfold:not(.pfloat)>.ptab{align-items:flex-start;padding:10px 0;background:var(--mat);color:var(--say)}
+html:not(.simple) #left #step-nav{padding:6px 8px;border-top:1px solid var(--linea);background:var(--mat)}#step-nav button[hidden]{display:none}#step-nav :is(#s-next,#s-down){margin-left:auto}@media(min-width:821px) and (min-height:501px),(min-width:1001px){#step-nav #s-down{display:none}}#step-nav .u-t .ic{color:var(--soft)}#step-nav #s-down{min-height:44px;padding:0 16px}
+html:not(.simple) body.radio-on #left>.phead{display:none!important}html:not(.simple) body:not(.radio-on) #radio-open{display:none}
+html:not(.simple) #radio-open{margin:8px 10px 4px;background:var(--mat2);border:0;min-height:50px}
+
+/* la línea de estado: sobre el avión, un momento */
+html:not(.simple) #foot{position:fixed;z-index:44;left:calc(var(--lw,378px) + 12px);right:calc(var(--rw,272px) + 12px);bottom:calc(var(--pb,80px) + 22px);display:flex;justify-content:center;width:auto;min-height:0;margin:0;padding:0;border:0;background:none;pointer-events:none;opacity:0;visibility:hidden;transition:opacity .18s,visibility .18s}
+html:not(.simple) #foot.on{opacity:1;visibility:visible}#foot .grow{display:none}
+html:not(.simple) #status{max-width:min(560px,100%);padding:9px 14px;border-radius:12px;background:var(--mat3);color:var(--say);font-size:14px;line-height:1.35;white-space:normal;box-shadow:0 5px 20px #0006}html:not(.simple) #status.err{background:#4a2723;color:#ffd3cd}
+body:is(.fold-on,.trace-on,.radio-on) #foot,html.sh-on #foot{display:none!important}
+
+html:not(.simple) ::placeholder{color:var(--soft);opacity:1}
+/* ================================================================ 2 · secciones y campos */
+html:not(.simple) #step-body{padding:0 14px 16px;scrollbar-width:thin;scrollbar-color:var(--linea) transparent}
+html:not(.simple) :is(#step-body,#balance-lab) .sec{margin:0;border:0;border-top:1px solid var(--linea);border-radius:0;background:none}
+html:not(.simple) :is(#step-body,#balance-lab) .sec>summary{gap:8px;min-height:44px;padding:0;border:0;border-radius:4px;background:none;font-weight:600;color:var(--say)}
+html:not(.simple) .sec>summary::after,.calcs>summary::after{content:none!important}
+.sec>summary>span:first-child{flex:0 1 auto;min-width:0}.sec>summary>small{flex:0 0 auto;margin-left:auto;max-width:50%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;text-align:right;font-size:14px;font-weight:400;color:var(--soft)}.sec>summary>.ic{margin-left:auto;color:var(--soft);transition:transform .15s}.sec>summary>small+.ic,.sec>summary>.as-sum+.ic{margin-left:0}
+.sec:not([open])>summary>.ic,.calcs:not([open])>summary>.ic{transform:rotate(-90deg)}.sec>summary:hover>.ic{color:var(--say)}
+html:not(.simple) :is(#step-body,#balance-lab) .sec .body{padding:0 0 16px}
+html:not(.simple) #step-body .u-b{white-space:normal;line-height:1.2}html:not(.simple) #step-body .fld{margin:0 0 12px}html:not(.simple) #step-body .fld:last-child{margin-bottom:0}
+html:not(.simple) .fl{min-height:30px;margin-bottom:2px}html:not(.simple) .fl label{font-size:15px}
+.nv{gap:5px}.nv input,.crow input{width:72px;min-height:30px;padding:0 7px;border:1px solid var(--linea);border-radius:var(--r0);background:var(--mat2);color:var(--say);font-size:15px;text-align:right;-moz-appearance:textfield;appearance:textfield}.nv input::-webkit-inner-spin-button,.crow input::-webkit-inner-spin-button{display:none}
+.nv i,.crow i{max-width:78px;font-size:13px;line-height:1.1;color:var(--soft)}.nv i:empty{display:none}
+html:not(.simple) :is(#left,#right,.pcard) select{min-height:36px;padding:0 10px;border:1px solid var(--linea);border-radius:var(--r0);background:var(--mat2);color:var(--say);font-size:15px}
+html:not(.simple) :is(#left,.pcard) .seg:not(.structsel,.ctypes){display:flex;flex-wrap:wrap;gap:2px;padding:3px;border-radius:10px;background:var(--mat2)}
+html:not(.simple) :is(#left,.pcard) .seg:not(.structsel,.ctypes) button{flex:1 1 auto;min-width:0;min-height:30px;margin:0;padding:0 8px;border:0;border-radius:7px;background:none;color:var(--soft);font-size:15px}
+html:not(.simple) :is(#left,.pcard) .seg:not(.structsel,.ctypes) button:hover{color:var(--say)}html:not(.simple) :is(#left,.pcard) .seg:not(.structsel,.ctypes) button.on{background:var(--foam);color:var(--ink)}
+html:not(.simple) :is(#left,#right) :is(.help,.sd,.u-leg){font-size:13.5px;line-height:1.4;color:var(--soft)}.help.ok{color:var(--ok)!important}.help.wr{color:#ffd9bf!important}
+html:not(.simple) #left .btnrow{gap:8px;margin:0 0 12px}html:not(.simple) #left .btnrow:last-child{margin-bottom:0}#left .btnrow .u-b{flex:1 1 auto;padding:0 8px}
+html:not(.simple) #left .sec .body>.u-b.u-w+.u-b.u-w{margin-top:8px}
+html:not(.simple) #step-body>.btnrow,.wtabs{margin:2px 0 12px}
+.wtabs{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}.wtabs .u-seg{flex-wrap:wrap}
+.wtabs button,.wtabs button.on{border-radius:7px}.wtabs .add{padding:0 4px;font-size:15px;border:0;color:var(--say);background:none}
+/* puesto a mano: un icono al lado del número; tocarlo lo devuelve al cálculo */
+.as-man-b{min-width:28px!important;height:28px;min-height:28px!important;padding:0!important;color:var(--claro)!important}.as-man-b .ic{width:19px;height:19px}
+.as-sum{margin:0;display:inline-flex}
+html:not(.simple) .calcs{margin:12px 0 4px;border:0;border-top:1px solid var(--linea);border-radius:0;background:none}.calcs>summary{align-items:center;min-height:44px;padding:0;font-size:15px;font-weight:600}.calcs>summary>span{flex:1}.calcs[open]>summary{border:0}.calcs>summary>.ic{color:var(--soft);transition:transform .15s}
+.cx-cbody{padding:0}.cx-crow{padding:9px 0;border-color:var(--linea)}.cx-chead{font-size:14px;gap:8px}.cx-crow .cx-cl{font-size:13px;text-transform:none;letter-spacing:0;color:var(--soft)}.cx-crow .cx-ct{font-size:15px;font-weight:600}.cx-crow .cx-cv{font-size:14px}.cx-crow p{font-size:13.5px;color:var(--soft)}.cx-crow.cx-cman .cx-ct{color:var(--say)}.cx-crow .cx-crec{color:var(--claro)}.cx-cmuted{font-size:14px}.cx-cbtns .u-b{white-space:normal;padding:6px 12px}
+
+/* ================================================================ 3 · editores y listas del panel */
+.ptbtn,html:not(.simple) .afbtn{margin:0 0 8px;border:0;background:var(--mat2)}html:not(.simple) .afbtn{margin:0}.ptbtn .psil,.afbtn .afsvg{flex:none;width:78px;height:34px;background:none}.ptbtn b,.afbtn b{display:block;font-weight:600;overflow:hidden;text-overflow:ellipsis}.u-tj>.ic{color:var(--soft)}
+html:not(.simple) .ptbtn+.btnrow{margin-bottom:12px}
+.afbtn .afsvg path{fill:var(--mat3);stroke:var(--soft)}.afbtn .afsvg .chord{stroke:none}
+html:not(.simple) :is(.pfsvg,.spsvg,.rbsvg,.ctrlplan,.fdiag){background:#0b1420;border-radius:var(--r0)}.pfsvg .pfbg{fill:#0b1420}
+.pfsvg .pfw,.fxb{fill:var(--mat3);stroke:var(--soft)}.pfsvg text{pointer-events:none}.pfsvg .pfl{font-size:10.5px;fill:var(--soft)}.pfsvg .pfcgt{font-size:10.5px}
+.dragh{display:block;margin:10px 0 0!important;font-size:13.5px;color:var(--soft)}.pfbar{gap:8px;margin:0}.pfbar .u-b{flex:1 1 auto}.pfbar .u-seg{flex:1 1 100%}.pfbar .u-seg button{flex:1 1 auto;padding:0 6px}
+.speditor,.ribeditor,html .ctrls{padding:0;border-radius:0;background:none}.fxs{background:var(--mat2);font-size:13.5px}
+html .sprow{padding:4px 0;background:none;font-size:14px;border-radius:0}html .sprow .spn{background:var(--mat3);color:var(--say);width:22px;height:22px}html .sprow :is(input,select){min-height:30px;border:1px solid var(--linea);background:var(--mat2);font-size:14px}
+html:not(.simple) .sprow select.spk{width:auto;max-width:96px;min-height:30px;padding:0 4px;font-size:14px}
+.spw,.fwl.y,.fwl.r{padding:8px 10px;border-radius:var(--r0);background:#ff9d5c1f;color:#ffd9bf;font-size:13.5px}.fwl.r{background:#ff7d6e1f;color:#ffd3cd}.fwl.g{padding:0;background:none;color:var(--ok);font-size:13.5px}.fwl.i{background:var(--mat2);color:var(--say);font-size:13.5px}
+.twl{padding:10px 12px;background:var(--mat2);border-radius:var(--r0);font-size:14px}.twl .u-b{margin-top:8px}.bal{font-size:14px;border:0;border-radius:var(--r0)}.bal.ok{background:var(--mat2)}.bal.warn{background:#ff9d5c1f;color:#ffd9bf}.balhead{display:flex;align-items:center;gap:8px;font-weight:600}
+.rbinfo{margin:6px 0 10px;font-size:13.5px}html .caddl{margin:12px 0 8px;font-size:14px}html .cadd button{font-size:14px;padding:0 6px}
+html .ccard{border:0;border-radius:var(--r0);background:var(--mat2)}html .ccard>summary{min-height:42px;padding:0 4px 0 12px;font-size:15px}html .ccard>summary::before{content:none!important}html .ccard .ccsw{width:10px;height:24px}html .ccard .ccr{font-size:13.5px;color:var(--soft)}html .ccb{padding:4px 12px 12px}html .ccard .cst{font-size:12.5px}
+html .seg.ctypes{display:grid;grid-template-columns:repeat(auto-fit,minmax(92px,1fr));gap:4px}html .ctypes button,html .ctypes button:first-child,html .ctypes button:last-child{min-height:32px;border:0;font-size:14px;background:var(--mat3);color:var(--say)}html .ctypes button.on{background:var(--foam);color:var(--ink)}
+html .cserv{border-top:1px solid var(--linea);padding-top:10px}
+html:not(.simple) .structsel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px}html:not(.simple) #view .structsel button,html:not(.simple) .structsel button{border:0;border-radius:var(--r0);margin:0;padding:7px 1px 6px;background:var(--mat2);color:var(--say);font-size:12px}html:not(.simple) .structsel button.on{background:var(--foam);color:var(--ink)}html .structsel .sicon{max-width:100%}html .structsel button.on .sicon :is(.sfill,.sskin){fill:#5d6a77;stroke:#2a3038}html .structsel button.on .srib{stroke:#17653a}html .structsel button.on .sspar{stroke:#1257cf}html .structsel button.on .sedge{stroke:#2a3038}
+html .structfld .fl .u-ib{min-width:32px;height:32px}
+.cutk{margin:0 0 6px;padding:0;background:none}.cutk .ch{margin:0;min-height:36px}.cutk .ch b{font-weight:600}.cutk .ch .muted{font-size:13.5px;color:var(--soft)}.crow{margin:0;padding-left:12px}.crow i{max-width:none}
+.jbox{padding:8px 0;background:none}.jsvg{background:#0b1420;border-radius:var(--r0)}.jsvg .pa{fill:#8dbbff}.jsvg .pb{fill:#7fd08a}.jsvg text{font-size:11px}
+.pi{min-height:34px;font-size:14px;border-radius:var(--r0)}.pi .swc{width:10px;height:22px}.pi .pd,.pi .pm{font-size:12.5px;color:var(--soft)}.pi .pf{display:inline-flex;align-items:center;gap:4px;font-size:12.5px}.pi.sel{background:var(--mat3);box-shadow:inset 3px 0 0 var(--claro)}.pi.bad .pf,.pi.bad .pn{color:var(--bad)}
+.sum{padding:0;background:none!important;font-size:14px;font-weight:500}.sum.ok{color:var(--ok)}.sum.bad{color:var(--bad)}.genbox{background:var(--mat2);font-size:14px}.warns{display:grid;gap:8px}
+.typeask{display:grid;gap:8px;margin:4px 0 14px;padding:14px;border:1px solid var(--edge2);border-radius:var(--r1);background:var(--mat2)}.typeask b{font:900 18px/1.2 var(--d)}.typeask p{margin:0;font-size:14px;color:var(--soft)}.typeask .u-b{white-space:normal;padding:6px 10px}
+.psample{display:flex;gap:10px;margin:2px 0 12px}.psample button{width:34px;height:34px;padding:0;border:3px solid var(--mat);border-radius:50%;background:var(--paint);outline:2px solid transparent}.psample button:hover{outline-color:var(--edge2)}.psample button[aria-pressed=true]{outline-color:var(--foam)}
+.pgrid.paint.in{gap:8px}.pgrid.paint.in .pcd{border:2px solid transparent;background:var(--mat2)}.pgrid.paint.in .pcd.on{border-color:var(--foam)}.pgrid.paint.in .pcd b{font-size:12.5px}.ppal{gap:8px}.ppal button{height:30px;border:2px solid transparent;border-radius:9px}.ppal button.on{border-color:var(--foam)}.pown input{width:36px;height:30px;background:var(--mat2);border:1px solid var(--linea)}
+.span-rule{display:block;padding:0!important;margin:0 0 12px!important;border:0!important;background:none!important}.span-rule output{color:var(--soft)!important;font-size:13.5px!important}
+.buy{padding-left:18px;font-size:14px}
+
+/* ================================================================ 4 · iconos sobre el avión */
+html:not(.simple) #vtop{left:12px;top:12px;flex-wrap:wrap;max-width:calc(100% - 24px);box-sizing:border-box}#vbar,#vmodes{display:flex;gap:2px;flex-wrap:wrap;max-width:none;overflow:visible;filter:none}#vtop .u-vr{margin:5px 4px;height:auto}
+html:not(.simple) #vside{left:12px;top:calc(var(--vt,44px) + 20px)}.u-flota .u-ib:not([aria-pressed=true]) .n{display:none}#vside .u-ib.on{background:#8dbbff33;color:var(--claro)}#vside #stage{position:static;border:0;background:none;color:inherit}
+#view .u-flota .u-ib.on:not(.u-tg){background:var(--foam);color:var(--ink)}
+#v-amount{left:60px;top:calc(var(--vt,44px) + 62px);align-items:center;gap:8px;padding:6px 12px;color:var(--soft)}#v-amount[hidden]{display:none!important}#v-amount input{width:150px}
+html:not(.simple) #foam-inside{border:0}html:not(.simple) #foam-inside:not(.on){background:none}html:not(.simple) body:is(.foam,.balsa) #foam-inside{display:inline-flex}
+body:is(.foam,.balsa) :is(#v-amount,#vmodes [data-mode]){display:none!important}body:is(.foam,.balsa) #vmodes#vmodes#vmodes{display:flex!important}
+html:not(.simple) #view:not(.leg-on) #foam-leg{display:none}@media(min-width:821px) and (min-height:501px),(min-width:1001px){html:not(.simple) #view #wg-dock:not(.min){left:62px;top:calc(var(--vt,44px) + 20px)}html:not(.simple) body.foam:not(.wg-on) #view#view:not(.plans-on) :is(.trace-open,.fold-open){left:62px!important;right:auto!important;top:64px!important;bottom:auto!important;min-width:204px;justify-content:flex-start;min-height:44px;padding:6px 14px}html:not(.simple) body.foam:not(.wg-on) #view#view:not(.plans-on) .fold-open{top:116px!important}html:not(.simple) body.foam:not(.wg-on) #view#view #foam-leg{top:170px}}
+@media(min-width:821px) and (max-width:1239px) and (min-height:501px),(min-width:1001px) and (max-width:1239px){html:not(.simple) body.foam:not(.wg-on) #view#view:not(.plans-on) .trace-open{top:calc(var(--vt,44px) + 82px)!important}html:not(.simple) body.foam:not(.wg-on) #view#view:not(.plans-on) .fold-open{top:calc(var(--vt,44px) + 132px)!important}html:not(.simple) body.foam:not(.wg-on) #view#view #foam-leg{top:calc(var(--vt,44px) + 186px)}}      /* ventana estrecha: debajo de «¿Va a volar bien?», que los tapaba */
+html:not(.simple) #foam-leg{left:62px;top:64px;max-width:min(300px,calc(100% - 76px))!important;max-height:none!important;padding:10px 14px;border:0;border-radius:12px;background:#0f1a27f2;font-size:14px;overflow:visible}html:not(.simple) #view#view #foam-leg{bottom:auto!important}.foamleg .flh{font-size:14px;text-transform:none;letter-spacing:0;color:var(--say)}
+#view.plans-on :is(#vtop,#vside,#v-tel,#vtel,#v-amount){display:none!important}
+.vlb{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px;font-size:15px}.vlhint{font-size:13.5px;color:var(--soft);padding-bottom:9px;margin-bottom:6px;border-color:var(--linea)}.vlhint{min-width:0}.vli{white-space:normal;line-height:1.2;min-height:36px;gap:9px}.vli input{width:18px;height:18px;accent-color:var(--claro)}.vli i{width:12px;height:12px}
+.howl{list-style:none;margin:0;padding:0}.howl li{display:grid;grid-template-columns:24px auto minmax(0,1fr);gap:12px;align-items:center;min-height:42px}.howl .ic{color:var(--soft)}.howl b{font-weight:500}.howl span{color:var(--soft);text-align:right;font-size:14px}
+/* paneles de la vista: sección, capas, cama; aviso de cortar; ficha y globo de una pieza */
+html:not(.simple) :is(.vpanel,.vcard){border:1px solid var(--linea);border-radius:14px;background:var(--mat);backdrop-filter:none;font-size:14px;box-shadow:0 14px 44px #0008}
+.vpanel{right:12px;bottom:12px;padding:12px 14px}#view.parts-on .vpanel{bottom:104px}.vph{margin-bottom:8px}.vph b{font:900 18px/1.2 var(--d)}.vph .muted{font-size:13.5px;color:var(--soft)}.vval{font-size:14px}.vnote{padding:0;margin-top:10px;background:none;color:var(--soft);font-size:13.5px}.vnote button{margin-top:8px}
+#view .vpanel .u-seg button[aria-pressed=true]{background:var(--foam);color:var(--ink)}
+@media(min-width:901px){html:not(.simple) #view[data-vmode=bed] .vpanel{width:264px}#view[data-vmode=bed] .vpanel .vval{font-size:13px}.vpanel .bedpz-b button{padding:4px 6px}
+ /* Cama: el mando de capas, de pie como en un laminador (arriba, enteras; al bajar, se cortan), encima del panel. Con la tarjeta de datos abierta no cabe: vuelve al panel */
+ html:not(.simple) #view[data-vmode=bed]:not(:has(.vcard:not([hidden]))) .vpanel .vrow{--alto:clamp(150px,calc(100dvh - 470px),320px);position:absolute;right:0;bottom:calc(100% + 10px);width:46px;height:var(--alto);margin:0;background:inherit;border:inherit;border-radius:inherit;box-shadow:inherit}
+ html:not(.simple) #view[data-vmode=bed]:not(:has(.vcard:not([hidden]))) .vpanel .vrow input{position:absolute;left:50%;top:50%;flex:none;width:calc(var(--alto) - 26px);height:44px;transform:translate(-50%,-50%) rotate(-90deg);touch-action:none}
+}      /* (así no se pisa con «Cambiar partes») */
+.vpanel .u-seg{margin:0}html:not(.simple) .vcard{top:calc(var(--vt,44px) + 20px);right:12px;width:292px;padding:12px 14px 14px;max-height:calc(100% - 76px - var(--vpanel-h,0px))}html:not(.simple) #view.parts-on .vcard{max-height:calc(100% - 180px - var(--vpanel-h,0px))}
+.vch b{font:900 18px/1.2 var(--d);white-space:normal}.vch .sw{width:12px;height:22px;border-radius:4px}.vcs{margin:0 0 8px 19px;font-size:13px;color:var(--soft)}.kv2>span{font-size:13.5px;color:var(--soft)}.kv2>b{font-size:14px}.kv2{row-gap:5px}.kv2 .u-lab{font-size:13.5px}.vsub{margin:12px 0 4px;font-size:14px;font-weight:600;text-transform:none;letter-spacing:0;color:var(--say)}.vcard ul{font-size:13.5px}.vcard .help{font-size:13.5px;color:var(--soft)}.vnotes,.vwarn{display:grid;gap:8px;margin-top:10px}
+.vbtns{gap:6px;margin-top:12px}.vbtns .u-b{padding:0 8px;font-size:14px;gap:6px}.vbtns .u-b.on{background:var(--foam);color:var(--ink)}
+#cut-banner{top:calc(var(--vt,44px) + 20px);display:flex;align-items:center;gap:10px;max-width:min(560px,calc(100% - 140px));padding:8px 10px 8px 14px;border:0;border-radius:12px;background:var(--mat3);font-size:14px;line-height:1.35}#cut-banner[hidden]{display:none}#cut-banner button{margin:0}#cut-banner .ic{color:var(--claro)}
+#af-chip{top:calc(var(--vt,44px) + 20px);left:62px;border:0;border-radius:10px;background:#0f1a27db;font-size:13.5px;color:var(--soft)}.vchip{top:calc(var(--vt,44px) + 20px);left:62px;border:0;border-radius:12px;background:#0f1a27f2;font-size:14px;padding:4px 6px 4px 14px}
+.vtip,.tip,.ftip{border:0!important;border-radius:9px;background:var(--mat3)!important;font-size:14px;padding:6px 11px}.vtip small,.ftip small{font-size:12.5px;color:var(--soft)}.tip.bad{color:#ffd3cd}
+.lbl{font-size:12.5px;padding:3px 9px;border:0!important;background:#0f1a27e6}.lbl.jlbl,.lbl.bedlbl{font-size:12px}.lbl .ic{display:inline-block;width:14px;height:14px;vertical-align:-2px}#view .lbl.np{margin:-14px 0 0 -98px}@media(max-width:820px),(max-height:500px) and (max-width:1000px){#view:has(.lbl.battery) .lbl.mac{display:none!important}}@media(max-width:380px){html:not(.simple) .lbl.cg{margin-left:-64px}}
+html:not(.simple) #view .part-tools{border:1px solid var(--linea);border-radius:14px;background:var(--mat);backdrop-filter:none;font-size:14px}.part-tools header span,.part-tools summary{font-size:13px;color:var(--soft)}.part-tools header b{font:900 18px/1.2 var(--d)}html:not(.simple) #view .part-tools div button{border:1px solid var(--edge2);background:none;color:var(--say);font-size:14px;padding:0 8px}#view .part-tools div button:hover{border-color:var(--say);background:var(--mat2)}
+body.stage :is(#vside,#vtel) #stage{padding:0 10px;background:var(--foam);color:var(--ink)}
+
+/* ================================================================ 5 · piezas, equilibrio y datos */
+html:not(.simple) #inspect-tabs{margin:0;flex:1;min-width:0}html:not(.simple) #right .phead{padding-left:10px!important}html:not(.simple) #inspect-tabs button{flex:1 1 auto;min-height:32px;padding:0 5px;border-radius:7px;font-size:14px;font-weight:500;color:var(--soft)}html:not(.simple) #inspect-tabs button.on{background:var(--foam);color:var(--ink)}html:not(.simple) #right .phead .pbtn{min-width:28px;padding:0 2px}
+html:not(.simple) #right .phead .pt,html:not(.simple) #right .pgrow{display:none}
+.overview{display:flex;align-items:center;gap:12px;margin:4px 14px 10px;padding:0;border:0;border-radius:0;background:none}.overview>div:first-child{flex:0 0 62px}.overview svg{height:48px;filter:none}.overview>div:last-child{flex:1}.overview strong{font:900 26px/1 var(--d)}#assembly .overview small{display:block;margin:3px 0 0;font-size:13.5px;color:var(--soft)}
+#assembly .filter{gap:4px;padding:0 10px 8px 14px}.filter label{position:relative;flex:1;min-width:0}.filter label .ic{position:absolute;left:10px;top:50%;transform:translateY(-50%);color:var(--soft)}.filter input{min-height:36px;padding:0 10px 0 36px;border:1px solid var(--linea);border-radius:var(--r0);background:var(--mat2);font-size:15px}
+#assembly .parts{padding:0 8px 20px 10px;scrollbar-color:var(--linea) transparent}.parts>div:not([hidden]){min-height:48px;padding:2px;border:0;border-radius:var(--r0)}.parts>div:hover{background:var(--mat2)}.parts>div.chosen{background:var(--mat3);border:0}
+.parts .part{font-size:15px;line-height:1.25;color:var(--say)}.parts .part b{font-weight:500}.parts .part canvas{width:58px;height:36px;border:0;background:none}#assembly .parts small{margin:0;font-size:12.5px;color:var(--soft)}.parts .eye{color:var(--soft)}.parts .off .eye{color:var(--warn);text-decoration:none}
+html:not(.simple) .rbody{padding:4px 14px 18px;scrollbar-width:thin;scrollbar-color:var(--linea) transparent}
+#mass-box{margin:0 0 12px;padding:0;background:none}
+.cgcard{margin:0 0 10px;padding:12px 14px;border:0;border-radius:var(--r1);background:var(--mat2)}.cgt{font-size:15px;font-weight:500;color:var(--say)}.cgv{font:900 28px/1.1 var(--d);margin:4px 0}.cgv small{display:block;margin-top:3px;font:400 13.5px system-ui,sans-serif;color:var(--soft)}
+.flplan{margin:0 0 6px;padding:8px;border:0;border-radius:var(--r1);background:#0b1420}.flplan svg{height:150px}.flplan figcaption{font-size:12.5px;color:var(--soft)}
+.dt{display:grid;grid-template-columns:10px minmax(0,1fr) auto;gap:2px 10px;align-items:center;min-height:42px;padding:6px 0;border-top:1px solid var(--linea)}.dts .dt:first-child{border-top:0}.dt .dot{width:9px;height:9px;margin:0;box-shadow:none;background:var(--linea)}.dt .dot.g{background:var(--ok)}.dt .dot.y{background:var(--warn)}.dt .dot.r{background:var(--bad)}.dt>b{font-weight:600;text-align:right;font-variant-numeric:tabular-nums}.dt .sd{grid-column:2/4;color:#ffd9bf!important}.dt .muted{color:var(--soft)}.dt>b small{display:block;font-weight:400;font-size:12.5px;color:var(--soft)}.dtb{margin:0 0 10px 20px}
+#right .avs{display:grid;gap:8px;margin:12px 0}#right .u-ok{margin:12px 0 0}#right .u-leg{margin-top:12px}#right .u-av.info{margin-top:12px}#right .avs .u-av.info{margin-top:0}
+#stats [data-fz]{border:1px solid var(--edge2)!important;border-radius:var(--r0)!important;background:none!important;min-height:36px;font-size:15px!important}
+html:not(.simple) #balance-lab{padding:4px 14px 20px;font-size:15px;scrollbar-color:var(--linea) transparent}#balance-lab .lab-read{position:static;padding:12px 14px;border:0;border-radius:var(--r1);background:#0b1420;font-size:14px;line-height:1.5}.lab-read strong{font:900 24px/1.1 var(--d);color:var(--say)}.lab-read .ok{color:var(--ok)}.lab-read .wy{color:var(--warn)}.lab-read small{color:var(--soft);font-size:13px}.lab-cp{font-size:13.5px;color:var(--soft)}
+.lab-bat{margin:12px 0 4px}.lab-target{margin:4px 0 10px;color:var(--soft);font-size:14px;line-height:1.4}#balance-lab .sec{margin-top:12px}#balance-lab .sec+.sec{margin-top:0}
+.lab-row{grid-template-columns:minmax(0,1fr) 68px 68px;margin-bottom:6px;font-size:14px}.lab-row b{font-weight:500;color:var(--soft)}#balance-lab .lab-row input{min-height:32px;padding:0 6px;border:1px solid var(--linea);border-radius:var(--r0);background:var(--mat2);text-align:right;font-size:14px;-moz-appearance:textfield;appearance:textfield}#balance-lab input::-webkit-inner-spin-button{display:none}
+#balance-lab .fl label{margin:0;display:block;font-size:15px}#balance-lab .nv input{width:76px;padding:0 7px}#balance-lab label.sw{justify-content:flex-start;font-size:15px}.lab-lift{padding:10px 12px!important;margin:8px 0;border:0!important;background:var(--mat2)!important;font-size:13.5px}#balance-lab .u-leg{margin-top:12px;padding-top:12px;border-top:1px solid var(--linea)}
+
+/* ================================================================ 6 · menú y tarjeta de una pieza (ctxmenu.js, props.js) */
+html:not(.simple) .pctx{min-width:284px;max-width:330px;max-height:calc(100dvh - 72px);padding:6px 8px 8px!important;border:1px solid var(--linea);border-radius:14px;background:var(--mat);font-size:15px;box-shadow:0 14px 44px #0000008c;scrollbar-color:var(--linea) transparent}
+html .pctx .ph{align-items:center;padding:6px 2px 6px 8px;margin:0;border:0}html .pctx .ph>div{flex:1;min-width:0}html .pctx .ph .sw{width:10px;height:26px;margin:0;border-radius:4px}html .pctx .ph b{font:900 20px/1.15 var(--d)}html .pctx .ph small{font-size:13px;color:var(--soft)}
+html .pctx .ci{gap:12px;min-height:38px;padding:0 10px;border-radius:var(--r0);font-size:15px}html .pctx .ci:is(:hover,.open):not([disabled]){background:var(--mat2)}html .pctx .ci .i{flex:none;display:grid;place-items:center;width:24px;height:24px;color:var(--soft)}html .pctx .ci .i .ic{width:22px;height:22px;color:inherit}html .pctx .ci .lb,html .pctx .ci.add .lb,html .pctx .ci.on .lb{color:inherit}html .pctx .ci kbd{font:13px system-ui,sans-serif;color:var(--soft)}html .pctx .ci .ck,html .pctx .ci .ar{display:grid;margin:0;color:inherit}html .pctx .ci .ar{color:var(--soft)}
+html .pctx .ci.on{background:var(--foam);color:var(--ink)}html .pctx .ci.on .i{color:inherit}html .pctx .ci.danger,html .pctx .ci.danger .i{color:var(--bad)}html .pctx .ci.danger .lb{color:inherit}
+html .pctx .sub{margin:0 0 4px 22px;padding-left:6px;border-left:2px solid var(--linea)}html .pctx .sub .ci{min-height:36px;padding:0 8px;font-size:14.5px}html .pctx .ci:focus-visible{outline:3px solid var(--claro);outline-offset:-3px}
+html:not(.simple) .pcard{width:312px;border:1px solid var(--linea);border-radius:14px;background:var(--mat);font-size:15px;box-shadow:0 14px 44px #0000008c}html .pcard .pch{align-items:center;padding:8px 8px 4px 14px;border:0}html .pcard .pct b{font:900 20px/1.15 var(--d);white-space:normal}html .pcard .pct small{font-size:13px;color:var(--soft)}html .pcard .pcb{padding:8px 14px 4px}html .pcard .pcf{gap:6px;padding:8px 10px 12px;border-color:var(--linea)}html .pcard .pcf .u-b{font-size:14px;padding:0 9px}html .pcard .pcf .danger{color:var(--bad);border:0;background:none}html .pcard .fld{margin-bottom:12px}
+html .pcard .seg button{font-size:14px!important}html:not(.simple) .pcard :is(.structseg,.sparseg){display:grid!important;grid-template-columns:1fr 1fr}html .pcard .pafb{min-height:44px;padding:0 10px;border:0;border-radius:var(--r0);background:var(--mat2);font-size:15px}
+html .pundo{bottom:112px;border:0;border-radius:12px;background:var(--mat3);font-size:14px;padding:6px 8px 6px 16px}
+
+/* ================================================================ 7 · elegir perfil */
+#af-dlg{border:1px solid var(--linea);background:var(--mat);font-size:15px}.dh{border-color:var(--linea)}.dh b{font:900 20px/1.2 var(--d)}.dh .sub{font-size:13.5px;color:var(--soft)}.dl{border-color:var(--linea)}.dl h4{font-size:14px;text-transform:none;letter-spacing:0;color:var(--soft)}.afcard{border:2px solid transparent;border-radius:10px;background:var(--mat2)}.afcard b{font-size:14.5px}.afcard small,.afcard .st{font-size:12.5px;color:var(--soft)}
+.qrow{background:var(--mat)}.qrow input{min-height:40px;font-size:15px;background:var(--mat2);border-color:var(--linea)}.res{border-color:var(--linea)}.rhd,.afrow{font-size:14px;border-color:var(--linea)}.afrow b{font:500 13px ui-monospace,monospace}.dr h3{font:900 20px/1.2 var(--d)}.kv{border-color:var(--linea)}.kv span,.kv small{font-size:13.5px;color:var(--soft)}.kv b{font-size:15px}
+#diagram{border-color:var(--linea);background:var(--mat)}
+
+/* la fila de partes, cuando el hueco del avión es estrecho: en dos filas, sin pisarse los nombres */
+#view #parts{container-type:inline-size}#parts .prow .ptile{flex:1 1 auto;padding:5px 3px 6px}@container (max-width:600px){#parts .prow{flex-wrap:wrap;padding-right:34px}#parts .prow .ptile{flex:1 0 22%}#parts .prow .phide{position:absolute;right:2px;top:2px}}
+@media(min-width:821px) and (max-width:1080px){html:not(.simple) #bar{gap:2px;padding:0 8px}html:not(.simple) #bar>#sh-tabs button{padding:9px 6px}html:not(.simple) #bar .langsw .n{display:none}}
+/* ================================================================ 8 · teléfono: el avión arriba, una fila de pestañas y su panel */
+#m-partes{display:none}
+@media(max-width:820px),(max-height:500px) and (max-width:1000px){
+ html:not(.simple) :is(#vtop,#vside){display:none!important}
+ html:not(.simple) #v-tel{position:absolute;z-index:6;left:8px;top:8px;height:50px;padding:0 12px;border-radius:12px;background:#0f1a27db;font-size:15px}html:not(.simple) #vtel{right:8px;top:8px;flex-direction:row-reverse}
+ html:not(.simple) #step-body .fold-open2.fold-open2{min-height:46px}
+ #plans:not(.k-balsa) .pl-bar{flex-wrap:wrap;gap:6px;padding:7px 8px}#plans:not(.k-balsa) .pl-bar :is(.pl-t,.pl-sum,.pl-zoom,.grow){display:none!important}#plans:not(.k-balsa) .pl-bar :is(button,select){min-height:44px}#plans:not(.k-balsa) .pl-bar select{order:1;flex:1 1 96px;min-width:0;width:auto}#plans:not(.k-balsa) .pl-bar :is([data-pl=tiles],[data-pl='3d']){order:2}#plans:not(.k-balsa) .pl-bar .u-ib{order:3;min-width:44px}#plans:not(.k-balsa) .pl-bar .pl-pdf{order:4;margin-left:auto;padding:3px 14px}
+ html:not(.simple) body.foam #view#view.plans-on :is(.trace-open,.fold-open){display:none!important}
+ @media(max-width:700px) and (max-height:760px){#plans:not(.k-balsa,.expanded) .pl-bar{flex-wrap:nowrap}#plans:not(.k-balsa,.expanded) .pl-bar :is([data-pl=zin],[data-pl=zout],[data-pl=fit],[data-pl=pdf]){display:none!important}}
+ #view.plans-on :is(#v-tel,#vtel){display:none!important}#vtel #stage,html:not(.simple) #view #vtel #stage{position:static;display:none;border:0}body.stage #vtel #stage,html:not(.simple) body.stage #view #vtel #stage{display:flex}
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on) #m-tabs{display:block;padding:0;border:0;border-block:1px solid var(--linea);background:var(--mat);min-width:0}
+ #rail{flex-direction:row;align-items:stretch;overflow:auto hidden;padding:5px 6px;overscroll-behavior-x:contain}#rail .pc,#rail>.grow{display:none}
+ #rail button{min-width:64px;min-height:54px;padding:5px 6px 4px;font-size:13px}#rail .u-vr{width:1px;height:auto;margin:6px 4px}
+ #rail #steps button{min-width:64px}
+ html:not(.simple) #left>.phead{display:flex!important;padding:12px 8px 6px 14px!important}html:not(.simple) .phead .pbtn,html:not(.simple) .phead #inspect-tabs{display:none!important}
+ html:not(.simple) #right>.phead{display:flex!important;padding:12px 14px 8px!important}html:not(.simple) #right .phead .pt{display:block}
+ html:not(.simple) body.mt-partes #left>:is(.phead,#step-body,#step-nav){display:none!important}body.mt-partes #m-partes{display:flex}
+ #m-partes{flex:1;min-height:0;flex-direction:column;gap:14px;overflow:auto;padding:14px}#m-partes h2{margin:0;font:900 22px/1.15 var(--d)}#m-partes h3{margin:4px 0 -4px;font:900 18px/1.15 var(--d)}#m-partes .u-cuatro,#m-partes .u-tres{flex:none}#m-partes .u-pt{padding:8px 2px 9px}#m-partes .u-pt small{white-space:normal;line-height:1.2}
+ html:not(.simple) #step-nav{padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+ html:not(.simple) :is(#step-body,#balance-lab) .sec>summary{min-height:50px}.nv input,.crow input{min-height:42px;width:80px;font-size:16px}html:not(.simple) .fl{min-height:42px}.sw{min-height:44px}
+ html:not(.simple) :is(#left,#right,.pcard) select{min-height:44px;font-size:16px}html:not(.simple) :is(#left,.pcard) .seg:not(.structsel,.ctypes) button{min-height:40px}html .ctypes button,html .ctypes button:first-child,html .ctypes button:last-child{min-height:42px}html .ccard>summary{min-height:48px}
+ .lab-row{grid-template-columns:minmax(0,1fr) 84px 84px}#balance-lab .lab-row input{min-height:42px;font-size:16px}.as-man-b{min-width:44px!important;height:42px;min-height:42px!important}.parts>div:not([hidden]){min-height:54px}.parts .eye{min-width:44px;min-height:44px}.pi{min-height:46px}html .sprow :is(input,select),html:not(.simple) .sprow select.spk{min-height:42px;font-size:16px}
+ .psample button{width:44px;height:44px}.ppal button{height:42px}.ppal button i{width:20px}.pown input{width:44px;height:42px}.dt{min-height:48px}.dt .u-lab{min-height:36px}.vli{min-height:44px}
+ html:not(.simple) #foot{display:none}
+ html:not(.simple) #cut-banner{left:8px;right:8px;top:auto;bottom:8px;max-width:none;transform:none}
+ #v-amount{left:8px;top:58px}.vchip,#af-chip{left:8px;top:58px}
+ html:not(.simple) .vpanel{left:8px;right:8px;bottom:8px;width:auto;padding:8px 12px}.vpanel .vph{display:none}.vpanel .vnote{margin-top:6px}
+ /* Cama: el mando de capas y el renglón de la pieza, apretados: aquí la vista es baja */
+ #view[data-vmode=bed] .vpanel :is(.vrow,.vval,.sum){margin:0}#view[data-vmode=bed] .vpanel .vrow{height:26px}#view[data-vmode=bed] .vpanel{padding:4px 12px 8px}
+ #view[data-vmode=bed] .vnote{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:3px}#view[data-vmode=bed] .vnote button{margin:0;min-height:36px;padding:2px 12px;font-size:13px}
+ #view[data-vmode=bed] .vpanel:has(.bedpz) .vnote{display:none}      /* (con una pieza elegida, ese sitio es para verla; el aviso está en la vista de todas y sus datos ya dicen «aprox.») */
+ .bedpz{display:grid;grid-template-columns:1fr auto;gap:0 8px;align-items:center;margin-top:5px;padding-top:5px}.bedpz>b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bedpz-l{grid-column:1/3;grid-row:2;font-size:13px}.bedpz-b{margin:0}.vpanel .bedpz-b button{min-height:36px;padding:2px 10px;font-size:13px}
+ html:not(.simple) .vcard{position:fixed;inset:auto 0 0;z-index:845;width:auto;max-height:52dvh;border-width:1px 0 0;border-radius:18px 18px 0 0}
+ #balance-lab,.rbody,#assembly{min-height:0}
+ /* la pieza que se está tocando: su nombre y sus cuatro acciones, en una línea (antes no se podía dejar en su sitio) */
+ html:not(.simple) #view#view>.part-tools:not([hidden]){display:block!important;left:8px;right:8px;bottom:8px;width:auto;transform:none;padding:8px 10px}#view .part-tools :is(header span,details){display:none}.part-tools header b{font-size:16px}#view .part-tools div{flex-wrap:nowrap;margin:6px 0 0;gap:6px}#view .part-tools div button{min-height:44px;padding:0 4px;font-size:13px;white-space:normal;line-height:1.1}.part-tools div button .ic{display:none!important}
+ /* menú y tarjeta de una pieza: suben desde abajo, como las demás hojas */
+ html:not(.simple) .pctx{left:0!important;right:0!important;top:auto!important;bottom:0!important;width:auto;max-width:none;max-height:72dvh;padding:8px 12px calc(14px + env(safe-area-inset-bottom))!important;border-width:1px 0 0;border-radius:18px 18px 0 0;animation:u-sube .18s ease-out}html .pctx .ci,html .pctx .sub .ci{min-height:46px}html .pctx kbd{display:none}
+ html dialog.pctx[open]{box-shadow:0 0 0 200vmax #050a1199}
+ html:not(.simple) .pcard{left:0!important;right:0!important;top:auto!important;bottom:0!important;width:auto;max-height:56dvh;border-width:1px 0 0;border-radius:18px 18px 0 0}html .pcard .pch{cursor:default}
+}
+@media(prefers-reduced-motion:reduce){html:not(.simple) #foot,.sec>summary>.ic,.calcs>summary>.ic{transition:none}html:not(.simple) .pctx{animation:none}}

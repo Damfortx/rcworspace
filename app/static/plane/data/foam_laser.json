@@ -1,0 +1,21 @@
+{
+  "_doc": "Láser para foamboard: lo que leen a la vez mech3d/foam_laser.py y la página (laserfoam.js). Medidas en mm. kerf = valor de partida SIN MEDIR (nadie ha cortado nada): lo corrige la prueba.",
+  "version": 1,
+  "machines": [
+    {"id": "co2_60", "kind": "co2", "bed": [600, 400], "kerf": 0.3, "name": "Láser CO2, 60 × 40 cm"},
+    {"id": "co2_90", "kind": "co2", "bed": [900, 600], "kerf": 0.3, "name": "Láser CO2, 90 × 60 cm"},
+    {"id": "xp2", "kind": "co2", "bed": [600, 308], "kerf": 0.3, "name": "xTool P2"},
+    {"id": "gfpro", "kind": "co2", "bed": [495, 279], "kerf": 0.3, "name": "Glowforge Pro / Plus"},
+    {"id": "k40", "kind": "co2", "bed": [300, 200], "kerf": 0.3, "name": "K40"},
+    {"id": "xs1", "kind": "diode", "bed": [498, 319], "kerf": 0.2, "name": "xTool S1"},
+    {"id": "diode40", "kind": "diode", "bed": [380, 380], "kerf": 0.2, "name": "Láser de diodo, 40 × 40 cm (Ortur, Sculpfun…)"},
+    {"id": "gfaura", "kind": "diode", "bed": [305, 305], "kerf": 0.2, "name": "Glowforge Aura"},
+    {"id": "service", "kind": "service", "bed": [900, 600], "kerf": 0, "name": "Un taller o servicio de corte (ellos ajustan)"},
+    {"id": "own", "kind": "own", "bed": null, "kerf": 0.3, "name": "Otra medida"}
+  ],
+  "default": "co2_60",
+  "bed": [200, 1500],
+  "kerf": [0, 1],
+  "coupon": {"letters": "ABCDEFG", "step": 0.25, "count": 10, "row": 100, "row_min": 90},
+  "channel": 0.8
+}

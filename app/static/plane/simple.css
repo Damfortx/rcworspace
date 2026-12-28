@@ -1,0 +1,234 @@
+/* Taller de aviones RC — modo SIMPLE. Todo cuelga de html.simple: sin esa clase la página queda como estaba. Va el último de los <link>. */
+/* ---- interruptor y compartir: siempre a la vista, en los dos modos */
+
+   /* en «Avanzado» la barra cabe en una línea sin las pestañas de las otras secciones */
+html:not(.simple) #simple,html:not(.simple) #s-view{display:none}
+
+/* ---- lo que se esconde en Simple (sigue en la página y funcionando) */
+html.simple :is(#fab-sel,#b-parts,#f-tipo,#b-export-top,.modes,#bar .sep,#right,#foot,#steps,#af-chip,#cut-banner,#legend),
+html.simple #view>:is(#vbar,#vmodes,#vlegend,#vpanel,#foam-leg,.finish,.part-tools,#stage,#fold-open,#trace-open,#trace-how,#wg-dock,.vtip,.ashint){display:none!important}
+html.simple body:not(.radio-on) #left{display:none}
+html.simple body:not(.radio-on):not(.fold-on) #labels{visibility:hidden}
+html.simple #view>#parts{display:none!important}
+html.simple #plans :is([data-pl=pdf],[data-pl=tiles],[data-pl=expand]),html.simple #plans:not(.k-balsa) select,html.simple #plans .pl-legend{display:none!important}
+html.simple .fold :is(.fd-sep,[data-f=guide]){display:none}      /* («Letras» se queda: el usuario pidió poder quitarlas, foam_fold_spec.md) */
+html.simple :is(body.radio-on,body.fold-on,body.trace-on) :is(#simple,#s-view){display:none!important}
+/* «Sugerencias» (community.js) vive en el pie: en Simple flota en la esquina de abajo del avión; en el teléfono, sólo el icono. Donar: después de bajar y en el paso 3 (simple.js) */
+html.simple #foot:has(#cm-bar){display:block!important;grid-column:2;grid-row:2;align-self:end;justify-self:end;z-index:7;width:auto;height:auto;min-height:0;margin:0 12px 12px 0;padding:0;background:none;border:0}
+html.simple #foot>:not(#cm-bar),html.simple #cm-don{display:none}html.simple #cm-bar{margin:0}html.simple #cm-bar .cm-b{min-height:var(--b);min-width:var(--b);justify-content:center;gap:7px;padding:0 10px;border:0;border-radius:12px;background:#0f1a27db;color:var(--say);font:500 14px/1 system-ui,"Noto Sans","Segoe UI",Roboto,sans-serif}html.simple #cm-bar .cm-b:hover{background:var(--mat3)}
+html.simple :is(body.radio-on,body.fold-on,body.trace-on) #foot:has(#cm-bar){display:none!important}
+html.simple #left .phead,html.simple #left .pgrip{display:none}
+
+/* ---- la página */
+html.simple body:not(.radio-on):not(.fold-on):not(.trace-on){grid-template-columns:clamp(320px,29vw,390px) minmax(0,1fr) 0!important}
+
+#simple{grid-row:2;grid-column:1;display:flex;flex-direction:column;min-width:0;min-height:0;border-right:1px solid var(--linea);font:15px/1.45 system-ui,"Noto Sans","Segoe UI",Roboto,sans-serif}
+#simple :is(p,h2,h3){margin:0}#simple h2{font:900 23px/1.15 var(--d);overflow-wrap:anywhere}#simple h2 b{font:inherit}#simple .s-sec h3{margin:0 0 9px;font:900 18px/1.2 var(--d)}#simple .u-lab{position:relative;min-height:0}#simple .u-lab::after{content:"";position:absolute;inset:-12px -8px}      /* (con el dedo, 44 px) */
+
+#simple :is(select,input[type=number]){box-sizing:border-box;min-height:44px;font-size:15px;border:1px solid var(--linea);border-radius:var(--r0);background:var(--mat2);color:var(--say)}#simple select{width:100%;min-width:0;padding:0 10px}
+/* las tres pestañas (el color, en home/taller.css) */
+.s-tabs{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;padding:0 10px;border-bottom:1px solid var(--linea)}
+.s-tabs button{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:54px;padding:0 8px;border:0;border-radius:0;background:none;color:var(--soft);white-space:nowrap}
+.s-tabs i{display:grid;place-items:center;box-sizing:border-box;width:25px;height:25px;border-radius:50%;font:700 14px/1 system-ui,sans-serif;font-style:normal;flex:none}
+.s-tabs button:focus-visible{outline-offset:-3px}
+#simple .u-seg button{min-height:38px}@media(pointer:coarse),(max-width:820px){#simple .u-seg button{min-height:44px}}
+.s-body{flex:1;min-height:0;overflow-y:auto;padding:18px 16px;display:flex;flex-direction:column;gap:20px;scrollbar-width:thin;scrollbar-color:var(--linea) transparent}.s-body>*{flex:none}
+.s-sec{min-width:0}#simple .s-sec>*+*{margin-top:10px}#simple .s-sec>h3+*{margin-top:0}#simple .s-plane>*+*{margin-top:0}.s-help{color:var(--soft);font-size:14px;line-height:1.4}.s-man{display:flex;align-items:center;gap:7px}.s-man .ic{color:var(--soft)}
+.s-plane{display:flex;align-items:center;gap:10px}.s-plane>div{flex:1;min-width:0}.s-plane small{color:var(--soft);font-size:14px}
+.s-size{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center}#simple .s-size h3{margin:0}.s-size .rng{grid-column:1/3;width:100%;height:30px;margin:0}.s-size output{font-weight:650;font-size:16px;text-align:right;font-variant-numeric:tabular-nums}
+#simple .s-sec>.s-size~.s-link{margin:-4px 0 -14px}#simple .u-op{padding:8px 3px}#simple .u-op.s-low{min-height:54px;gap:1px;padding:6px 4px}#simple .u-op.no{color:var(--soft)}#simple .u-op.no .ic{opacity:.65}.u-op .ny{font-size:12.5px}
+/* partes: aquí y en la pestaña «Partes» de Avanzado (parts.js) */
+.ptile.u-pt{width:auto;min-width:0;overflow:visible;flex:1 1 0;border:2px solid transparent}.ptiles .ptile.u-pt{min-height:82px;padding:7px 2px 6px;justify-content:flex-start}.ptiles .ptile small{white-space:normal;line-height:1.2;overflow-wrap:anywhere}
+.pfw{padding:2px 0}
+.s-do{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.u-av .s-do .u-b{margin-top:0}.u-av .s-do .u-t{margin-left:-6px}.s-do:has(.u-t){margin-top:0}
+.s-big{display:flex;align-items:center;gap:11px}.s-big b{font:900 36px/1 var(--d);color:var(--say)}.s-big>span:not(.spin){flex:1;min-width:0;line-height:1.25}.s-big small{display:block;color:var(--soft);font-size:13px}.s-big .spin{flex:none}
+.s-inline{display:flex;align-items:center;gap:12px}#simple .s-inline select{width:auto;flex:0 1 62%;margin-left:auto}
+.s-bed3{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;font-size:13px}.s-bed3 input{width:100%}
+.s-buy{margin:0;padding-left:20px}.s-buy li{margin:3px 0}
+.s-cg{display:flex;gap:10px;align-items:flex-start}.s-cg>.ic{color:var(--ok);margin-top:1px}.s-cg p+p{margin-top:6px}.s-cg b{white-space:nowrap}
+/* lo que pintan aquí balsaui.js y laserfoam.js con sus propios textos */
+.s-wide{width:100%}#simple :is(.s-wide,.s-link,.s-warn button,.s-big button:not(.u-b)){min-height:44px;font-size:15px}.s-link{background:transparent;border-color:transparent;text-decoration:underline;text-underline-offset:4px;padding:4px 0;text-align:left}
+.s-ok{color:var(--ok)}.s-warn{padding:10px 12px;border:0;border-radius:var(--r0);background:#ff9d5c1f;color:#ffd9bf;font-size:14px;line-height:1.4}.s-warn p+p,.s-warn p+button,.s-warn p+ul{margin-top:8px}
+/* el pie: el botón amarillo y, en «Hacerlo», el paso siguiente al lado */
+.s-foot{padding:12px 16px 14px;border-top:1px solid var(--linea);display:grid;gap:6px}.s-go{display:grid;gap:8px}.s-go.two{grid-template-columns:minmax(0,1fr) auto}#simple .s-go .u-b{min-height:54px;white-space:normal;line-height:1.1}#simple .s-go .u-b:not(.primary){padding:0 12px;border-radius:var(--r1)}#simple .s-go .primary .ic{width:26px;height:26px}
+.s-extra{display:flex;justify-content:center;gap:0 14px}#simple .s-extra .u-b{min-height:44px;padding:0 6px;font-weight:600;font-size:14.5px;white-space:normal;line-height:1.15}
+.s-fail{align-items:center}#simple .u-av.s-fail .u-b{margin-top:0}
+/* ya bajaste los archivos: se queda hasta que cambies el avión */
+.s-got{padding:12px;border:2px solid var(--ok);border-radius:var(--r1)}.s-got p{display:flex;align-items:center;gap:8px;font:900 21px/1.15 var(--d);color:var(--ok)}.s-got>div{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}#simple .s-got .u-b{width:100%;padding:0 8px;white-space:normal;line-height:1.15}#simple .s-got>.s-don{margin-top:4px;min-height:40px}
+.s-guest{display:flex;flex-wrap:wrap;gap:6px 8px;padding:10px 16px;background:var(--mat2)}.s-guest span:first-child{flex-basis:100%}.s-guest button{flex:1}
+#s-view{top:12px;left:12px}#s-view .u-ib .n{display:inline}#s-view .u-ib .n{font-size:14.5px}#s-view .u-ib{padding:0 9px}#s-view [data-s=fit]{padding:0 6px}
+html.simple #toasts{right:16px;bottom:16px;z-index:900}html.simple .toast{font-size:15px}
+html.simple body.radio-on #radio-open{min-height:52px}
+
+/* ================================================================ partes (parts.js), en los dos modos: la fila bajo el avión y la hoja de tarjetas */
+#view .prow{gap:2px;padding:4px;border:0;border-radius:var(--r1);background:#0f1a27db;box-shadow:none;width:min(760px,100%);box-sizing:border-box}.prow .ptile.u-pt{background:none}.prow .ptile.u-pt:hover{background:var(--mat3)}.prow .ptile.u-pt[aria-expanded=true]{background:var(--foam)}.prow .ptile .ic{width:26px;height:26px}
+#view .phide{align-self:center;padding:0;color:var(--soft)}#view .ptog{border-radius:var(--r1);background:#0f1a27db;box-shadow:none}#view .ptog:hover{background:var(--mat3)}
+#view .pwarn{align-items:center;width:auto;max-width:min(640px,100%);border:0;background:#35281f;color:#ffd9bf}#view .pwarn .u-b{margin:0;background:none;color:var(--say);border-color:var(--edge2);font-weight:500}
+.u-partes{position:fixed;margin:0}.u-partes h3{margin:14px 2px 8px;font:900 16px/1.2 var(--d)}.u-partes h3:first-child{margin-top:2px}.u-partes .u-leg{margin:12px 2px 0}
+.u-partes .pcd.u-tc{min-height:78px;justify-content:center}.u-partes .psv{align-items:center;justify-content:center;height:42px;flex-direction:row}.u-partes .tall .psv{height:58px}.u-partes .pcd{--sil-line:#a9bdd0}.u-partes .pcd[aria-pressed=true]{--sil-line:#0c1624a6}.u-partes .p-boom{stroke-width:2.5px}.u-partes .psil{min-width:0;max-height:none!important;flex:1}.u-partes .pno{font-size:12.5px;font-weight:400;color:inherit}
+.u-partes .ppal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.u-partes .ppal button{display:flex;height:44px;padding:0;overflow:hidden;border:3px solid var(--mat);outline:1px solid var(--edge2);border-radius:10px;cursor:pointer}.u-partes .ppal button i{flex:1;align-self:stretch}.u-partes .ppal button[aria-pressed=true]{outline:3px solid var(--foam)}.u-partes .ppal button:focus-visible{outline:3px solid var(--claro)}
+.u-partes .pseg .ic{width:20px;height:20px;flex:none}.u-partes .pseg button{display:flex;align-items:center;justify-content:center}.u-partes .pnom{margin-top:12px}.u-partes .pnom summary{min-height:var(--b);display:flex;align-items:center;gap:6px;padding:0 4px;color:var(--soft);cursor:pointer}.u-partes .pnom summary::before{content:'';width:7px;height:7px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(-45deg);flex:none}.u-partes .pnom[open] summary::before{transform:rotate(45deg)}
+.u-partes .pown{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:12px}.u-partes .pown label{display:grid;gap:4px;width:auto;height:auto;font-size:14px;color:var(--soft)}.u-partes .pown input[type=color]{box-sizing:border-box;width:100%;height:44px;padding:3px;border:1px solid var(--edge2);border-radius:var(--r0);background:var(--mat2);cursor:pointer}
+.pwhy{margin:0 12px 12px!important;flex:none}
+@media(max-width:820px),(max-height:500px) and (max-width:1000px){.u-partes::backdrop,.u-hoja.u-partes::backdrop{background:linear-gradient(#050a1100,#050a1133)}.u-partes .u-hoja-h{padding:6px 6px 2px 16px}.u-partes .u-tres{gap:6px}.u-partes .pcd.u-tc{min-height:70px;padding:5px 3px 6px;font-size:13.5px}.u-partes .psv{height:38px}}
+.u-partes .pseg{margin-bottom:10px}.u-partes .pseg button{flex:1 1 0;min-height:var(--b)}.u-partes .pseg button[aria-disabled=true]{opacity:.5}
+@media(max-height:500px) and (max-width:1000px){.u-hoja.u-partes{left:0!important;right:auto!important;width:max(330px,46vw);border-width:1px 1px 0 0;border-radius:0 18px 0 0}}
+
+/* ---- la galería en Simple: elegir, nada más */
+html.simple .gal :is(.gspan,.gelec,.gmore,.gok,.gnote){display:none}
+html.simple .gal .gnums>div:nth-child(n+4),html.simple .gal .gnums>div:nth-child(2){display:none}html.simple .gal .gnums{grid-template-columns:1fr 1fr}
+html.simple .gcats button{min-height:44px;font-size:14.5px;padding:8px 13px}html.simple .gal .gh .x{min-width:44px;min-height:44px}
+html.simple .gn b{font-size:15px}html.simple .gn small,html.simple .gk,html.simple .glv{font-size:13px}html.simple .gdbody p{font-size:15px}html.simple .gfoot .big{min-height:52px;font-size:17px}
+
+/* ---- tamaño y forma de hacerlo */
+#s-start{box-sizing:border-box;width:min(640px,calc(100vw - 20px));max-height:calc(100dvh - 20px);overflow:auto;padding:22px 24px;border:1px solid var(--linea);border-radius:16px;background:var(--mat);color:var(--say);font:15px/1.4 system-ui,"Noto Sans","Segoe UI",Roboto,sans-serif;box-shadow:0 14px 44px #0000008c}#s-start::backdrop{background:#050a11d0}
+#s-start input[type=text]{box-sizing:border-box;width:100%;min-height:44px;margin:8px 0 14px;font-size:15px}#s-start h2{margin:0;font:900 28px/1.1 var(--d)}#s-start h3{margin:18px 0 9px;font:900 19px/1.2 var(--d)}
+#s-start .u-op small{font-size:13.5px;line-height:1.3}.s-hows{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}#s-start .s-hows .u-op{min-height:138px;font-size:17px}.s-hows .u-op .ic{width:38px;height:38px}.s-hows .u-op.no .ic{opacity:.65}#s-start .s-back{margin-top:12px;min-height:44px}
+
+/* ---- tableta de pie y teléfono: el avión arriba, el panel abajo y el botón principal siempre visible */
+
+@media(max-width:820px){
+ html.simple body:not(.radio-on):not(.fold-on):not(.trace-on){grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto minmax(200px,38dvh) minmax(0,1fr)}
+ html.simple #foot:has(#cm-bar){grid-column:1;margin:0 8px 8px 0}html.simple #cm-bar .cm-b{padding:0}html.simple #cm-fb .t{display:none}
+ html.simple #view{grid-column:1;grid-row:2}html.simple #simple{grid-row:3;border-right:0;border-top:1px solid var(--linea)}
+}
+@media(max-width:620px){
+ #s-view{left:8px;top:8px}html.simple[data-stage="1"] body:not(.radio-on):not(.fold-on):not(.trace-on){grid-template-rows:auto minmax(190px,32dvh) minmax(0,1fr)}#s-start{padding:16px 14px}#s-start .u-tres .u-op{padding:8px 1px;font-size:13px}
+ .s-hows{grid-template-columns:minmax(0,1fr)}#s-start .s-hows .u-op{display:grid;grid-template-columns:44px minmax(0,1fr);justify-items:start;align-content:center;gap:1px 10px;min-height:66px;padding:8px 12px;text-align:left}#s-start .s-hows .u-op .ic{grid-row:1/3}
+ html.simple .gal{width:100vw;height:100dvh;border:0;border-radius:0}html.simple .gal .gq{display:none}html.simple .gal .gnums{display:none}html.simple .gal .g3d{display:none}
+ html.simple #toasts{left:10px;right:10px;bottom:84px;max-width:none}
+}
+
+@media(max-width:820px) and (max-height:700px){html.simple body:not(.radio-on):not(.fold-on):not(.trace-on){grid-template-rows:auto minmax(190px,32dvh) minmax(0,1fr)}}
+
+/* ---- pantalla pequeña: en Simple, el interruptor va en el menú ☰ (simple.js lo mueve); en Avanzado, arriba, para que la vuelta esté a la vista */
+#m-tabs{display:none}
+@media(max-width:820px){
+ 
+ 
+ 
+ body.radio-on #ui-sw{display:none!important}
+}
+/* ---- pantalla pequeña en Avanzado: antes los dos paneles tapaban el avión entero. Avión arriba y un panel debajo (de lado: el panel a la izquierda) */
+@media(max-width:820px),(max-height:500px) and (max-width:1000px){
+ html:not(.simple) #m-tabs{display:grid;grid-template-columns:1fr 1fr;gap:4px;padding:5px 8px;background:#1c2430;border-top:1px solid #000;border-bottom:1px solid var(--line)}
+ #m-tabs button{min-height:42px;font-size:14.5px;font-weight:600;background:transparent;border-color:transparent;color:#b7c7d8}#m-tabs [aria-pressed=true]{background:#24405f;color:#fff}
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on){height:100dvh;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:auto minmax(190px,38dvh) auto minmax(0,1fr)}
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on)>:is(#bar,#view,#m-tabs,#left,#right){grid-column:1}
+ 
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on) #view{grid-row:2}html:not(.simple) #m-tabs{grid-row:3}
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on) :is(#left,#right){grid-row:4;border:0;min-width:0}
+ html:not(.simple) body:not(.mt-right) #right,html:not(.simple) body.mt-right:not(.radio-on) #left,html:not(.simple) :is(.phead,.pgrip){display:none!important}
+ html:not(.simple) body:is(.radio-on,.fold-on,.trace-on) #m-tabs{display:none}
+ 
+ 
+ /* la barra en una fila: palabras cortas (con su nombre entero para el lector de pantalla); el idioma pasa al menú ☰ */
+ 
+ 
+ 
+ /* encima del avión, sólo lo que sirve para mirarlo */
+ html:not(.simple) #view>:is(.finish,.part-tools,#vlegend,#foam-leg,#legend,.ashint,#parts),html:not(.simple) #plans .pl-legend{display:none!important}
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on).foam #view :is(.trace-open,.fold-open){position:absolute;top:auto!important;bottom:8px!important;z-index:9;width:calc(50% - 11px);height:46px;min-height:0;padding:4px 6px;gap:6px;font-size:13px;line-height:1.15;justify-content:center;text-align:left;box-sizing:border-box}
+ html:not(.simple) body.foam #view#view .trace-open{left:8px!important;right:auto!important}html:not(.simple) body.foam #view#view .fold-open{right:8px!important;left:auto!important}
+ html:not(.simple) body.foam #view:not(.plans-on) #stage{bottom:62px}
+ html:not(.simple) #toasts{left:10px;right:10px;bottom:74px;max-width:none}html:not(.simple) #toasts .toast{max-width:none}
+ /* sugerencias y donar, a la derecha de las pestañas */
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on) #m-tabs{padding-right:158px}
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on) #foot{grid-row:3;grid-column:1;justify-self:end;align-self:center;z-index:8;width:auto;height:auto;min-height:0;margin:0;padding:0 4px 0 0;background:none;border:0;display:flex}html:not(.simple) #foot>:not(#cm-bar){display:none}html:not(.simple) #foot #cm-bar{margin:0;gap:5px}html:not(.simple) #foot .cm-b{min-height:42px;min-width:44px;justify-content:center}html:not(.simple) #foot #cm-fb .t{display:none}
+ html:not(.simple) :is(#left,#right) :is(input,select){font-size:16px;min-height:40px}html:not(.simple) :is(#left,#right) input:is([type=checkbox],[type=radio],[type=color],[type=range]){min-height:0}
+ html:not(.simple) :is(#left,#right) button{min-height:40px}html:not(.simple) #step-nav button{min-height:46px;font-size:15px}
+}
+@media(max-width:380px){#m-tabs button{font-size:13px;padding:4px 2px;white-space:nowrap}}
+/* «Servos y mandos» en el teléfono (los dos modos): el avión arriba y los botones debajo; antes quedaban 100 px para el avión */
+@media(max-width:700px){
+ body.radio-on{height:100dvh;grid-template-columns:minmax(0,1fr)!important;grid-template-rows:minmax(0,50dvh) minmax(0,1fr)!important}
+ body.radio-on>:is(#bar,#right,#foot,#m-tabs),body.radio-on #steps{display:none!important}body.radio-on #view{grid-row:1;grid-column:1}body.radio-on #left{grid-row:2;grid-column:1;border:0;min-width:0}
+ body.radio-on #left .phead{display:none!important}body.radio-on #toasts{top:10px;left:10px;right:10px;max-width:none}
+ #radio-lens{display:none!important}.rstk{width:clamp(96px,30vw,124px)}
+}
+@media(max-height:500px) and (max-width:1000px){
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on){grid-template-columns:minmax(280px,46vw) minmax(0,1fr)!important;grid-template-rows:auto auto minmax(0,1fr)}
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on)>#bar{grid-column:1/3}
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on)>#view{grid-row:2/4;grid-column:2}
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on)>:is(#m-tabs,#foot){grid-row:2}html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on)>:is(#left,#right){grid-row:3}
+ 
+}
+
+@media(max-width:820px){.s-foot{padding:8px 12px 10px}.s-body{padding:12px 14px 18px;gap:14px}#simple .s-sec h3{margin-bottom:7px}#simple .s-size h3{margin:0}}@media(max-height:700px){#simple .s-go .u-b{min-height:48px}}
+@media(min-width:821px) and (max-width:1250px){.s-tabs{padding:0 4px}.s-tabs button{padding:0 5px;gap:5px}html.simple .s-tabs button{font-size:17px!important}.s-tabs i{width:22px;height:22px;font-size:13px}}
+@media(min-width:821px) and (max-width:1320px),(max-height:500px) and (max-width:1000px),(max-width:370px){#simple .s-go.two .primary{font-size:19px!important;padding:0 6px;gap:6px}}
+
+#step-nav{align-items:center}
+
+/* ---- la caja de avisos no debe tapar nada: vacía e invisible, en el teléfono se estiraba (top + bottom) sobre «Trazar», «Armar» y «Servos» y se comía los toques */
+#toasts{pointer-events:none}#toasts .toast{pointer-events:auto}
+html body:is(.fold-on,.trace-on,.radio-on) #toasts#toasts{bottom:auto}
+
+/* ---- teléfono de lado, estrecho, en Simple: panel al lado del avión (con la barra en dos filas el botón principal quedaba fuera de la pantalla) */
+@media(max-height:500px) and (max-width:820px){
+ 
+ html.simple body:not(.radio-on):not(.fold-on):not(.trace-on){height:100dvh;grid-template-columns:minmax(280px,46vw) minmax(0,1fr)!important;grid-template-rows:auto minmax(0,1fr)}
+ html.simple body:not(.radio-on):not(.fold-on):not(.trace-on) #view{grid-row:2;grid-column:2}html.simple #simple{grid-row:2;grid-column:1}html.simple #foot:has(#cm-bar){grid-column:2}
+}
+@media(max-width:700px) and (max-height:500px){body.radio-on{grid-template-columns:290px minmax(0,1fr)!important;grid-template-rows:minmax(0,1fr)!important}body.radio-on #left{grid-row:1;grid-column:1}body.radio-on #view{grid-row:1;grid-column:2}}
+
+/* ---- Avanzado en pantalla pequeña: lo que encontró la revisión del 23 dic */
+.cm-end{min-height:46px!important;justify-content:center;margin-top:8px;font-size:15px!important}
+@media(max-width:700px){   /* «Perfil del ala»: la lista medía 16 px de ancho */
+ #af-dlg .db{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}#af-dlg .cards{grid-template-columns:1fr 1fr}#af-dlg .dr>:not(.afsvg,h3,.dbtns){display:none}
+ #af-dlg .dr .afsvg.big{height:64px;aspect-ratio:auto}#af-dlg .dbtns{flex-direction:row-reverse}#af-dlg .dbtns button{flex:1;min-height:44px}#af-dlg .x{min-width:44px;height:44px}
+}
+@media(max-width:820px),(max-height:500px) and (max-width:1000px){
+ html:not(.simple) #cut-banner{top:auto;bottom:6px;left:6px;right:6px;transform:none;max-width:none;padding:6px 10px;font-size:12.5px;line-height:1.3}html:not(.simple) #cut-banner b{display:none}html:not(.simple) #cut-exit{min-height:40px}
+ html:not(.simple) :is(#vbar,#vmodes) button{min-height:34px}.gcats button{min-height:40px}
+ html:not(.simple) #view #vmodes{top:52px}html:not(.simple) body:not(.foam):not(.stage) #view #stage{bottom:8px}
+}
+@media(max-width:820px) and (max-height:760px),(max-height:500px) and (max-width:1000px){   /* teléfonos bajos: sitio para las opciones (los modos de vista siguen en «Ampliar») */
+ html:not(.simple) body:not(.stage) #view #vmodes{display:none}
+ html:not(.simple) body:not(.radio-on) #radio-open small{display:none}html:not(.simple) body:not(.radio-on) #radio-open{min-height:40px;padding-top:4px;padding-bottom:4px;margin-top:4px;margin-bottom:4px}
+ html:not(.simple) #steps{padding-top:2px;padding-bottom:2px}html:not(.simple) #steps button{min-height:42px;padding:2px 0;justify-content:center}html:not(.simple) #steps button .n{display:none}html:not(.simple) #step-nav{padding-top:5px;padding-bottom:5px}
+}
+@media(max-width:820px) and (min-height:501px) and (max-height:760px){html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on){grid-template-rows:auto minmax(170px,27dvh) auto minmax(0,1fr)}}
+@media(max-height:500px) and (max-width:1000px){
+ .gal .g3d{display:none}
+ body.radio-on>:is(#bar,#foot),body.radio-on #steps,#radio-lens{display:none!important}body.radio-on{grid-template-rows:minmax(0,1fr)!important}body.radio-on>:is(#left,#view){grid-row:1}
+}
+
+#step-nav #s-prev{flex:none}
+@media(max-width:820px) and (max-height:600px),(max-height:500px) and (max-width:1000px){   /* pantallas muy bajas: se desliza el panel entero, con «Siguiente» siempre a la vista */
+ html:not(.simple) body:not(.radio-on):not(.fold-on):not(.trace-on) #left{overflow-y:auto}html:not(.simple) body:not(.radio-on) #left #step-body{flex:none;overflow:visible}html:not(.simple) #left #step-nav{position:sticky;bottom:0;z-index:3;background:#1c2430}
+}
+@media(max-width:340px){#simple button{white-space:normal}}
+
+/* ---- mientras carga (el <div id="s-boot"> va en index.html, antes de que llegue ningún módulo) */
+#s-boot{display:none}html.simple:not(.s-ready) #s-boot{display:block;position:fixed;inset:0;margin:auto;width:min(420px,88vw);height:fit-content;z-index:50;text-align:center;font-size:18px;line-height:1.5;color:var(--say)}
+html.simple:not(.s-ready) #s-boot:not(.bad)::before{content:"";display:block;height:52px;margin-bottom:10px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23eef3f7' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10.6 8V5.4C10.6 3.8 11.2 3 12 3s1.4.8 1.4 2.4V8H20.7a.8.8 0 0 1 .8.8v2.4a.8.8 0 0 1-.8.8h-7.5l-.5 6H15v2.6H9V18h2.3l-.5-6H3.3a.8.8 0 0 1-.8-.8V8.8a.8.8 0 0 1 .8-.8z'/%3E%3C/svg%3E") center/52px no-repeat;animation:sboot 1.4s ease-in-out infinite alternate}@keyframes sboot{to{transform:translateY(-10px)}}
+html.simple:not(.s-ready) :is(#bar,#view>*){visibility:hidden}
+
+@media(prefers-reduced-motion:reduce){#s-boot::before{animation:none!important}}
+
+/* ---- pasos 2 y 3 en el teléfono: el avión, a la cuarta parte de la pantalla; el panel, casi todo lo demás (antes quedaban 214 px a 390×844 y 149 a 360×640) */
+@media(max-width:620px) and (min-height:501px){
+ html.simple:not([data-stage="1"]) body:not(.radio-on):not(.fold-on):not(.trace-on){grid-template-rows:auto minmax(160px,27dvh) minmax(0,1fr)}
+}
+/* menú ☰: la vuelta al inicio, lo primero */
+
+.m-home{display:flex;align-items:center;min-height:44px;padding:4px 10px;border-radius:8px;color:var(--say);font-weight:600;text-decoration:none}.m-home:hover{background:var(--p3)}
+@media(max-width:380px){#simple .u-op{font-size:13.5px}.s-extra{flex-wrap:nowrap;gap:0 4px}#simple .s-extra .u-b{gap:6px;padding:0 4px;font-size:13.5px}}@media(max-width:420px){.s-tabs{padding:0 8px}.s-tabs button{padding:0 6px;gap:6px}.s-tabs i{width:23px;height:23px;font-size:13px}}@media(max-width:375px){.s-tabs{padding:0 4px}.s-tabs button{padding:0 5px}}@media(max-width:350px){html.simple .s-tabs button{font-size:16px!important;gap:4px}html.simple .s-tabs i{width:20px;height:20px}}
+/* accesibilidad: título sólo para lectores de pantalla; en la galería, lo elegido en papel claro y el foco entero (la fila recorta lo que sobresale) */
+.vh{position:absolute!important;width:1px;height:1px;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.gcats button:focus-visible{outline-offset:-3px}html.simple .gcats button.on{background:var(--foam);border-color:var(--foam);color:var(--ink)}
+.gq:focus-within{outline:2px solid var(--a);outline-offset:2px}
+/* Avanzado: blanco sobre #4f9cf0 no llega a 3:1; el azul que ya usan los botones de la vista pasa de 4,5 */
+#steps button.on .n,.vbar button.on,.vmodes .seg button.on,html:not(.simple) .seg button.on{background:#2071c4;color:#fff}
+@media(forced-colors:active){[aria-pressed=true],[aria-selected=true],[aria-current]{outline:3px solid Highlight;outline-offset:-3px}}
+/* ventana baja y estrecha (portátil ampliado al 200 %): las tres pestañas caben enteras */
+@media(max-width:700px) and (max-height:500px){html.simple .s-tabs{grid-template-columns:auto auto auto;gap:2px}html.simple .s-tabs button{font-size:14.5px!important;padding-inline:0;gap:3px;min-width:0}html.simple .s-tabs i{width:19px;height:19px;font-size:12px}}
+@media(max-width:600px) and (max-height:500px){html.simple .s-tabs i{display:none}}
+@media(max-width:600px) and (max-height:500px){#s-view .n{display:none!important}}      /* PC ampliado al 200 %: sólo los iconos (el nombre sigue en la ayuda y para el lector) */
+/* ---- el botón del modo: uno solo, que dice a cuál se cambia; y la pregunta al entrar */
+#ui-sw [aria-pressed=true]{display:none}#ui-sw.u-seg{padding:0;background:none}#ui-sw.u-seg button{border:1px solid var(--edge2);border-radius:var(--r0);padding:0 14px;color:var(--say);background:none;white-space:nowrap}#ui-sw.u-seg button:hover{background:var(--mat2)}#ui-tel{display:none}
+#s-modo{box-sizing:border-box;width:min(420px,calc(100vw - 28px));padding:24px;border:1px solid var(--linea);border-radius:16px;background:var(--mat);color:var(--say);font:15px/1.4 system-ui,"Noto Sans","Segoe UI",Roboto,sans-serif;box-shadow:0 14px 44px #0000008c}#s-modo::backdrop{background:#050a11b8}
+#s-modo h2{margin:0 0 16px;font:900 26px/1.1 var(--d)}#s-modo button{height:auto;min-height:72px;margin-top:10px;padding:10px 18px;justify-content:flex-start;text-align:left}#s-modo button b{display:block;font:900 21px/1.2 var(--d)}#s-modo button small{display:block;margin-top:2px;font:400 14.5px/1.3 system-ui,sans-serif}#s-modo p{margin:14px 0 0;color:var(--soft);font-size:14px}
+@media(max-width:820px),(max-height:500px) and (max-width:1000px){#ui-tel{display:inline-flex;align-items:center;position:absolute;z-index:6;top:8px;left:50%;translate:-50% 0;height:50px;padding:0 13px;border:0;border-radius:12px;background:#0f1a27db;color:var(--say);font:600 14.5px system-ui,sans-serif;white-space:nowrap;cursor:pointer}html.simple #ui-tel{left:auto;right:8px;translate:none;height:44px}@media(max-width:420px){html.simple #ui-tel{top:58px;height:44px}}:is(html.sh-on,html.s-guest) #ui-tel,body:is(.radio-on,.fold-on,.trace-on) #ui-tel,#view.plans-on #ui-tel,html.zen #ui-tel{display:none}html:not(.simple) body.wg-on :is(#ui-tel,#equipo){display:none}}
+@media(max-width:380px){html:not(.simple) .menu .mbtn{font-size:15.5px;padding:0 4px}html:not(.simple) #b-don:not([hidden]){padding:0 6px;gap:4px;font-size:14px}}

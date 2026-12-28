@@ -1,0 +1,499 @@
+{
+  "_doc": "Tipos de fuselaje (contrato v3 §1.4). Secciones: x = fracción del largo; w = fracción del ancho máximo; top / bot = altura por encima / por debajo de la línea más ancha, en fracciones del alto; zc = altura de esa línea sobre el eje (fracción del alto, 0 si falta); nt / nb = exponentes de arriba / abajo. Entre secciones: PCHIP. Dos secciones con el mismo x = escalón. defaults: length = fracción de la envergadura; width, height, nose, wing_x = fracción del largo; wing_z, tail_z, vtail_z = fracción del alto. canopy: x0, len = fracción del largo, w = fracción del ancho, h = fracción del alto. cowl.len = fracción del ancho. hatch x0, len = fracción del largo. boom.d y booms.d en mm; boom.x1, booms.y, x0, x1 = fracción de la envergadura. Fórmulas exactas en docs/avion/specs/interfaz_v3.md (S2).",
+  "order": ["classic", "cabin", "duster", "sport", "twin_boom", "warbird", "barnstormer", "racer", "barrel", "glider", "old_glider", "pod_boom", "airliner", "cargo", "observer", "whale", "jet", "tube_jet", "flying_boat", "amphibian", "profile"],
+  "kinds": {
+    "classic": {
+      "name": "Clásico", "icon": "▭", "formula": "v1",
+      "desc": "El de siempre: techo recto, morro corto y cola afilada. Sencillo y fácil de imprimir.",
+      "for": ["entrenador", "primer avión"],
+      "defaults": {"length": 0.76, "width": 0.092, "height": 0.105, "nose": 0.18, "wing_x": 0.18, "wing_z": 0.31, "tail_z": 0.12, "vtail_z": 0.4},
+      "nose": {"close": 0.10, "e": 0.5, "z": 0.15},
+      "hatch": {"on": true, "side": "top", "x0": 0.053, "len": 0.158},
+      "sections": [], "canopy": {"on": false, "kind": "bubble", "x0": 0.24, "len": 0.20, "w": 0.72, "h": 0.28, "hatch": false},
+      "cowl": {"kind": "none", "len": 0.55}, "twin": true, "engine": "nose", "gear": "none", "wing_pos": "high"
+    },
+    "cabin": {
+      "name": "Cabina de avioneta", "icon": "🏠",
+      "desc": "Cabina cuadrada con parabrisas y ventanas, y morro más bajo. Va con el ala arriba.",
+      "for": ["avioneta", "monte", "STOL", "entrenador"],
+      "defaults": {"length": 0.76, "width": 0.105, "height": 0.150, "nose": 0.22, "wing_x": 0.285, "wing_z": 0.42, "tail_z": 0.06, "vtail_z": 0.11},
+      "nose": {"close": 0.10, "e": 0.5, "z": -0.08},
+      "hatch": {"on": true, "side": "top", "x0": 0.045, "len": 0.155},
+      "sections": [
+        {"x": 0.00, "w": 0.66, "top": 0.17, "bot": 0.34, "nt": 2.8, "nb": 3.2},
+        {"x": 0.03, "w": 0.80, "top": 0.21, "bot": 0.40, "nt": 3.0, "nb": 3.4},
+        {"x": 0.10, "w": 0.92, "top": 0.235, "bot": 0.46, "nt": 3.2, "nb": 4.0},
+        {"x": 0.205, "w": 0.99, "top": 0.26, "bot": 0.50, "nt": 3.6, "nb": 4.6},
+        {"x": 0.295, "w": 1.00, "top": 0.49, "bot": 0.50, "nt": 5.0, "nb": 5.0},
+        {"x": 0.36, "w": 1.00, "top": 0.50, "bot": 0.50, "nt": 5.0, "nb": 5.0},
+        {"x": 0.50, "w": 0.98, "top": 0.50, "bot": 0.49, "nt": 5.0, "nb": 5.0},
+        {"x": 0.62, "w": 0.80, "top": 0.36, "bot": 0.37, "nt": 4.0, "nb": 4.6},
+        {"x": 0.80, "w": 0.46, "top": 0.21, "bot": 0.18, "nt": 3.4, "nb": 4.0},
+        {"x": 1.00, "w": 0.14, "top": 0.11, "bot": 0.03, "nt": 3.0, "nb": 3.0}
+      ],
+      "windows": {
+        "front": {"x0": 0.205, "x1": 0.300, "poly": [[-0.40, 0.295], [0.40, 0.295], [0.37, 0.455], [-0.37, 0.455]], "split": 0.03},
+        "side": [
+          [[0.262, 0.20], [0.300, 0.43], [0.372, 0.43], [0.372, 0.16], [0.262, 0.16]],
+          [[0.386, 0.16], [0.386, 0.43], [0.462, 0.43], [0.462, 0.16]],
+          [[0.476, 0.16], [0.476, 0.40], [0.520, 0.40], [0.560, 0.22], [0.560, 0.16]]
+        ]
+      },
+      "canopy": {"on": true, "kind": "cabin", "x0": 0.205, "len": 0.355, "w": 1.0, "h": 0, "hatch": false},
+      "cowl": {"kind": "none", "len": 0.50}, "twin": true, "engine": "nose", "gear": "tricycle", "wing_pos": "high"
+    },
+    "sport": {
+      "name": "Deportivo", "icon": "🏁",
+      "desc": "Esbelto y redondeado, con cúpula de burbuja que se quita para meter la batería.",
+      "for": ["deportivo", "acrobacia", "ala baja"],
+      "defaults": {"length": 0.86, "width": 0.092, "height": 0.110, "nose": 0.20, "wing_x": 0.255, "wing_z": -0.26, "tail_z": 0.08, "vtail_z": 0.20},
+      "nose": {"close": 0.11, "e": 0.5, "z": 0.0},
+      "hatch": {"on": false, "side": "top", "x0": 0.06, "len": 0.17},
+      "sections": [
+        {"x": 0.00, "w": 0.62, "top": 0.29, "bot": 0.29, "nt": 2.1, "nb": 2.1},
+        {"x": 0.04, "w": 0.78, "top": 0.355, "bot": 0.36, "nt": 2.2, "nb": 2.2},
+        {"x": 0.13, "w": 0.94, "top": 0.41, "bot": 0.44, "nt": 2.3, "nb": 2.4},
+        {"x": 0.27, "w": 1.00, "top": 0.45, "bot": 0.50, "nt": 2.4, "nb": 2.8},
+        {"x": 0.44, "w": 0.98, "top": 0.47, "bot": 0.49, "nt": 2.3, "nb": 2.8},
+        {"x": 0.62, "w": 0.72, "top": 0.40, "bot": 0.35, "nt": 2.2, "nb": 2.5},
+        {"x": 0.82, "w": 0.38, "top": 0.28, "bot": 0.17, "nt": 2.1, "nb": 2.3},
+        {"x": 1.00, "w": 0.10, "top": 0.19, "bot": 0.03, "nt": 2.0, "nb": 2.0}
+      ],
+      "canopy": {"on": true, "kind": "bubble", "x0": 0.27, "len": 0.27, "w": 0.74, "h": 0.30, "hatch": true},
+      "cowl": {"kind": "round", "len": 0.52}, "twin": true, "engine": "nose", "gear": "tricycle", "wing_pos": "low"
+    },
+    "warbird": {
+      "name": "Caza de hélice", "icon": "🦅",
+      "desc": "Morro redondo y potente, panza profunda y lomo alto detrás de la cabina.",
+      "for": ["caza clásico", "ala elíptica", "gaviota invertida"],
+      "defaults": {"length": 0.80, "width": 0.105, "height": 0.130, "nose": 0.20, "wing_x": 0.245, "wing_z": -0.30, "tail_z": 0.12, "vtail_z": 0.18},
+      "nose": {"close": 0.10, "e": 0.5, "z": 0.0},
+      "hatch": {"on": false, "side": "top", "x0": 0.06, "len": 0.16},
+      "sections": [
+        {"x": 0.00, "w": 0.76, "top": 0.33, "bot": 0.35, "nt": 2.0, "nb": 2.0},
+        {"x": 0.03, "w": 0.89, "top": 0.385, "bot": 0.42, "nt": 2.0, "nb": 2.0},
+        {"x": 0.11, "w": 1.00, "top": 0.42, "bot": 0.48, "nt": 2.1, "nb": 2.1},
+        {"x": 0.26, "w": 1.00, "top": 0.455, "bot": 0.52, "nt": 2.1, "nb": 2.2},
+        {"x": 0.40, "w": 0.98, "top": 0.48, "bot": 0.52, "nt": 2.0, "nb": 2.2},
+        {"x": 0.56, "w": 0.80, "top": 0.44, "bot": 0.41, "nt": 1.9, "nb": 2.1},
+        {"x": 0.76, "w": 0.48, "top": 0.32, "bot": 0.21, "nt": 1.9, "nb": 2.0},
+        {"x": 0.92, "w": 0.22, "top": 0.22, "bot": 0.08, "nt": 1.9, "nb": 2.0},
+        {"x": 1.00, "w": 0.09, "top": 0.17, "bot": 0.03, "nt": 2.0, "nb": 2.0}
+      ],
+      "canopy": {"on": true, "kind": "razorback", "x0": 0.31, "len": 0.30, "w": 0.62, "h": 0.25, "hatch": true},
+      "cowl": {"kind": "scoop", "len": 0.55}, "twin": true, "engine": "nose", "gear": "taildragger", "wing_pos": "low"
+    },
+    "barnstormer": {
+      "name": "Biplano antiguo", "icon": "🎩",
+      "desc": "Panza plana, lomo redondo y cabina abierta con parabrisas y apoyacabezas, como los años 30.",
+      "for": ["biplano", "triplano", "parasol"],
+      "defaults": {"length": 0.86, "width": 0.105, "height": 0.130, "nose": 0.14, "wing_x": 0.235, "wing_z": -0.40, "tail_z": 0.12, "vtail_z": 0.12},
+      "nose": {"close": 0.07, "e": 0.5, "z": 0.0},
+      "hatch": {"on": true, "side": "top", "x0": 0.045, "len": 0.155},
+      "sections": [
+        {"x": 0.00, "w": 0.80, "top": 0.38, "bot": 0.40, "nt": 2.1, "nb": 2.6},
+        {"x": 0.025, "w": 0.91, "top": 0.42, "bot": 0.445, "nt": 2.1, "nb": 3.0},
+        {"x": 0.10, "w": 1.00, "top": 0.445, "bot": 0.50, "nt": 2.2, "nb": 5.0},
+        {"x": 0.28, "w": 1.00, "top": 0.455, "bot": 0.50, "nt": 2.2, "nb": 6.0},
+        {"x": 0.42, "w": 0.98, "top": 0.48, "bot": 0.495, "nt": 2.1, "nb": 6.0},
+        {"x": 0.50, "w": 0.90, "top": 0.47, "bot": 0.46, "nt": 2.1, "nb": 6.0},
+        {"x": 0.72, "w": 0.58, "top": 0.33, "bot": 0.27, "nt": 2.1, "nb": 5.0},
+        {"x": 0.90, "w": 0.24, "top": 0.21, "bot": 0.11, "nt": 2.1, "nb": 4.0},
+        {"x": 1.00, "w": 0.07, "top": 0.15, "bot": 0.05, "nt": 2.2, "nb": 3.0}
+      ],
+      "canopy": {"on": true, "kind": "open", "x0": 0.37, "len": 0.115, "w": 0.66, "h": 0.22, "hatch": false},
+      "cowl": {"kind": "radial", "len": 0.45}, "twin": true, "engine": "nose", "gear": "taildragger", "wing_pos": "low"
+    },
+    "racer": {
+      "name": "Carreras", "icon": "🚀",
+      "desc": "Muy fino, morro largo y la cabina bien atrás: el estilo de los aviones de carreras de los años 30.",
+      "for": ["carreras", "velocidad"],
+      "defaults": {"length": 0.88, "width": 0.088, "height": 0.108, "nose": 0.30, "wing_x": 0.27, "wing_z": -0.26, "tail_z": 0.08, "vtail_z": 0.16},
+      "nose": {"close": 0.14, "e": 0.55, "z": 0.0},
+      "hatch": {"on": true, "side": "top", "x0": 0.09, "len": 0.20},
+      "sections": [
+        {"x": 0.00, "w": 0.60, "top": 0.27, "bot": 0.27, "nt": 2.0, "nb": 2.0},
+        {"x": 0.04, "w": 0.75, "top": 0.345, "bot": 0.35, "nt": 2.0, "nb": 2.0},
+        {"x": 0.14, "w": 0.93, "top": 0.43, "bot": 0.45, "nt": 2.0, "nb": 2.0},
+        {"x": 0.30, "w": 1.00, "top": 0.48, "bot": 0.50, "nt": 2.0, "nb": 2.1},
+        {"x": 0.46, "w": 0.95, "top": 0.49, "bot": 0.47, "nt": 2.0, "nb": 2.1},
+        {"x": 0.62, "w": 0.77, "top": 0.45, "bot": 0.36, "nt": 1.9, "nb": 2.0},
+        {"x": 0.82, "w": 0.42, "top": 0.31, "bot": 0.18, "nt": 1.9, "nb": 2.0},
+        {"x": 1.00, "w": 0.09, "top": 0.18, "bot": 0.03, "nt": 2.0, "nb": 2.0}
+      ],
+      "canopy": {"on": true, "kind": "razorback", "x0": 0.52, "len": 0.25, "w": 0.60, "h": 0.22, "hatch": false},
+      "cowl": {"kind": "round", "len": 0.55}, "twin": true, "engine": "nose", "gear": "taildragger", "wing_pos": "low"
+    },
+    "glider": {
+      "name": "Velero", "icon": "🪶",
+      "desc": "Vaina en forma de gota y cola muy fina. El morro alargado lleva la batería para equilibrar.",
+      "for": ["planeador", "motovelero"],
+      "defaults": {"length": 0.56, "width": 0.066, "height": 0.082, "nose": 0.18, "wing_x": 0.275, "wing_z": 0.37, "tail_z": 0.14, "vtail_z": 0.17},
+      "nose": {"close": 0.13, "e": 0.55, "z": -0.10},
+      "hatch": {"on": false, "side": "top", "x0": 0.05, "len": 0.15},
+      "sections": [
+        {"x": 0.00, "w": 0.52, "top": 0.17, "bot": 0.27, "nt": 2.0, "nb": 2.0},
+        {"x": 0.04, "w": 0.70, "top": 0.25, "bot": 0.36, "nt": 2.0, "nb": 2.0},
+        {"x": 0.12, "w": 0.94, "top": 0.39, "bot": 0.47, "nt": 2.0, "nb": 2.0},
+        {"x": 0.20, "w": 1.00, "top": 0.47, "bot": 0.50, "nt": 2.0, "nb": 2.0},
+        {"x": 0.30, "w": 0.92, "top": 0.50, "bot": 0.44, "nt": 2.0, "nb": 2.0},
+        {"x": 0.42, "w": 0.60, "top": 0.43, "bot": 0.24, "nt": 2.0, "nb": 2.0},
+        {"x": 0.53, "w": 0.42, "top": 0.32, "bot": 0.12, "nt": 2.0, "nb": 2.0},
+        {"x": 0.75, "w": 0.33, "top": 0.255, "bot": 0.06, "nt": 2.0, "nb": 2.0},
+        {"x": 1.00, "w": 0.24, "top": 0.21, "bot": 0.02, "nt": 2.0, "nb": 2.0}
+      ],
+      "canopy": {"on": true, "kind": "glider", "x0": 0.055, "len": 0.205, "w": 0.80, "h": 0.12, "hatch": true},
+      "cowl": {"kind": "none", "len": 0.50}, "twin": true, "engine": "nose", "gear": "skid", "wing_pos": "high"
+    },
+    "pod_boom": {
+      "name": "Góndola y tubo", "icon": "🥄",
+      "desc": "Una góndola corta impresa y un tubo de carbono como cola: ligero y barato de reparar.",
+      "for": ["planeador", "motovelero", "3D ligero"],
+      "defaults": {"length": 0.27, "width": 0.200, "height": 0.245, "nose": 0.25, "wing_x": 0.52, "wing_z": 0.40, "tail_z": 0.16, "vtail_z": 0.24},
+      "boom": {"d": 10, "x1": 0.60},
+      "nose": {"close": 0.26, "e": 0.55, "z": -0.06},
+      "hatch": {"on": false, "side": "top", "x0": 0.10, "len": 0.34},
+      "sections": [
+        {"x": 0.00, "w": 0.54, "top": 0.20, "bot": 0.26, "nt": 2.0, "nb": 2.0},
+        {"x": 0.09, "w": 0.76, "top": 0.31, "bot": 0.38, "nt": 2.0, "nb": 2.0},
+        {"x": 0.27, "w": 0.98, "top": 0.45, "bot": 0.49, "nt": 2.2, "nb": 2.0},
+        {"x": 0.45, "w": 1.00, "top": 0.50, "bot": 0.50, "nt": 2.4, "nb": 2.0},
+        {"x": 0.66, "w": 0.90, "top": 0.50, "bot": 0.40, "nt": 2.4, "nb": 2.0},
+        {"x": 0.80, "w": 0.66, "top": 0.43, "bot": 0.24, "zc": 0.025, "nt": 2.2, "nb": 2.0},
+        {"x": 0.92, "w": 0.42, "top": 0.27, "bot": 0.17, "zc": 0.11, "nt": 2.0, "nb": 2.0},
+        {"x": 1.00, "w": 0.32, "top": 0.145, "bot": 0.145, "zc": 0.16, "nt": 2.0, "nb": 2.0}
+      ],
+      "canopy": {"on": true, "kind": "glider", "x0": 0.10, "len": 0.38, "w": 0.80, "h": 0.12, "hatch": true},
+      "cowl": {"kind": "none", "len": 0.50}, "engine": "nose", "gear": "skid", "wing_pos": "high"
+    },
+    "twin_boom": {
+      "name": "Góndola y doble larguero", "icon": "🛰️",
+      "desc": "Góndola corta con el motor detrás; la cola cuelga de dos tubos de carbono que salen del ala.",
+      "for": ["cámara", "vigilancia", "empujador"],
+      "defaults": {"length": 0.40, "width": 0.200, "height": 0.230, "nose": 0.25, "wing_x": 0.46, "wing_z": 0.34, "tail_z": 0.0, "vtail_z": 0.0},
+      "booms": {"on": true, "y": 0.155, "d": 12, "x0": 0.42, "x1": 0.74},
+      "nose": {"close": 0.24, "e": 0.5, "z": -0.05},
+      "tail": {"close": 0.22, "e": 0.5, "z": 0.06},
+      "hatch": {"on": true, "side": "top", "x0": 0.17, "len": 0.27},
+      "sections": [
+        {"x": 0.00, "w": 0.56, "top": 0.22, "bot": 0.28, "nt": 2.2, "nb": 2.2},
+        {"x": 0.08, "w": 0.77, "top": 0.33, "bot": 0.40, "nt": 2.3, "nb": 2.3},
+        {"x": 0.24, "w": 0.98, "top": 0.45, "bot": 0.49, "nt": 2.6, "nb": 2.6},
+        {"x": 0.42, "w": 1.00, "top": 0.50, "bot": 0.50, "nt": 2.8, "nb": 2.8},
+        {"x": 0.70, "w": 1.00, "top": 0.50, "bot": 0.46, "nt": 2.8, "nb": 2.8},
+        {"x": 0.88, "w": 0.86, "top": 0.45, "bot": 0.36, "nt": 2.4, "nb": 2.4},
+        {"x": 1.00, "w": 0.66, "top": 0.36, "bot": 0.26, "nt": 2.1, "nb": 2.1}
+      ],
+      "canopy": {"on": false, "kind": "bubble", "x0": 0.15, "len": 0.36, "w": 0.76, "h": 0.26, "hatch": true},
+      "cowl": {"kind": "none", "len": 0.45}, "engine": "pusher", "gear": "tricycle", "wing_pos": "high"
+    },
+    "airliner": {
+      "name": "Avión de pasajeros", "icon": "🛫",
+      "desc": "Tubo redondo con morro de avión de línea, fila de ventanillas y cono de cola que sube.",
+      "for": ["pasajeros", "bimotor", "turbinas en góndola"],
+      "defaults": {"length": 0.90, "width": 0.092, "height": 0.096, "nose": 0.15, "wing_x": 0.36, "wing_z": -0.34, "tail_z": 0.28, "vtail_z": 0.40},
+      "nose": {"close": 0.095, "e": 0.55, "z": -0.13},
+      "hatch": {"on": true, "side": "top", "x0": 0.15, "len": 0.17},
+      "sections": [
+        {"x": 0.00, "w": 0.62, "top": 0.25, "bot": 0.33, "nt": 2.0, "nb": 2.0},
+        {"x": 0.04, "w": 0.80, "top": 0.33, "bot": 0.42, "nt": 2.0, "nb": 2.0},
+        {"x": 0.09, "w": 0.96, "top": 0.45, "bot": 0.49, "nt": 2.0, "nb": 2.0},
+        {"x": 0.14, "w": 1.00, "top": 0.50, "bot": 0.50, "nt": 2.0, "nb": 2.0},
+        {"x": 0.64, "w": 1.00, "top": 0.50, "bot": 0.50, "nt": 2.0, "nb": 2.0},
+        {"x": 0.79, "w": 0.80, "top": 0.41, "bot": 0.41, "zc": 0.075, "nt": 2.0, "nb": 2.0},
+        {"x": 0.91, "w": 0.46, "top": 0.24, "bot": 0.24, "zc": 0.215, "nt": 2.0, "nb": 2.0},
+        {"x": 1.00, "w": 0.15, "top": 0.08, "bot": 0.08, "zc": 0.32, "nt": 2.0, "nb": 2.0}
+      ],
+      "windows": {
+        "front": {"x0": 0.030, "x1": 0.090, "poly": [[-0.25, 0.225], [0.25, 0.225], [0.21, 0.345], [-0.21, 0.345]], "split": 0.03},
+        "side": [
+          [[0.063, 0.205], [0.071, 0.315], [0.092, 0.325], [0.105, 0.300], [0.105, 0.205]]
+        ],
+        "row": {"x0": 0.155, "x1": 0.715, "z": 0.115, "pitch": 0.0215, "w": 0.0095, "h": 0.135}
+      },
+      "canopy": {"on": true, "kind": "airliner", "x0": 0.03, "len": 0.69, "w": 1.0, "h": 0, "hatch": false},
+      "cowl": {"kind": "none", "len": 0.45}, "engine": "edf_pods", "gear": "tricycle", "wing_pos": "low"
+    },
+    "cargo": {
+      "name": "Carguero", "icon": "📦",
+      "desc": "Panza ancha y plana, ala arriba y cola que sube, para llevar carga o una cámara grande.",
+      "for": ["carga", "cuatrimotor", "bimotor"],
+      "defaults": {"length": 0.74, "width": 0.125, "height": 0.130, "nose": 0.12, "wing_x": 0.30, "wing_z": 0.40, "tail_z": 0.33, "vtail_z": 0.40},
+      "nose": {"close": 0.10, "e": 0.5, "z": -0.10},
+      "hatch": {"on": true, "side": "top", "x0": 0.115, "len": 0.17},
+      "sections": [
+        {"x": 0.00, "w": 0.60, "top": 0.24, "bot": 0.32, "nt": 2.2, "nb": 2.4},
+        {"x": 0.03, "w": 0.77, "top": 0.31, "bot": 0.41, "nt": 2.3, "nb": 2.8},
+        {"x": 0.08, "w": 0.94, "top": 0.42, "bot": 0.48, "nt": 2.5, "nb": 3.6},
+        {"x": 0.13, "w": 1.00, "top": 0.49, "bot": 0.50, "nt": 2.6, "nb": 4.2},
+        {"x": 0.24, "w": 1.00, "top": 0.50, "bot": 0.50, "nt": 2.6, "nb": 4.6},
+        {"x": 0.54, "w": 1.00, "top": 0.50, "bot": 0.50, "nt": 2.6, "nb": 4.6},
+        {"x": 0.72, "w": 0.82, "top": 0.37, "bot": 0.35, "zc": 0.12, "nt": 2.4, "nb": 3.6},
+        {"x": 0.87, "w": 0.48, "top": 0.21, "bot": 0.20, "zc": 0.265, "nt": 2.2, "nb": 2.6},
+        {"x": 1.00, "w": 0.14, "top": 0.09, "bot": 0.09, "zc": 0.36, "nt": 2.0, "nb": 2.0}
+      ],
+      "windows": {
+        "front": {"x0": 0.020, "x1": 0.082, "poly": [[-0.27, 0.205], [0.27, 0.205], [0.23, 0.330], [-0.23, 0.330]], "split": 0.03},
+        "side": [
+          [[0.056, 0.180], [0.066, 0.300], [0.086, 0.315], [0.108, 0.300], [0.108, 0.180]]
+        ],
+        "row": {"x0": 0.170, "x1": 0.520, "z": 0.140, "pitch": 0.070, "w": 0.024, "h": 0.150}
+      },
+      "canopy": {"on": true, "kind": "airliner", "x0": 0.02, "len": 0.50, "w": 1.0, "h": 0, "hatch": false},
+      "cowl": {"kind": "none", "len": 0.45}, "engine": "quad", "gear": "tricycle", "wing_pos": "high"
+    },
+    "jet": {
+      "name": "Reactor", "icon": "⚡",
+      "desc": "Morro afilado, dos tomas de aire a los lados y tobera abierta. Lleva una turbina eléctrica (EDF) dentro.",
+      "for": ["reactor", "delta", "doble deriva"],
+      "defaults": {"length": 1.12, "width": 0.096, "height": 0.098, "nose": 0.30, "wing_x": 0.40, "wing_z": 0.26, "tail_z": 0.10, "vtail_z": 0.36},
+      "nose": {"close": 0.20, "e": 0.80, "z": -0.12},
+      "hatch": {"on": false, "side": "top", "x0": 0.13, "len": 0.16},
+      "sections": [
+        {"x": 0.00, "w": 0.46, "top": 0.19, "bot": 0.25, "nt": 2.0, "nb": 2.0},
+        {"x": 0.06, "w": 0.56, "top": 0.26, "bot": 0.32, "nt": 2.0, "nb": 2.1},
+        {"x": 0.18, "w": 0.75, "top": 0.38, "bot": 0.43, "nt": 2.1, "nb": 2.4},
+        {"x": 0.32, "w": 0.92, "top": 0.46, "bot": 0.49, "nt": 2.3, "nb": 2.8},
+        {"x": 0.46, "w": 1.00, "top": 0.50, "bot": 0.50, "nt": 2.6, "nb": 3.0},
+        {"x": 0.74, "w": 1.00, "top": 0.48, "bot": 0.48, "nt": 2.5, "nb": 2.7},
+        {"x": 0.90, "w": 0.90, "top": 0.43, "bot": 0.43, "nt": 2.2, "nb": 2.2},
+        {"x": 1.00, "w": 0.78, "top": 0.375, "bot": 0.375, "nt": 2.0, "nb": 2.0}
+      ],
+      "canopy": {"on": true, "kind": "bubble", "x0": 0.155, "len": 0.23, "w": 0.66, "h": 0.24, "hatch": true},
+      "cowl": {"kind": "none", "len": 0.45}, "engine": "edf", "gear": "tricycle", "wing_pos": "mid"
+    },
+    "amphibian": {
+      "name": "Anfibio deportivo", "icon": "🌊", "hull": true, "pylon_fair": true,
+      "desc": "Cabina ancha delante, casco con quilla y escalón, y dos aletas flotantes a los lados, pensadas para sostenerlo en agua en calma. El motor empuja desde un pilón, detrás de la cabina.",
+      "for": ["hidroavión", "anfibio"],
+      "defaults": {"length": 0.74, "width": 0.17, "height": 0.185, "nose": 0.15, "wing_x": 0.40, "wing_z": 0.40, "tail_z": 0.30, "vtail_z": 0.30},
+      "nose": {"close": 0.17, "e": 0.46, "z": -0.10},
+      "hatch": {"on": false, "side": "top", "x0": 0.10, "len": 0.2},
+      "sponsons": {"on": true, "x": 0.365, "len": 0.24, "out": 0.72, "z": -0.21, "up": 0.045, "t": 0.2, "tip": 0.56, "tt": 0.6, "sweep": 0.72, "e": 1.4, "tabs": [0.27, 0.62]},
+      "sections": [
+        {"x": 0.0, "w": 0.66, "top": 0.24, "bot": 0.36, "zc": -0.10, "nt": 2.1, "nb": 1.8},
+        {"x": 0.07, "w": 0.84, "top": 0.31, "bot": 0.39, "zc": -0.10, "nt": 2.2, "nb": 1.65},
+        {"x": 0.18, "w": 0.98, "top": 0.38, "bot": 0.40, "zc": -0.10, "nt": 2.3, "nb": 1.5},
+        {"x": 0.30, "w": 1.0, "top": 0.47, "bot": 0.40, "zc": -0.10, "nt": 2.3, "nb": 1.42},
+        {"x": 0.44, "w": 0.98, "top": 0.55, "bot": 0.40, "zc": -0.10, "nt": 2.3, "nb": 1.4},
+        {"x": 0.52, "w": 0.92, "top": 0.55, "bot": 0.40, "zc": -0.10, "nt": 2.3, "nb": 1.4},
+        {"x": 0.52, "w": 0.91, "top": 0.55, "bot": 0.32, "zc": -0.10, "nt": 2.3, "nb": 1.45},
+        {"x": 0.68, "w": 0.70, "top": 0.42, "bot": 0.29, "zc": -0.03, "nt": 2.2, "nb": 1.5},
+        {"x": 0.84, "w": 0.36, "top": 0.20, "bot": 0.17, "zc": 0.14, "nt": 2.0, "nb": 1.8},
+        {"x": 1.0, "w": 0.13, "top": 0.09, "bot": 0.08, "zc": 0.27, "nt": 2.0, "nb": 2.0}
+      ],
+      "dome": "cockpit", "canopy": {"on": true, "kind": "bubble", "x0": 0.095, "len": 0.32, "w": 0.92, "h": 0.24, "hatch": true},
+      "cowl": {"kind": "none", "len": 0.45}, "engine": "pylon", "gear": "hull", "wing_pos": "high"
+    },
+    "flying_boat": {
+      "name": "Casco de hidroavión", "icon": "⛵", "hull": true,
+      "desc": "Fondo en V con rediente (el escalón que lo despega del agua) y cola alta. El motor va en un pilón.",
+      "for": ["hidroavión"],
+      "defaults": {"length": 0.80, "width": 0.108, "height": 0.125, "nose": 0.15, "wing_x": 0.33, "wing_z": 0.37, "tail_z": 0.34, "vtail_z": 0.34},
+      "nose": {"close": 0.15, "e": 0.55, "z": 0.10},
+      "hatch": {"on": false, "side": "top", "x0": 0.08, "len": 0.16},
+      "sections": [
+        {"x": 0.00, "w": 0.56, "top": 0.25, "bot": 0.24, "nt": 2.1, "nb": 1.8},
+        {"x": 0.05, "w": 0.76, "top": 0.34, "bot": 0.36, "nt": 2.2, "nb": 1.7},
+        {"x": 0.15, "w": 0.95, "top": 0.43, "bot": 0.47, "nt": 2.4, "nb": 1.5},
+        {"x": 0.30, "w": 1.00, "top": 0.47, "bot": 0.50, "nt": 2.6, "nb": 1.4},
+        {"x": 0.49, "w": 1.00, "top": 0.48, "bot": 0.52, "nt": 2.6, "nb": 1.35},
+        {"x": 0.49, "w": 0.99, "top": 0.48, "bot": 0.41, "nt": 2.6, "nb": 1.4},
+        {"x": 0.68, "w": 0.76, "top": 0.38, "bot": 0.33, "zc": 0.07, "nt": 2.4, "nb": 1.5},
+        {"x": 0.85, "w": 0.42, "top": 0.22, "bot": 0.21, "zc": 0.20, "nt": 2.1, "nb": 1.7},
+        {"x": 1.00, "w": 0.15, "top": 0.09, "bot": 0.09, "zc": 0.32, "nt": 2.0, "nb": 2.0}
+      ],
+      "canopy": {"on": true, "kind": "bubble", "x0": 0.13, "len": 0.20, "w": 0.72, "h": 0.22, "hatch": true},
+      "cowl": {"kind": "none", "len": 0.45}, "engine": "pylon", "gear": "hull", "wing_pos": "high"
+    },
+    "observer": {
+      "name": "Cabina panorámica", "icon": "", "fat": true,
+      "desc": "Un huevo de cristal delante y la cola fina y alta, como un helicóptero con alas. Los motores van en el ala y el morro queda libre para una cámara.",
+      "for": ["cámara", "observación", "bimotor"],
+      "defaults": {"length": 0.72, "width": 0.165, "height": 0.205, "nose": 0.2, "wing_x": 0.27, "wing_z": 0.42, "tail_z": 0.33, "vtail_z": 0.4},
+      "nose": {"close": 0.15, "e": 0.5, "z": -0.08},
+      "hatch": {"on": true, "side": "top", "x0": 0.12, "len": 0.17},
+      "sections": [
+        {"x": 0, "w": 0.62, "top": 0.3, "bot": 0.36, "zc": -0.06, "nt": 2, "nb": 2},
+        {"x": 0.05, "w": 0.8, "top": 0.38, "bot": 0.42, "zc": -0.03, "nt": 2, "nb": 2},
+        {"x": 0.13, "w": 0.97, "top": 0.46, "bot": 0.48, "nt": 2.1, "nb": 2.2},
+        {"x": 0.23, "w": 1, "top": 0.5, "bot": 0.5, "nt": 2.2, "nb": 2.4},
+        {"x": 0.34, "w": 0.95, "top": 0.5, "bot": 0.47, "nt": 2.3, "nb": 2.4},
+        {"x": 0.43, "w": 0.74, "top": 0.4, "bot": 0.36, "zc": 0.1, "nt": 2.2, "nb": 2.2},
+        {"x": 0.52, "w": 0.46, "top": 0.235, "bot": 0.235, "zc": 0.245, "nt": 2.1, "nb": 2.1},
+        {"x": 0.62, "w": 0.34, "top": 0.175, "bot": 0.18, "zc": 0.285, "nt": 2, "nb": 2},
+        {"x": 0.8, "w": 0.27, "top": 0.135, "bot": 0.14, "zc": 0.31, "nt": 2, "nb": 2},
+        {"x": 1, "w": 0.2, "top": 0.1, "bot": 0.1, "zc": 0.33, "nt": 2, "nb": 2}
+      ],
+      "windows": {"front": {"x0": 0.0, "x1": 0.13, "poly": [[-0.36, -0.2], [0.36, -0.2], [0.33, 0.3], [-0.33, 0.3]], "split": 0.03}, "side": [[[0.05, -0.26], [0.05, 0.24], [0.085, 0.33], [0.16, 0.4], [0.16, -0.3], [0.1, -0.32]], [[0.172, -0.3], [0.172, 0.4], [0.255, 0.4], [0.255, -0.24]], [[0.267, -0.23], [0.267, 0.4], [0.33, 0.4], [0.365, 0.2], [0.36, -0.06]]]},
+      "canopy": {"on": true, "kind": "cabin", "x0": 0.02, "len": 0.35, "w": 1.0, "h": 0, "hatch": false},
+      "cowl": {"kind": "none", "len": 0.5}, "engine": "twin", "gear": "tricycle", "wing_pos": "high"
+    },
+    "whale": {
+      "name": "Carguero ballena", "icon": "", "fat": true,
+      "desc": "La cabina abajo y encima una joroba enorme para la carga. El más gordo y el más simpático de la lista.",
+      "for": ["carga", "bimotor", "cuatrimotor"],
+      "defaults": {"length": 0.74, "width": 0.135, "height": 0.205, "nose": 0.12, "wing_x": 0.31, "wing_z": 0.05, "tail_z": 0.2, "vtail_z": 0.3},
+      "nose": {"close": 0.09, "e": 0.5, "z": -0.3},
+      "hatch": {"on": true, "side": "top", "x0": 0.24, "len": 0.16, "lo": 0.235},
+      "sections": [
+        {"x": 0, "w": 0.5, "top": 0.094, "bot": 0.113, "zc": -0.321, "nt": 2, "nb": 2.2},
+        {"x": 0.03, "w": 0.62, "top": 0.123, "bot": 0.146, "zc": -0.311, "nt": 2, "nb": 2.4},
+        {"x": 0.09, "w": 0.78, "top": 0.156, "bot": 0.203, "zc": -0.269, "nt": 2, "nb": 2.8},
+        {"x": 0.135, "w": 0.88, "top": 0.198, "bot": 0.259, "zc": -0.212, "nt": 2, "nb": 3.2},
+        {"x": 0.18, "w": 0.96, "top": 0.396, "bot": 0.349, "zc": -0.123, "nt": 2, "nb": 3.4},
+        {"x": 0.23, "w": 1, "top": 0.538, "bot": 0.406, "zc": -0.066, "nt": 2, "nb": 3.4},
+        {"x": 0.3, "w": 1, "top": 0.528, "bot": 0.472, "nt": 2.1, "nb": 3.4},
+        {"x": 0.5, "w": 1, "top": 0.528, "bot": 0.472, "nt": 2.1, "nb": 3.4},
+        {"x": 0.64, "w": 0.88, "top": 0.443, "bot": 0.358, "zc": 0.028, "nt": 2.1, "nb": 3.0},
+        {"x": 0.8, "w": 0.55, "top": 0.264, "bot": 0.189, "zc": 0.094, "nt": 2, "nb": 2.4},
+        {"x": 1, "w": 0.14, "top": 0.094, "bot": 0.075, "zc": 0.189, "nt": 2, "nb": 2}
+      ],
+      "windows": {"front": {"x0": 0.025, "x1": 0.085, "poly": [[-0.27, -0.27], [0.27, -0.27], [0.23, -0.14], [-0.23, -0.14]], "split": 0.03}, "side": [[[0.055, -0.28], [0.063, -0.19], [0.085, -0.145], [0.118, -0.13], [0.118, -0.28]]]},
+      "canopy": {"on": true, "kind": "airliner", "x0": 0.03, "len": 0.11, "w": 1.0, "h": 0, "hatch": false},
+      "cowl": {"kind": "none", "len": 0.45}, "engine": "twin", "gear": "tricycle", "wing_pos": "mid"
+    },
+    "barrel": {
+      "name": "Barril de carreras", "icon": "", "fat": true,
+      "desc": "Morro radial enorme, cuerpo corto en forma de gota y la cabina pegada a la cola. De los corredores más locos de los años 30.",
+      "for": ["carreras", "exhibición"],
+      "defaults": {"length": 0.7, "width": 0.205, "height": 0.235, "nose": 0.2, "wing_x": 0.25, "wing_z": -0.2, "tail_z": 0.1, "vtail_z": 0.2},
+      "nose": {"close": 0.1, "e": 0.5, "z": 0},
+      "hatch": {"on": true, "side": "top", "x0": 0.09, "len": 0.2},
+      "sections": [
+        {"x": 0, "w": 0.84, "top": 0.42, "bot": 0.42, "nt": 2, "nb": 2},
+        {"x": 0.05, "w": 0.94, "top": 0.47, "bot": 0.47, "nt": 2, "nb": 2},
+        {"x": 0.16, "w": 1, "top": 0.5, "bot": 0.5, "nt": 2, "nb": 2},
+        {"x": 0.32, "w": 0.98, "top": 0.5, "bot": 0.48, "nt": 2, "nb": 2},
+        {"x": 0.5, "w": 0.82, "top": 0.46, "bot": 0.38, "nt": 2, "nb": 2},
+        {"x": 0.66, "w": 0.6, "top": 0.4, "bot": 0.27, "nt": 2, "nb": 2},
+        {"x": 0.82, "w": 0.34, "top": 0.32, "bot": 0.15, "nt": 1.9, "nb": 2},
+        {"x": 0.93, "w": 0.16, "top": 0.25, "bot": 0.08, "nt": 1.9, "nb": 2},
+        {"x": 1, "w": 0.07, "top": 0.2, "bot": 0.03, "nt": 2, "nb": 2}
+      ],
+      "canopy": {"on": true, "kind": "razorback", "x0": 0.6, "len": 0.2, "w": 0.36, "h": 0.17, "hatch": false, "fix": true},
+      "cowl": {"kind": "radial", "len": 0.36}, "engine": "nose", "gear": "taildragger", "wing_pos": "mid"
+    },
+    "old_glider": {
+      "name": "Velero antiguo", "icon": "", "tail_c": 66,
+      "desc": "Cabina abierta en la punta, el ala sobre un lomo alto y cuerpo de tablas que se afila hasta la cola. De escuela de vuelo de hace un siglo.",
+      "for": ["planeador", "ladera", "vuelo lento"],
+      "defaults": {"length": 0.6, "width": 0.075, "height": 0.15, "nose": 0.16, "wing_x": 0.3, "wing_z": 0.46, "tail_z": 0.1, "vtail_z": 0.14},
+      "nose": {"close": 0.12, "e": 0.55, "z": -0.18},
+      "hatch": {"on": true, "side": "top", "x0": 0.045, "len": 0.13},
+      "sections": [
+        {"x": 0, "w": 0.6, "top": 0.16, "bot": 0.2, "zc": -0.16, "nt": 2.6, "nb": 2.6},
+        {"x": 0.05, "w": 0.8, "top": 0.2, "bot": 0.27, "zc": -0.16, "nt": 3, "nb": 3},
+        {"x": 0.13, "w": 0.97, "top": 0.22, "bot": 0.33, "zc": -0.15, "nt": 3.6, "nb": 3.4},
+        {"x": 0.235, "w": 1, "top": 0.25, "bot": 0.36, "zc": -0.14, "nt": 4, "nb": 3.6},
+        {"x": 0.305, "w": 1, "top": 0.6, "bot": 0.37, "zc": -0.13, "nt": 4.5, "nb": 3.6},
+        {"x": 0.4, "w": 1, "top": 0.62, "bot": 0.36, "zc": -0.12, "nt": 5, "nb": 3.6},
+        {"x": 0.5, "w": 0.9, "top": 0.5, "bot": 0.33, "zc": -0.09, "nt": 4, "nb": 3.4},
+        {"x": 0.62, "w": 0.7, "top": 0.32, "bot": 0.25, "zc": -0.03, "nt": 3.4, "nb": 3},
+        {"x": 0.8, "w": 0.42, "top": 0.18, "bot": 0.14, "zc": 0.04, "nt": 3, "nb": 2.6},
+        {"x": 1, "w": 0.16, "top": 0.1, "bot": 0.05, "zc": 0.08, "nt": 2.6, "nb": 2.4}
+      ],
+      "canopy": {"on": true, "kind": "open", "x0": 0.175, "len": 0.08, "w": 0.8, "h": 0.12, "hatch": false},
+      "cowl": {"kind": "none", "len": 0.5}, "engine": "nose", "gear": "skid", "wing_pos": "high"
+    },
+    "duster": {
+      "name": "Fumigador", "icon": "",
+      "desc": "Morro largo con la tolva y la cabina en lo alto, para ver bien el suelo. Panza recta y cola baja: el avión de trabajo del campo.",
+      "for": ["campo", "vuelo bajo", "ala baja"],
+      "defaults": {"length": 0.76, "width": 0.108, "height": 0.165, "nose": 0.24, "wing_x": 0.28, "wing_z": -0.36, "tail_z": 0.0, "vtail_z": 0.06},
+      "nose": {"close": 0.1, "e": 0.5, "z": -0.1},
+      "hatch": {"on": true, "side": "top", "x0": 0.06, "len": 0.18},
+      "sections": [
+        {"x": 0, "w": 0.64, "top": 0.1, "bot": 0.3, "zc": -0.12, "nt": 2.1, "nb": 2.4},
+        {"x": 0.04, "w": 0.78, "top": 0.13, "bot": 0.35, "zc": -0.12, "nt": 2.2, "nb": 2.6},
+        {"x": 0.13, "w": 0.94, "top": 0.19, "bot": 0.39, "zc": -0.11, "nt": 2.4, "nb": 3.4},
+        {"x": 0.26, "w": 1, "top": 0.3, "bot": 0.42, "zc": -0.08, "nt": 2.6, "nb": 4},
+        {"x": 0.36, "w": 1, "top": 0.42, "bot": 0.42, "zc": -0.08, "nt": 2.8, "nb": 4.2},
+        {"x": 0.46, "w": 0.98, "top": 0.46, "bot": 0.42, "zc": -0.08, "nt": 2.8, "nb": 4.2},
+        {"x": 0.54, "w": 0.84, "top": 0.28, "bot": 0.37, "zc": -0.07, "nt": 2.5, "nb": 3.6},
+        {"x": 0.68, "w": 0.56, "top": 0.17, "bot": 0.27, "zc": -0.05, "nt": 2.3, "nb": 3},
+        {"x": 0.85, "w": 0.32, "top": 0.11, "bot": 0.17, "zc": -0.02, "nt": 2.2, "nb": 2.6},
+        {"x": 1, "w": 0.12, "top": 0.09, "bot": 0.07, "zc": 0.02, "nt": 2, "nb": 2.2}
+      ],
+      "dome": "tower", "canopy": {"on": true, "kind": "bubble", "x0": 0.35, "len": 0.185, "w": 0.78, "h": 0.4, "hatch": false, "fix": true},
+      "cowl": {"kind": "none", "len": 0.5}, "twin": true, "engine": "nose", "gear": "taildragger", "wing_pos": "low"
+    },
+    "tube_jet": {
+      "name": "Reactor de los años 50", "icon": "", "nose_intake": 0.52,
+      "desc": "Un tubo redondo con la boca abierta en el morro: por ahí entra el aire de la turbina. Cabina de burbuja adelantada y tobera atrás.",
+      "for": ["reactor", "ala en flecha"],
+      "defaults": {"length": 0.98, "width": 0.125, "height": 0.13, "nose": 0.2, "wing_x": 0.36, "wing_z": 0.0, "tail_z": 0.16, "vtail_z": 0.36},
+      "nose": {"close": 0.12, "e": 0.45, "z": 0},
+      "hatch": {"on": false, "side": "top", "x0": 0.12, "len": 0.16},
+      "sections": [
+        {"x": 0, "w": 0.74, "top": 0.37, "bot": 0.37, "nt": 2, "nb": 2},
+        {"x": 0.02, "w": 0.8, "top": 0.4, "bot": 0.4, "nt": 2, "nb": 2},
+        {"x": 0.1, "w": 0.92, "top": 0.46, "bot": 0.46, "nt": 2, "nb": 2},
+        {"x": 0.22, "w": 1, "top": 0.5, "bot": 0.5, "nt": 2, "nb": 2},
+        {"x": 0.6, "w": 1, "top": 0.5, "bot": 0.5, "nt": 2, "nb": 2},
+        {"x": 0.78, "w": 0.98, "top": 0.49, "bot": 0.48, "nt": 2, "nb": 2},
+        {"x": 0.92, "w": 0.87, "top": 0.435, "bot": 0.425, "nt": 2, "nb": 2},
+        {"x": 1, "w": 0.76, "top": 0.37, "bot": 0.37, "nt": 2, "nb": 2}
+      ],
+      "canopy": {"on": true, "kind": "bubble", "x0": 0.17, "len": 0.2, "w": 0.6, "h": 0.26, "hatch": true},
+      "cowl": {"kind": "none", "len": 0.45}, "engine": "edf", "gear": "tricycle", "wing_pos": "mid"
+    },
+    "profile": {
+      "name": "Perfil plano (3D)", "icon": "📄",
+      "desc": "Una tabla recortada con la silueta del avión, aligerada con huecos. Muy ligero y fácil: para acrobacia 3D.",
+      "for": ["acrobacia 3D", "indoor"],
+      "defaults": {"length": 0.98, "width": 0.012, "height": 0.165, "nose": 0.2, "wing_x": 0.20, "wing_z": 0.0, "tail_z": 0.0, "vtail_z": 0.10},
+      "width_mm": 12,
+      "nose": {"close": 0.05, "e": 0.5, "z": 0.0},
+      "hatch": {"on": false, "side": "top", "x0": 0.05, "len": 0.15},
+      "sections": [
+        {"x": 0.00, "w": 1.00, "top": 0.17, "bot": 0.17, "nt": 10, "nb": 10},
+        {"x": 0.08, "w": 1.00, "top": 0.225, "bot": 0.27, "nt": 10, "nb": 10},
+        {"x": 0.20, "w": 1.00, "top": 0.31, "bot": 0.40, "nt": 10, "nb": 10},
+        {"x": 0.27, "w": 1.00, "top": 0.38, "bot": 0.42, "nt": 10, "nb": 10},
+        {"x": 0.36, "w": 1.00, "top": 0.57, "bot": 0.43, "nt": 10, "nb": 10},
+        {"x": 0.48, "w": 1.00, "top": 0.51, "bot": 0.42, "nt": 10, "nb": 10},
+        {"x": 0.68, "w": 1.00, "top": 0.31, "bot": 0.33, "nt": 10, "nb": 10},
+        {"x": 0.86, "w": 1.00, "top": 0.20, "bot": 0.21, "nt": 10, "nb": 10},
+        {"x": 1.00, "w": 1.00, "top": 0.14, "bot": 0.13, "nt": 10, "nb": 10}
+      ],
+      "canopy": {"on": false, "kind": "bubble", "x0": 0.26, "len": 0.2, "w": 1.0, "h": 0.1, "hatch": false},
+      "cowl": {"kind": "none", "len": 1.0}, "engine": "nose", "gear": "taildragger", "wing_pos": "mid"
+    }
+  },
+  "canopy_shapes": {
+    "_doc": "Cúpulas: filas [u, h, w, n]; u = 0–1 del largo, h = fracción de canopy.h sobre el lomo, w = fracción de canopy.w, n = exponente de la sección. PCHIP.",
+    "tower": [[0, 0, 0.9, 3], [0.06, 0.22, 0.92, 3.2], [0.28, 0.94, 0.98, 4], [0.36, 1, 1, 4], [0.66, 0.97, 1, 4], [0.78, 0.74, 0.96, 3.6], [0.94, 0.2, 0.88, 3], [1, 0, 0.84, 2.8]],
+    "bubble": [[0, 0, 0.34, 2.0], [0.10, 0.42, 0.66, 2.0], [0.26, 0.90, 0.93, 2.1], [0.40, 1.0, 1.0, 2.1], [0.62, 0.78, 0.90, 2.0], [0.84, 0.30, 0.62, 2.0], [1, 0, 0.30, 2.0]],
+    "cockpit": [[0, 0, 0.50, 2.0], [0.10, 0.46, 0.74, 2.0], [0.24, 0.86, 0.94, 2.1], [0.40, 1.0, 1.0, 2.2], [0.60, 0.92, 0.98, 2.2], [0.80, 0.60, 0.88, 2.2], [0.93, 0.24, 0.74, 2.1], [1, 0, 0.62, 2.0]],
+    "razorback": [[0, 0, 0.55, 2.2], [0.13, 0.78, 0.88, 2.5], [0.24, 1.0, 1.0, 2.6], [0.45, 0.95, 0.99, 2.5], [0.72, 0.50, 0.86, 2.2], [1, 0, 0.60, 2.0]],
+    "glider": [[0, 0, 0.36, 2.0], [0.18, 0.52, 0.72, 2.0], [0.45, 0.95, 0.96, 2.0], [0.62, 1.0, 1.0, 2.0], [0.85, 0.55, 0.92, 2.0], [1, 0, 0.72, 2.0]],
+    "headrest": [[0, 0.86, 0.90, 2.2], [0.10, 1.0, 1.0, 2.2], [0.40, 0.74, 0.86, 2.0], [0.75, 0.28, 0.58, 2.0], [1, 0, 0.28, 2.0]]
+  },
+  "cowl_shapes": {
+    "_doc": "Carenados: filas [s, q]; s = 0 en el cortafuegos y 1 en la boca, q = escala de la sección del cortafuegos (sobre su centro). PCHIP.",
+    "round": [[0, 1.0], [0.35, 1.0], [0.70, 0.93], [0.90, 0.82], [1, 0.74]],
+    "scoop": [[0, 1.0], [0.35, 1.0], [0.70, 0.94], [0.90, 0.84], [1, 0.77]],
+    "radial": [[0, 1.0], [0.18, 1.05], [0.45, 1.08], [0.75, 1.07], [0.92, 1.01], [1, 0.95]]
+  },
+  "nacelle_shapes": {
+    "_doc": "Góndolas: filas [u, r, dz]; u = 0–1 del largo, r = fracción de nac_d / 2, dz = fracción de nac_d que sube el centro. PCHIP. duct = radio interior en fracción de edf_d / 2.",
+    "prop": [[0, 0.88, 0], [0.10, 0.98, 0], [0.24, 1.0, 0], [0.50, 0.92, 0.02], [0.78, 0.58, 0.09], [1, 0.12, 0.18]],
+    "edf": [[0, 0.90, 0], [0.05, 0.965, 0], [0.24, 1.0, 0], [0.62, 0.96, 0], [1, 0.84, 0]],
+    "duct": [[0, 1.10, 0], [0.12, 1.0, 0], [0.62, 1.0, 0], [1, 0.95, 0]]
+  },
+  "sponson": [[0, 0.07, -0.07], [0.02, 0.20, -0.19], [0.06, 0.32, -0.32], [0.14, 0.43, -0.44], [0.27, 0.49, -0.50], [0.42, 0.50, -0.50], [0.58, 0.44, -0.43], [0.66, 0.395, -0.365], [0.74, 0.33, -0.29], [0.88, 0.19, -0.13], [1, 0.07, 0.01]],
+  "float": {
+    "_doc": "Flotador (mismas fórmulas que un fuselaje, morro cerrado).",
+    "nose": {"close": 0.20, "e": 0.6, "z": 0.22},
+    "sections": [
+      {"x": 0.00, "w": 0.52, "top": 0.24, "bot": 0.20, "zc": 0.16, "nt": 2.6, "nb": 1.8},
+      {"x": 0.10, "w": 0.82, "top": 0.36, "bot": 0.42, "zc": 0.09, "nt": 3.0, "nb": 1.6},
+      {"x": 0.28, "w": 1.00, "top": 0.46, "bot": 0.52, "zc": 0.02, "nt": 3.4, "nb": 1.4},
+      {"x": 0.54, "w": 1.00, "top": 0.48, "bot": 0.52, "zc": 0.0, "nt": 3.4, "nb": 1.35},
+      {"x": 0.54, "w": 0.99, "top": 0.48, "bot": 0.38, "zc": 0.0, "nt": 3.4, "nb": 1.4},
+      {"x": 0.78, "w": 0.72, "top": 0.36, "bot": 0.26, "zc": 0.10, "nt": 3.0, "nb": 1.5},
+      {"x": 1.00, "w": 0.16, "top": 0.12, "bot": 0.08, "zc": 0.32, "nt": 2.4, "nb": 1.8}
+    ]
+  }
+}

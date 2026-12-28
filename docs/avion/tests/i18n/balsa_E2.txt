@@ -1,0 +1,124 @@
+Lateral|Side
+A cada lado del cuerpo.|On each side of the body.
+El hueco de arriba es el asiento del ala. Haz uno derecho y uno izquierdo.|The gap on top is where the wing sits. Make one right and one left.
+El hueco de abajo es el asiento del ala. Haz uno derecho y uno izquierdo.|The gap at the bottom is where the wing sits. Make one right and one left.
+Cortafuegos|Firewall
+Cortafuegos, segunda capa|Firewall, second layer
+Delante del todo: aquí va el motor.|At the very front: the motor goes here.
+Delante del todo.|At the very front.
+Pégalo con epoxi, con un triángulo de balsa detrás en cada lado y dos palillos por lateral.|Glue it with epoxy, with a balsa triangle behind it on each side and two toothpicks per side.
+Pegada detrás del cortafuegos.|Glued behind the firewall.
+Pega las dos capas con epoxi, con los agujeros a la vez.|Glue both layers with epoxy, with the holes lined up.
+Cuaderna {#}|Former {#}
+A {#} cm del morro.|{#} cm from the nose.
+Prueba primero las lengüetas, sin pegamento.|Try the tabs first, without glue.
+Justo delante del ala.|Just ahead of the wing.
+Debajo del ala.|Under the wing.
+Encima del ala.|Above the wing.
+Justo detrás del ala.|Just behind the wing.
+Entre el ala y la cola.|Between the wing and the tail.
+En la cola: cierra el cuerpo.|At the tail: it closes the body.
+Bandeja de la batería, delante|Battery tray, front
+Bandeja de la batería, delante {#}|Battery tray, front {#}
+Bandeja de la batería, detrás|Battery tray, rear
+Desde el cortafuegos hasta la cuaderna del ala.|From the firewall to the former at the wing.
+La batería se sujeta con una correa por las ranuras: así se puede mover para equilibrar.|A strap through the slots holds the battery, so you can slide it to balance the plane.
+Bandeja de los servos|Servo tray
+Debajo del ala, detrás de la batería.|Under the wing, behind the battery.
+Encima del ala, detrás de la batería.|Above the wing, behind the battery.
+Un servo mueve el elevador y el otro el timón.|One servo moves the elevator and the other the rudder.
+Placa de los tornillos del ala|Wing bolt plate
+Entre los laterales, junto al borde de atrás del ala.|Between the sides, near the rear edge of the wing.
+Clava las dos tuercas de garra por el lado contrario al ala y pega la placa con epoxi.|Press the two T-nuts in from the side away from the wing and glue the plate with epoxy.
+Techo {#}|Top {#}
+Piso {#}|Floor {#}
+Arriba, entre los laterales y sobre los listones.|On top, between the sides and over the strips.
+Abajo, entre los laterales y sobre los listones.|At the bottom, between the sides and over the strips.
+La veta va de lado a lado del cuerpo.|The grain runs from side to side of the body.
+Tapajuntas del techo|Top joint strip
+Tapajuntas del piso|Floor joint strip
+Por dentro, sobre la unión de dos piezas.|Inside, over the joint between two parts.
+Tapa|Hatch
+Arriba, delante del ala. Se quita para cambiar la batería.|On top, ahead of the wing. It comes off to change the battery.
+Va suelta: entra por delante con la lengüeta y se cierra detrás con los imanes.|It is not glued: the tab slides in at the front and the magnets hold it at the back.
+Lengüeta de la tapa|Hatch tab
+Pegada debajo de la tapa, delante.|Glued under the hatch, at the front.
+Asoma {#} mm: entra debajo del techo.|It sticks out {#} mm: it goes under the top.
+Asoma {#} mm: entra debajo del techo. Pon en medio una tirita de balsa de {#} mm.|It sticks out {#} mm: it goes under the top. Put a {#} mm balsa strip in between.
+Apoyo de la tapa|Hatch rest
+Debajo del techo, detrás de la tapa.|Under the top, behind the hatch.
+Pega aquí dos imanes y los otros dos en la tapa. Comprueba antes que se atraen.|Glue two magnets here and the other two in the hatch. Check first that they attract.
+Pega aquí dos imanes y los otros dos en la tapa. Comprueba antes que se atraen. Pon en medio una tirita de balsa de {#} mm.|Glue two magnets here and the other two in the hatch. Check first that they attract. Put a {#} mm balsa strip in between.
+Refuerzo del lateral {#}|Side doubler {#}
+Por dentro del lateral, entre dos cuadernas.|Inside the side, between two formers.
+La veta va de pie, cruzada con la del lateral.|The grain runs up and down, across the grain of the side.
+Placa del tren|Landing gear plate
+Placa del tren, segunda capa|Landing gear plate, second layer
+Placa de la rueda de morro|Nose wheel plate
+Placa de la rueda de morro, segunda capa|Nose wheel plate, second layer
+En la panza, entre dos cuadernas.|On the belly, between two formers.
+Encima de la otra, por dentro.|On top of the other one, inside.
+Por debajo del centro del ala, de la costilla del centro a la primera, una a cada lado.|Under the center of the wing, from the center rib to the first one, one on each side.
+Por debajo del centro del ala, de la costilla del centro a la primera, una a cada lado. Van dos, una sobre otra.|Under the center of the wing, from the center rib to the first one, one on each side. Two layers, one over the other.
+Pégala con epoxi. El alambre del tren se sujeta con abrazaderas y tornillos.|Glue it with epoxy. Clamps and screws hold the landing gear wire.
+Estabilizador|Stabilizer
+Detrás, tumbado sobre los laterales y a escuadra con el ala.|At the back, flat on the sides and square to the wing.
+Mide de cada punta a la misma cuaderna del morro: las dos medidas tienen que ser iguales.|Measure from each tip to the same former at the nose: both distances must be equal.
+Deriva|Fin
+De pie sobre el estabilizador, a {#}°.|Standing on the stabilizer, at {#}°.
+Mete las lengüetas en el estabilizador y pega un triángulo de balsa a cada lado, por debajo.|Push the tabs into the stabilizer and glue a balsa triangle on each side, underneath.
+Elevador|Elevator
+Detrás del estabilizador, una mitad a cada lado.|Behind the stabilizer, one half on each side.
+Pega el listón en los rebajes de las dos mitades, bien rectas, y ponlo con cinta de tela para que se mueva.|Glue the strip into the notches of both halves, keep them straight, and hinge it with fabric tape so it moves.
+Timón|Rudder
+Detrás de la deriva.|Behind the fin.
+Va con cinta de tela, para que se mueva.|Hinged with fabric tape, so it moves.
+Listón de arriba|Top strip
+Listón de arriba, delante|Top strip, front
+Listón de arriba, detrás|Top strip, rear
+Listón de abajo|Bottom strip
+Listón de abajo, delante|Bottom strip, front
+Listón de abajo, detrás|Bottom strip, rear
+Listón del asiento de la cola|Tail seat strip
+Por dentro, en las esquinas del cuerpo.|Inside, in the corners of the body.
+Listón que une el elevador|Strip that joins the elevator
+En el borde de delante de las dos mitades del elevador.|In the front edge of both elevator halves.
+Sin tren: aterriza en hierba.|No landing gear: land on grass.
+Sin tapa: la batería se cambia quitando el ala.|No hatch: take the wing off to change the battery.
+El ala va {#} mm más abajo que en el dibujo, para quedar a ras del cuerpo.|The wing sits {#} mm lower than in the drawing, so it is flush with the body.
+El ala va {#} mm más arriba que en el dibujo, para quedar a ras del cuerpo.|The wing sits {#} mm higher than in the drawing, so it is flush with the body.
+En balsa el morro va {#} cm más corto, para que equilibre sin añadir peso.|In balsa the nose is {#} cm shorter, so it balances without extra weight.
+Para que equilibre hacen falta unos {#} g de plomo en el morro.|To balance it needs about {#} g of lead in the nose.
+Para que equilibre hacen falta unos {#} g de plomo en la cola.|To balance it needs about {#} g of lead in the tail.
+Por la cuaderna del ala pasa una batería de hasta {#} × {#} mm: escoge una más plana.|The former at the wing lets a battery of up to {#} × {#} mm through: choose a flatter one.
+La bancada del motor no cabe entera en el cortafuegos: usa una más pequeña.|The motor mount doesn't fit on the firewall: use a smaller one.
+La bandeja de los servos es corta: usa servos más pequeños o ponlos de lado.|The servo tray is short: use smaller servos or lay them on their side.
+Los servos del cuerpo van justos de alto: usa servos planos o bájalos con brazos cortos.|There is little height for the body servos: use flat servos, or short arms.
+El elevador queda muy corto: esta cola es muy pequeña para balsa.|The elevator is too short: this tail is very small for balsa.
+{#} tornillos de nailon M{#} con tuerca de garra|{#} nylon M{#} bolts with T-nuts
+{#} imanes de {#} × {#} mm|{#} magnets, {#} × {#} mm
+Cinta con fibra para reforzar la panza|Fiber-reinforced tape for the belly
+{#} tornillos M{#} con tuerca de garra para el motor|{#} M{#} screws with T-nuts for the motor
+{#} correa de velcro para la batería|{#} hook-and-loop strap for the battery
+Cola blanca para madera|White wood glue
+Epoxi de {#} minutos|{#}-minute epoxy
+Pegamento de cianoacrilato|CA glue
+{#} cuernos y varillas de mando para la cola|{#} control horns and pushrods for the tail
+{#} listón triangular de balsa de {#} mm|{#} triangular balsa strip, {#} mm
+Lámina para forrar, unos {#} dm²|Covering film, about {#} dm²
+{#} ruedas de {#} mm|{#} wheels, {#} mm
+{#} rueda de morro de {#} mm|{#} nose wheel, {#} mm
+Alambre de acero de {#} mm para el tren, con abrazaderas y tornillos|{#} mm steel wire for the landing gear, with clamps and screws
+Ala|Wing
+Cuerpo|Body
+Cola|Tail
+Lámina|Covering
+Pegamento|Glue
+Herrajes|Hardware
+# (se queda lo que ya había) Motor y hélice|Motor and propeller
+# (se queda lo que ya había) Variador|Speed controller
+Servos del ala|Wing servos
+Servos de la cola|Tail servos
+Receptor y cables|Receiver and wires
+Batería|Battery
+Plomo|Lead
