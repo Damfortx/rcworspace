@@ -15,7 +15,7 @@ html.simple .fold :is(.fd-sep,[data-f=guide]){display:none}      /* («Letras» 
 html.simple :is(body.radio-on,body.fold-on,body.trace-on) :is(#simple,#s-view){display:none!important}
 /* «Sugerencias» (community.js) vive en el pie: en Simple flota en la esquina de abajo del avión; en el teléfono, sólo el icono. Donar: después de bajar y en el paso 3 (simple.js) */
 html.simple #foot:has(#cm-bar){display:block!important;grid-column:2;grid-row:2;align-self:end;justify-self:end;z-index:7;width:auto;height:auto;min-height:0;margin:0 12px 12px 0;padding:0;background:none;border:0}
-html.simple #foot>:not(#cm-bar),html.simple #cm-don{display:none}html.simple #cm-bar{margin:0}html.simple #cm-bar .cm-b{min-height:var(--b);min-width:var(--b);justify-content:center;gap:7px;padding:0 10px;border:0;border-radius:12px;background:#0f1a27db;color:var(--say);font:500 14px/1 system-ui,"Noto Sans","Segoe UI",Roboto,sans-serif}html.simple #cm-bar .cm-b:hover{background:var(--mat3)}
+html.simple #foot>:not(#cm-bar),html.simple #cm-don,html.simple #cm-gh{display:none}html.simple #cm-bar{margin:0}html.simple #cm-bar .cm-b{min-height:var(--b);min-width:var(--b);justify-content:center;gap:7px;padding:0 10px;border:0;border-radius:12px;background:#0f1a27db;color:var(--say);font:500 14px/1 system-ui,"Noto Sans","Segoe UI",Roboto,sans-serif}html.simple #cm-bar .cm-b:hover{background:var(--mat3)}
 html.simple :is(body.radio-on,body.fold-on,body.trace-on) #foot:has(#cm-bar){display:none!important}
 html.simple #left .phead,html.simple #left .pgrip{display:none}
 

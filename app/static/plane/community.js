@@ -3,7 +3,7 @@
 import { ic } from './icons.js?v=1';
 import { tip } from './tips.js?v=1';
 const T = {
-  en: { fb: 'Feedback', fbT: 'Tell us what to improve', don: 'Donate', donT: 'Help buy a 3D printer to test these airplanes', h: 'Feedback',
+  en: { fb: 'Feedback', fbT: 'Tell us what to improve', don: 'Donate', donT: 'Help buy a 3D printer to test these airplanes', repo: 'GitHub', repoT: 'Open-source repository on GitHub', repoM: 'Source code (GitHub)', h: 'Feedback',
     idea: 'Idea', problem: 'Problem', praise: 'I like it', ph: { idea: 'I wish I could…', problem: 'I was trying to… and then…', praise: 'What I like most is…' }, c: 'Email, if you want a reply (optional)', d: 'Include my airplane',
     note: 'With your message we keep the airplane name, the step you were on, window size and language. Visits are counted without cookies: approximate country, device, language, the site you came from and what you use.', send: 'Send', sending: 'Sending…', ok: 'Message received. Thank you.', again: 'Send another', close: 'Close', off: 'No connection. Your text is still here. Try again.',
     dh: 'Help buy a 3D printer', dp: 'The workshop is free. Donations go toward a 3D printer, to print and test these airplanes for real and make the workshop better.', dc: 'Donate with crypto', copy: 'Copy address', copied: 'Copied', sel: 'Selected: copy it now',
@@ -11,7 +11,7 @@ const T = {
     warn: 'Transfers cannot be undone: check the first and last characters before you send.', free: 'Donating is optional: it does not unlock anything.', card: 'Donate on Ko-fi', cardN: 'The easiest way. Opens in a new tab.', nocr: 'Feedback',
     get: 'Enjoy your airplane!', share: 'Thanks for sharing!', print: 'Happy building!', time: 'Having fun with your airplane?', ask: 'This workshop is free. If it helps you, help us buy a 3D printer to print and test these airplanes for real.', no: 'Not now', more: 'Other ways', step: 'Help us buy a 3D printer',
     pc: 'Open on a computer', pcH: 'Open on a computer', pcP: 'Send yourself a link to this airplane.', pcA: 'Advanced is easier on a computer', pcS: 'Send link', pcC: 'Copy link', pcM: 'Email link', pcOk: 'Copied', pcN: 'Stay on my phone', pcSub: 'My RC airplane', pcE: 'The link could not be made. Try again.' },
-  es: { fb: 'Sugerencias', fbT: 'Cuéntanos qué mejorar', don: 'Donar', donT: 'Ayuda a comprar una impresora 3D para probar estos aviones', h: 'Sugerencias',
+  es: { fb: 'Sugerencias', fbT: 'Cuéntanos qué mejorar', don: 'Donar', donT: 'Ayuda a comprar una impresora 3D para probar estos aviones', repo: 'GitHub', repoT: 'Repositorio de código abierto en GitHub', repoM: 'Código en GitHub', h: 'Sugerencias',
     idea: 'Idea', problem: 'Problema', praise: 'Me gusta', ph: { idea: 'Me gustaría poder…', problem: 'Estaba intentando… y entonces…', praise: 'Lo que más me gusta es…' }, c: 'Correo, si quieres respuesta (opcional)', d: 'Incluir mi avión',
     note: 'Con tu mensaje guardamos el nombre del avión, el paso en el que estabas, el tamaño de la ventana y el idioma. Las visitas se cuentan sin cookies: país aproximado, aparato, idioma, la página de la que vienes y lo que usas.', send: 'Enviar', sending: 'Enviando…', ok: 'Mensaje recibido. Gracias.', again: 'Enviar otro', close: 'Cerrar', off: 'Sin conexión. Tu texto sigue aquí. Prueba otra vez.',
     dh: 'Ayuda a comprar una impresora 3D', dp: 'El taller es gratis. Las donaciones son para una impresora 3D: imprimir y probar estos aviones de verdad y mejorar el taller.', dc: 'Donar con cripto', copy: 'Copiar dirección', copied: 'Copiada', sel: 'Seleccionada: cópiala ahora',
@@ -150,6 +150,7 @@ function strolling() {                                          // un rato de us
   let last = 0, used = 0; const k = phone() ? 1 : 2, goal = (3 + Math.random() * 3) * 60 * k; for (const e of ['pointerdown', 'keydown', 'wheel']) document.addEventListener(e, () => { last = Date.now(); }, { passive: true, capture: true });
   const T1 = setInterval(() => { if (document.visibilityState === 'visible' && Date.now() - last < 6e4) used += 15; if (asked) clearInterval(T1); else if (used >= goal) { clearInterval(T1); ask('time', 0); } }, 15000);
 }
+const REPO = 'https://github.com/Damfortx/rcworspace';
 // Donar, en Avanzado, junto a «Anterior» en el último paso. En Simple lo pone simple.js: después de descargar y en el paso 3 (nunca en los pasos 1 y 2 ni en la espera).
 function fixed() {
   const t = T[lang()]; for (const id of ['cm-step', 'cm-pc', 'cm-shop', 'cm-m', 'shop-open']) { const o = document.getElementById(id); if (o) o.remove(); }
@@ -169,6 +170,7 @@ function fixed() {
 const steps = () => { const b = document.getElementById('cm-step'); let id = ''; try { id = window.plane.stepId(); } catch { /* aún no */ } const no = !(id === 'print' || id === 'foam-plans' || id === 'balsa-files'), s = document.getElementById('shop-open'); if (b) b.hidden = no; if (s) s.hidden = no; };
 function bar() {
   const old = document.getElementById('cm-bar'); if (old) old.remove(); if (!C) return; const t = T[lang()], b = el('<span id="cm-bar" data-no-i18n translate="no"></span>');
+  b.append(el(`<a class="cm-b" id="cm-gh" href="${REPO}" target="_blank" rel="noopener noreferrer" data-tip="${t.repoT}" data-tn="${t.repo}" aria-label="${t.repo}">${ic('codigo')}<span class="t">${t.repo}</span></a>`));
   if (C.feedback) { const x = el(`<button type="button" class="cm-b" id="cm-fb" data-tip="${t.fbT}" data-tn="${t.fb}" aria-label="${t.fb}">${ic('comentar')}<span class="t">${t.fb}</span></button>`); x.onclick = () => openFeedback(); b.append(x); }
   if (canDonate()) { const x = el(`<button type="button" class="cm-b cm-d" id="cm-don" data-tip="${t.donT}" data-tn="${t.don}" aria-label="${t.don}">${ic('donar', 's')}<span class="t">${t.don}</span></button>`); x.onclick = () => openDonate(); b.append(x); }
   const foot = document.getElementById('foot'); if (foot) { const st = foot.querySelector('.grow'); st ? st.after(b) : foot.append(b); } else document.body.append(b); fixed();
